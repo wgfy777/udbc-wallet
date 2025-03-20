@@ -1,0 +1,3800 @@
+{
+  "@@last_modified": "2023-10-26T00:47:02.199592",
+  "@@locale": "zh-HK",
+  "title": "TokenBuff",
+  "@title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed_operation": "操作失敗",
+  "@failed_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "successful_operation": "操作成功",
+  "@successful_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ok": "確定",
+  "@ok": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "tips": "提示",
+  "@tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amicable_tips": "溫馨提示",
+  "@amicable_tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "loading": "加載中",
+  "@loading": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "next": "下一步",
+  "@next": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login": "登錄",
+  "@login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "logout": "退出登錄",
+  "@logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_logout": "確定要退出登錄嗎？",
+  "@sure_logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_account": "確定要刪除賬號嗎？",
+  "@sure_delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_account": "刪除賬號",
+  "@delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "phone_number": "手機號",
+  "@phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "email": "郵箱",
+  "@email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "facebook": "Facebook",
+  "@facebook": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whatapp": "Whatapp",
+  "@whatapp": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "trade": "交易",
+  "@trade": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "balance": "資產",
+  "@balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mine": "我的",
+  "@mine": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manage_money": "理財",
+  "@manage_money": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_phone_number": "請輸入手機號",
+  "@please_enter_your_phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_email": "請輸入郵箱",
+  "@please_enter_your_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_new_email": "請輸入新郵箱",
+  "@please_enter_your_new_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_password": "登錄密碼",
+  "@login_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_language": "語言切換",
+  "@change_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "second": "秒",
+  "@second": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password": "密碼",
+  "@password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search": "搜索",
+  "@search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cancel": "取消",
+  "@cancel": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm": "確認",
+  "@confirm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "forget_password": "忘記密碼",
+  "@forget_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"none_data": "暫無數據",
+  "@none_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_for_country": "搜索區號",
+  "@search_for_country": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "get_verification_code": "獲取驗證碼",
+  "@get_verification_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "advanced_chart": "高級圖表與實時數據",
+  "@advanced_chart": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "track_crypto": "跟踪您的加密貨幣持倉並獲取分析工具。",
+  "@track_crypto": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_wallet": "導入錢包",
+  "@import_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_import_success": "錢包導入成功",
+  "@wallet_import_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_create_success": "錢包創建成功",
+  "@wallet_create_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_create_wallet": "新建錢包",
+  "@new_create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet": "創建錢包",
+  "@create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_import": "助憶詞導入",
+  "@mnemonic_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key_import": "私鑰導入",
+  "@private_key_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_mnemonic": "請導入助憶詞",
+  "@please_import_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_private_key": "請導入私鑰",
+  "@please_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_name": "錢包名稱",
+  "@wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_wallet_name": "請輸入錢包名稱",
+  "@enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_are_different": "兩次密碼不一樣",
+  "@passwords_are_different": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_not_digits": "請輸入密碼，不少於 8 位數",
+  "@enter_password_not_digits": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_token_password": "設置TokenBuff密碼",
+  "@set_token_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_mnemonic_or_scan": "輸入助憶詞或掃描二維碼，請注意大小寫",
+  "@enter_mnemonic_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_observer_wallet": "輸入觀察錢包的地址",
+  "@enter_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_password": "確認密碼",
+  "@confirm_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_read_and_agree": "我已仔細閱讀並同意",
+  "@already_read_and_agree": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "user_agreement": "用戶協議",
+  "@user_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "need_camera_permission": "需要攝像頭權限才能掃描二維碼",
+  "@need_camera_permission": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whether_enable_biometric_login": "是否開始生物識別登錄？",
+  "@whether_enable_biometric_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_agree_agreement": "請同意協議",
+  "@please_agree_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet": "錢包",
+  "@wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat": "聊天",
+  "@chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join": "加入",
+  "@join": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "dapps": "DAPPs",
+  "@dapps": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "settings": "設置",
+  "@settings": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account": "轉賬",
+  "@transfer_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment": "收款",
+  "@payment": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "convert": "兌換",
+  "@convert": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_network": "選擇網絡",
+  "@select_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+
+"show_test_network": "顯示測試網絡",
+  "@show_test_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_network": "添加網絡",
+  "@add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_account": "選擇帳戶",
+  "@select_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_language": "選擇語言",
+  "@select_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_member": "選擇成員",
+  "@select_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_token": "選擇代幣",
+  "@select_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash": "最優的選擇是將助憶詞抄寫在密碼紙並存放到您認為安全的地方",
+  "@mnemonic_stash": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_mnemonic": "備份助憶詞",
+  "@backup_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after1": "複製助憶詞後，",
+  "@copy_mnemonic_after1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after2": "不打開其他應用",
+  "@copy_mnemonic_after2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after3": "避免被讀取粘貼板",
+  "@copy_mnemonic_after3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic1": "不在",
+  "@not_paste_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic2": "任何連網的應用中進行粘貼，",
+  "@not_paste_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic3": "不用",
+  "@not_paste_mnemonic3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic4": "任何網盤、聊天工具進行備份",
+  "@not_paste_mnemonic4": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic1": "不將助憶詞分享給任何人，請注意，",
+  "@not_share_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic2": "我們永遠不會向您索要助憶詞",
+  "@not_share_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_remind": "\n•請勿將助憶詞透露給任何人\n•助憶詞一旦丟失，資產將無法恢復\n•請勿通過截屏、網絡傳輸的方式進行備份保存\n•遇到任何情況，請不要輕易卸載錢包 App ",
+  "@mnemonic_remind": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash2": "把你的助憶詞語寫在一張密碼紙上，存放在安全的地助方記詞用於恢復錢包及重置錢包密碼，請準確無誤抄寫助憶詞，並存放在安全的地方",
+  "@mnemonic_stash2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "later": "稍後進行",
+  "@later": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verify_mnemonic": "驗證助憶詞",
+  "@verify_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fill_mnemonic": "請根據您備份的助憶詞，按順序選擇填充",
+  "@fill_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_check_failed": "助憶詞驗證失敗",
+  "@mnemonic_check_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_check_success": "助憶詞驗證成功",
+  "@mnemonic_check_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+ "show_test_network": "顯示測試網絡",
+  "@show_test_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_network": "添加網絡",
+  "@add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_account": "選擇帳戶",
+  "@select_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_language": "選擇語言",
+  "@select_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_member": "選擇成員",
+  "@select_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_token": "選擇代幣",
+  "@select_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash": "最優的選擇是將助憶詞抄寫在密碼紙並存放到您認為安全的地方",
+  "@mnemonic_stash": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_mnemonic": "備份助憶詞",
+  "@backup_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after1": "複製助憶詞後，",
+  "@copy_mnemonic_after1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after2": "不打開其他應用",
+  "@copy_mnemonic_after2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after3": "避免被讀取粘貼板",
+  "@copy_mnemonic_after3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic1": "不在",
+  "@not_paste_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic2": "任何連網的應用中進行粘貼，",
+  "@not_paste_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic3": "不用",
+  "@not_paste_mnemonic3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic4": "任何網盤、聊天工具進行備份",
+  "@not_paste_mnemonic4": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic1": "不將助憶詞分享給任何人，請注意，",
+  "@not_share_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic2": "我們永遠不會向您索要助憶詞",
+  "@not_share_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_remind": "\n•請勿將助憶詞透露給任何人\n•助憶詞一旦丟失，資產將無法恢復\n•請勿通過截屏、網絡傳輸的方式進行備份保存\n•遇到任何情況，請不要輕易卸載錢包 App ",
+  "@mnemonic_remind": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"successfully_protected_your_wallet": "你已經成功地保護了你的錢包。記住保護你的助憶詞安全，丟失後將無法找回！你可以隨時在設置→錢包管理→選擇錢包→導出助憶詞進行備份",
+  "@successfully_protected_your_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "start_use_app": "開始使用 TokenBuff",
+  "@start_use_app": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_network": "熱門網絡",
+  "@hot_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manually_add_network": "手動添加網絡",
+  "@manually_add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_name": "網絡名稱",
+  "@network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_network_name": "請輸入網絡名稱",
+  "@please_enter_network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"new_rpc_url": "新的 RPC URL",
+  "@new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_new_rpc_url": "請輸入 RPC URL 鏈接",
+  "@please_enter_new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chain_id": "鏈 ID",
+  "@chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_chain_id": "請輸入鏈 ID",
+  "@please_enter_chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "currency_symbol": "貨幣符號",
+  "@currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_currency_symbol": "請輸入貨幣符號",
+  "@please_enter_currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser": "區塊鏈瀏覽器",
+  "@blockchain_browser": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser_url": "區塊鏈瀏覽器 URL（可選）",
+  "@blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_blockchain_browser_url": "輸入區塊鏈瀏覽器鏈接",
+  "@enter_blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_success": "添加成功",
+  "@add_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "do_not_click_frequently": "請勿頻繁點擊",
+  "@do_not_click_frequently": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_token": "添加代幣",
+  "@add_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_token": "熱門代幣",
+  "@hot_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_token": "自定義代幣",
+  "@custom_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_or_create": "導入和創建",
+  "@import_or_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_method": "創建方式",
+  "@create_method": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend": "推薦",
+  "@recommend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+"synchronize_wallet_to_network": "將其他網絡錢包同步至本網絡",
+  "@synchronize_wallet_to_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_import_private_key": "無需導入私鑰，輸入帳號或者對應公鑰即可導入",
+  "@no_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_observer_wallet": "添加觀察錢包",
+  "@add_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_have_wallet_to_create": "還沒有錢包？立即創建",
+  "@not_have_wallet_to_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "synchronization_with_evm": "一鍵創建錢包，自動同步EVM網絡",
+  "@synchronization_with_evm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet_count": "填寫創建數量（選填）",
+  "@create_wallet_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_create_count": "單次最高創建10個錢包，默認創建1個",
+  "@max_create_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_use_biometrics": "請授權使用生物識別",
+  "@authorize_use_biometrics": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verification_failed": "校驗失敗",
+  "@verification_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_address": "代幣地址",
+  "@token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_token_address": "請輸入代幣地址",
+  "@please_enter_token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"token_symbol": "代幣符號",
+  "@token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_token_symbol": "請輸入代幣符號",
+  "@please_enter_token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "decimal_places": "小數位",
+  "@decimal_places": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "observer_wallet": "觀察錢包",
+  "@observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account_record": "轉賬記錄",
+  "@transfer_account_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "direct_transfer": "直接轉賬",
+  "@direct_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_transfer": "地址本轉賬",
+  "@address_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_transfer": "掃碼轉賬",
+  "@scan_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_history": "轉賬歷史",
+  "@transfer_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "receive_address": "收款地址",
+  "@receive_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_or_paste_address": "輸入或粘貼錢包地址",
+  "@enter_or_paste_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_amount": "轉賬金額",
+  "@transfer_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all": "全部",
+  "@all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in": "轉入",
+  "@transfer_in": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_out": "轉出",
+  "@transfer_out": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_balance": "錢包餘額",
+  "@wallet_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"network_fee": "網絡費",
+  "@network_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network": "網絡",
+  "@network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "me": "我",
+  "@me": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_update": "秒後更新",
+  "@after_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "estimated_cost": "預估費用",
+  "@estimated_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_cost": "最高費用",
+  "@max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_number": "請輸入數量",
+  "@please_enter_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "estimated_cost_and_max_cost": "預估費用：正常情況需支付的成本\n最高費用：網絡波動，最大可接受的成本，可調節",
+  "@estimated_cost_and_max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_dapp_or_url": "請輸入網站地址",
+  "@search_dapp_or_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_manage": "錢包管理",
+  "@wallet_manage": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_setting": "使用設置",
+  "@use_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "help_feedback": "幫助與反饋",
+  "@help_feedback": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"newbie_guide": "新手指南",
+  "@newbie_guide": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "about_us": "關於我們",
+  "@about_us": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_success": "複製成功",
+  "@copy_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_mnemonic": "導出助記詞",
+  "@export_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_private": "導出私鑰",
+  "@export_private": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_wallet": "刪除錢包",
+  "@delete_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete": "刪除",
+  "@delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw": "撤回",
+  "@withdraw": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw_message": "撤回了一條消息",
+  "@withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_wallet_name": "更換錢包名",
+  "@change_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_wallet_name": "請輸入錢包名",
+  "@please_enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_delete": "輸入Delete確認刪除錢包",
+  "@enter_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter": "請輸入",
+  "@please_enter": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_delete": "輸入密碼確認刪除錢包",
+  "@enter_password_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password": "輸入密碼",
+  "@enter_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "language": "語言",
+  "@language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "monetary_unit": "貨幣單位",
+  "@monetary_unit": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"copy_mnemonic": "複製助記詞",
+  "@copy_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_careful_export": "私鑰未加密，請謹慎導出，做好安全備份！做私鑰備份時，請確保周邊沒有其他人！",
+  "@private_careful_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "click_show_qr": "點擊展示私鑰二維碼",
+  "@click_show_qr": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "plaintext_private_key": "明文私鑰",
+  "@plaintext_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safety_reminder": "安全提醒",
+  "@safety_reminder": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy": "複製",
+  "@copy": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key": "複製私鑰",
+  "@copy_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_private_key": "備份私鑰",
+  "@backup_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_illegal": "地址不合法",
+  "@address_illegal": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key_after": "複製私鑰後，務必對私鑰進行妥善保管，否則會造成資產丟失",
+  "@copy_private_key_after": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "session": "會話",
+  "@session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hold_talk": "按住說話",
+  "@hold_talk": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "business_card": "名片",
+  "@business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "voice_call": "語音通話",
+  "@voice_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_call": "視頻通話",
+  "@video_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "take_photo": "拍照",
+  "@take_photo": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "album": "相冊",
+  "@album": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video": "視頻",
+  "@video": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"yesterday": "昨天",
+  "@yesterday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_friend": "添加好友",
+  "@add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_group_chat": "創建群聊",
+  "@create_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan": "掃一掃",
+  "@scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat_info": "聊天資訊",
+  "@chat_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nickname_or_address": "輸入暱稱或錢包地址進行搜索",
+  "@enter_nickname_or_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "say_hello": "打招呼",
+  "@say_hello": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "topping": "置頂",
+  "@topping": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "share_card": "分享名片",
+  "@share_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_chat_record": "清除聊天記錄",
+  "@clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_clear_chat_record": "確定要清除聊天記錄？",
+  "@sure_clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "auto_clear": "自動清除",
+  "@auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_session": "刪除對話",
+  "@delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_session": "您是否要刪除該對話？",
+  "@sure_delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_this_network": "想要添加此網絡嗎？",
+  "@add_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_this_network": "想要刪除此網絡嗎？",
+  "@delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_delete_this_network": "刪除之後資產不變，再次添加該網絡資產仍會存在當前錢包內",
+  "@after_delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_this_network": "這樣，此網絡就可以在TokenBuff中使用\nTokenBuff對自定義網絡或其案例性不提供保證。",
+  "@use_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "show_name": "顯示名稱",
+  "@show_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_url": "網絡URL",
+  "@network_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "approve": "批准",
+  "@approve": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_address_search": "輸入合約地址搜索並添加代幣",
+  "@enter_contract_address_search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_token_name": "搜索代幣名稱/合約/項目名稱",
+  "@enter_contract_token_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_detail": "Token詳情",
+  "@token_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "property_balance": "資產余額",
+  "@property_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_detail": "交易詳情",
+  "@transaction_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"finish": "完成",
+  "@finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed": "失敗",
+  "@failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "in_transaction": "交易中",
+  "@in_transaction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "time": "時間",
+  "@time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_id": "交易ID",
+  "@transaction_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in_address": "轉入地址",
+  "@transfer_in_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collection_money": "收款",
+  "@collection_money": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in_property": "僅向該地址轉入%s相關資產",
+  "@transfer_in_property": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collection_address": "收款地址",
+  "@collection_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_collection_code": "保存收款碼",
+  "@save_collection_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save": "保存",
+  "@save": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_success": "保存成功",
+  "@save_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_error": "密碼錯誤",
+  "@password_error": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_failed": "轉帳失敗",
+  "@transfer_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_to_contact": "給聯繫人轉帳",
+  "@transfer_to_contact": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "community_name": "社群名稱",
+  "@community_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_community": "加入社群",
+  "@join_community": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "see_more": "查看更多",
+  "@see_more": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cover": "封面",
+  "@cover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"name": "名稱",
+  "@name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mingzi": "名字",
+  "@mingzi": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "introduction": "簡介",
+  "@introduction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_not_disturb": "消息免打擾",
+  "@message_not_disturb": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_history_message": "清除歷史消息",
+  "@clear_history_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_auto_clear_history": "選擇自動清空周期",
+  "@select_auto_clear_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "exit": "退出",
+  "@exit": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_new_member": "邀請新成員",
+  "@invite_new_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_member": "所有成員",
+  "@all_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remove_member": "移除成員",
+  "@remove_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_member_name": "搜索成員備註、名稱或地址",
+  "@search_member_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "voice": "語音",
+  "@voice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "picture": "圖片",
+  "@picture": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "edit_info": "編輯信息",
+  "@edit_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "user_in_here": "%s個用戶在這裡",
+  "@user_in_here": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "only_owner_modify_name": "只有群主才可以修改群名稱",
+  "@only_owner_modify_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_name_cannot_empty": "群名稱不能為空",
+  "@group_name_cannot_empty": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"sure_delete_chat_history": "確定刪除聊天記錄嗎？",
+  "@sure_delete_chat_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_exit_group": "您是否要退出群組？",
+  "@sure_exit_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "update_to_last_version": "更新到最新版本",
+  "@update_to_last_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_last_version": "已經是最新版本",
+  "@already_last_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hello": "您好",
+  "@hello": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_clear": "不清除",
+  "@no_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_day": "1天",
+  "@one_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "three_day": "3天",
+  "@three_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_week": "一週",
+  "@one_week": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_month": "一個月",
+  "@one_month": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+"notice": "通知",
+  "@notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height_explain": "區塊高度：較高的數值表示節點數據同步更完整且更穩定。當節點速度相近時，選擇較高的區塊高度可獲得更好的體驗。",
+  "@block_height_explain": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "node_speed": "節點速度",
+  "@node_speed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fast": "快",
+  "@fast": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "middle": "中",
+  "@middle": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "slow": "慢",
+  "@slow": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend_node": "推薦節點",
+  "@recommend_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height": "區塊高度",
+  "@block_height": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "answer": "接聽",
+  "@answer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ring_off": "掛斷",
+  "@ring_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_open": "麥克風開啟",
+  "@microphone_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_off": "麥克風關閉",
+  "@microphone_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_open": "揚聲器開啟",
+  "@speaker_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_off": "揚聲器關閉",
+  "@speaker_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "canceled": "已取消",
+  "@canceled": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "call_duration": "通話時長",
+  "@call_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_duration": "視頻時長",
+  "@video_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_open": "攝像頭開啟",
+  "@camera_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_off": "攝像頭關閉",
+  "@camera_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "share_to": "分享到",
+  "@share_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_unable_user": "搜索不到該使用者",
+  "@search_unable_user": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_withdraw_message": "您撤回了一條訊息",
+  "@you_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "side_withdraw_message": "對方撤回了一條訊息",
+  "@side_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_select": "全選",
+  "@all_select": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text1": "一站式Web3社交",
+  "@login_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text2": "多方位安全服務",
+  "@login_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text3": "使用專業的L2錢包",
+  "@login_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text1": "好友轉賬，百萬人社群，低延遲音視頻通話",
+  "@login_sub_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text2": "一鍵查詢解除授權，代幣安全檢測",
+  "@login_sub_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text3": "基於WEB3開發的Layer2去中心化社交錢包",
+  "@login_sub_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "can_use_wallet": "恭喜您，可以使用錢包啦！",
+  "@can_use_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "scan_code": "掃碼",
+  "@scan_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe_setting": "安全設置",
+  "@safe_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_friend": "邀請好友",
+  "@invite_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "check_update": "檢查更新",
+  "@check_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_node": "選擇節點",
+  "@select_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hello_welcome": "您好，歡迎使用TokenBuff",
+  "@hello_welcome": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password": "當前密碼",
+  "@current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_password": "修改密碼",
+  "@change_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_current_password": "輸入當前密碼",
+  "@enter_current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_password": "設定密碼",
+  "@set_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password": "請設定新密碼",
+  "@set_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_new_password": "確定新密碼",
+  "@confirm_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password_again": "請再次確認新設定的密碼",
+  "@set_new_password_again": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password_incorrect": "當前密碼不正確",
+  "@current_password_incorrect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_not_match": "兩次新密碼不匹配",
+  "@passwords_not_match": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_success": "修改成功",
+  "@change_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history": "一鍵清除歷史聊天記錄",
+  "@clear_all_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history_tip": "一鍵清除將執行雙向清理包括文字，音視頻通話，語音消息等聊天記錄，數據清理後將無法恢復，是否確認清除？",
+  "@clear_all_history_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "official_channels": "官方渠道",
+  "@official_channels": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally1": "我知曉密碼僅在本機保存，",
+  "@password_only_saved_locally1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally2": "忘記後無法找回",
+  "@password_only_saved_locally2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_cancel_send": "鬆手取消發送",
+  "@let_go_cancel_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_send_message": "鬆手發送消息",
+  "@let_go_send_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "person_business_card": "個人名片",
+  "@person_business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_poster": "保存海報",
+  "@save_poster": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_qrcode": "我的二維碼",
+  "@my_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_add_friend": "掃碼添加我的TokenBuff好友吧",
+  "@scan_add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_qrcode": "保存二維碼",
+  "@save_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+    "not_developed": "尚未开发",
+    "@not_developed": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+    "transfer_must_greater_0": "轉帳金額必須大於0",
+    "@transfer_must_greater_0": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+    "transfer_out_address": "轉出地址",
+    "@transfer_out_address": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+  "not_updated": "暫不更新",
+  "@not_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "immediate_updated": "立即更新",
+  "@immediate_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "find_new_version": "發現新版本",
+  "@find_new_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_transfer": "錢包轉帳",
+  "@wallet_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer": "轉帳",
+  "@transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_success": "轉帳成功",
+  "@transfer_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_submitted": "轉帳已提交",
+  "@transfer_submitted": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "denial": "拒絕",
+  "@denial": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_info_sign": "申請信息簽名",
+  "@apply_info_sign": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message": "訊息",
+  "@message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_wallet": "簽名錢包",
+  "@sign_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "unable_verify_token": "無法驗證 %s 自訂代幣的真偽。請確認所添加的代幣合約的正確性。",
+  "@unable_verify_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "contract_address": "合約地址",
+  "@contract_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remark": "備註",
+  "@remark": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_remark": "修改備註",
+  "@modify_remark": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "relay": "轉發",
+  "@relay": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "relay_to": "轉發到",
+  "@relay_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "identify_qr_code": "識別二維碼",
+  "@identify_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_qr_code": "群組二維碼",
+  "@group_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_code_join_group": "使用TokenBuff App掃碼進群",
+  "@scan_code_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_info": "交易資訊",
+  "@transaction_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_transfer_authorize": "申請%s轉帳授權",
+  "@apply_transfer_authorize": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_address": "授權地址",
+  "@authorize_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_group_nickname": "我的群組暱稱",
+  "@my_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_group_nickname": "修改群組暱稱",
+  "@modify_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_address": "付款地址",
+  "@payment_address": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "transfer_out_now": "正在轉出",
+  "@transfer_out_now": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "request_sign": "請求簽名",
+  "@request_sign": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "wallet_address": "錢包地址",
+  "@wallet_address": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "sign_content": "簽名內容",
+  "@sign_content": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "switch_network": "切換網絡",
+  "@switch_network": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "sure_switch_network": "已添加%s。您確定要切換到該網絡嗎？",
+  "@sure_switch_network": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "network_not_detected": "無法檢測到網絡",
+  "@network_not_detected": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "authorize_number": "授權數量",
+  "@authorize_number": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "data_detail": "數據詳情",
+  "@data_detail": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "my_dapps": "我的DApps",
+  "@my_dapps": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "more": "更多",
+  "@more": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "collect": "收藏",
+  "@collect": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "none_collect": "暫無收藏",
+  "@none_collect": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "none_record": "暫無記錄",
+  "@none_record": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "latest_visited": "最近訪問",
+  "@latest_visited": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "history_record": "歷史記錄",
+  "@history_record": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "refresh": "刷新",
+  "@refresh": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "copy_url": "複製URL",
+  "@copy_url": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "clear_cache": "清除緩存",
+  "@clear_cache": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "community": "社區",
+  "@community": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "related_group": "相關群組",
+  "@related_group": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "dapp_service": "DApp服務由%s提供",
+  "@dapp_service": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "close": "關閉",
+  "@close": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "copy_failed": "複製失敗",
+  "@copy_failed": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "unlimited": "無限制",
+  "@unlimited": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "transaction_number": "交易數量",
+  "@transaction_number": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "paste": "貼上",
+  "@paste": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_collected": "尚未收藏任何內容",
+  "@not_collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "distinguish_case": "輸入不正確，請區分大小寫",
+  "@distinguish_case": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cannot_access": "無法訪問",
+  "@cannot_access": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_check_network_resend": "請檢查網絡並重新發送",
+  "@please_check_network_resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_send_failed": "消息發送失敗",
+  "@message_send_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "resend": "重新發送",
+  "@resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insufficient_gas_fee": "手續費不足",
+  "@insufficient_gas_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collected": "已收藏",
+  "@collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+ },
+  "enter_private_key_or_scan": "輸入私密金鑰或掃描二維碼，請注意大小寫",
+  "@enter_private_key_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic": "助記詞",
+  "@mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key": "私密金鑰",
+  "@private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "the_other_side_offline": "對方不線上",
+  "@the_other_side_offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "online": "線上",
+  "@online": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "offline": "離線",
+  "@offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_title": "輸入標題",
+  "@enter_title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_notice_content": "輸入公告內容",
+  "@enter_notice_content": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "publish_successful": "發佈成功",
+  "@publish_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_want_delete_notice": "確定要删除這條公告嗎？",
+  "@sure_want_delete_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_successful": "删除成功",
+  "@delete_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_day": "最後的登入是%s天前",
+  "@last_login_in_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_hour": "最後的登入是%s小時前",
+  "@last_login_in_hour": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_minute": "在線%s分鐘前",
+  "@last_login_in_minute": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe": "安全",
+  "@safe": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_morning": "早上好！",
+  "@good_morning": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_noon": "中午好！",
+  "@good_noon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_afternoon": "下午好！",
+  "@good_afternoon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_evening": "晚上好！",
+  "@good_evening": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token": "代幣",
+  "@token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "turnover": "流水",
+  "@turnover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "destination": "目的地",
+  "@destination": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_nft": "新增NFT",
+  "@add_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_nft": "熱門NFT",
+  "@hot_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_nft": "自訂NFT",
+  "@custom_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nft_address": "輸入NFT地址",
+  "@enter_nft_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "people": "人",
+  "@people": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_join_group": "邀請加入群組",
+  "@invite_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_the_group_chat": "加入群組聊天",
+  "@join_the_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_group_tip": "1. 請注意不要將權限授予來自群組用戶的Dapp鏈接，以防止令牌被盜。\n\n2. 請保護好您的私鑰和恢復短語，小心不要複製或轉發給他人。",
+  "@join_group_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_all": "查看全部",
+  "@view_all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recent_login": "最近登入",
+  "@recent_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "file": "檔案",
+  "@file": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_added": "代幣已添加",
+  "@token_added": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"network_error": "網絡異常，數據無法顯示",
+  "@network_error": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key_illegal": "無效的私鑰",
+  "@private_key_illegal": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_envelope": "發紅包",
+  "@send_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fortune_envelope": "拼手氣紅包",
+  "@fortune_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "general_envelope": "普通紅包",
+  "@general_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_currency": "選擇幣種",
+  "@select_currency": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "balance2": "餘額",
+  "@balance2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_number": "紅包個數",
+  "@envelope_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "digital_envelope": "數字紅包",
+  "@digital_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_number": "填寫個數",
+  "@enter_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_luck": "恭喜發財，大吉大利",
+  "@good_luck": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insert_money_to_envelope": "塞錢進紅包",
+  "@insert_money_to_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "master_envelope": "%s的紅包",
+  "@master_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "open": "開",
+  "@open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_detail": "紅包詳情",
+  "@envelope_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_total": "共收到",
+  "@received_total": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_total": "共發出",
+  "@send_total": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_envelope": "收到的紅包",
+  "@received_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_out_envelope": "發出的紅包",
+  "@send_out_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "browser": "瀏覽器",
+  "@browser": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "release_sending": "鬆開發送",
+  "@release_sending": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "individual_amount": "單個金額",
+  "@individual_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "compete": "拼",
+  "@compete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_envelope_count": "收到%s個紅包",
+  "@received_envelope_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_envelope_count": "發出%s個紅包",
+  "@send_envelope_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_snatched": "您已經搶過該紅包",
+  "@already_snatched": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_count": "已領取 %s/%s，共 %s/%s %s",
+  "@received_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_receive_finish": "手慢了，紅包派完了",
+  "@envelope_receive_finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insufficient_balance": "餘額不足",
+  "@insufficient_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_your_envelope": "%s領取了你的_紅包",
+  "@received_your_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_your_envelope_finish": "%s領取了你的_紅包_，你的紅包已被領完",
+  "@received_your_envelope_finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_envelope": "創建紅包",
+  "@create_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "receive_envelope": "領取紅包",
+  "@receive_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope": "紅包",
+  "@envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join": "申請加入",
+  "@apply_join": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join_send": "申請已發送，請等待審核",
+  "@apply_join_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_admin": "群組管理員",
+  "@group_admin": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "open_group_verify": "開放加入申請",
+  "@open_group_verify": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager": "群組管理者",
+  "@group_manager": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip1": "管理者協助群組擁有者管理群組，包括發送群組公告和移除成員。",
+  "@group_manager_tip1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip2": "只有群組擁有者有權任命管理者或解散群組。",
+  "@group_manager_tip2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip3": "您最多可以任命3名管理者。",
+  "@group_manager_tip3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remove": "移除",
+  "@remove": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_remove": "您確定要移除此管理者（%s）嗎？",
+  "@confirm_remove": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_apply_notice": "群組申請通知",
+  "@group_apply_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_group_apply_notice": "您有未讀通知",
+  "@have_group_apply_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join_to": "申請加入%s",
+  "@apply_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "agreed": "同意",
+  "@agreed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "rejected": "拒絕",
+  "@rejected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "agreed_join_to": "您是否同意將%s加入群組？",
+  "@agreed_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "rejected_join_to": "您是否拒絕將%s加入群組？",
+  "@rejected_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_master": "群組擁有者",
+  "@group_master": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ban_speak": "禁言",
+  "@ban_speak": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_banned_speak": "您被禁言",
+  "@you_banned_speak": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "roger": "了解",
+  "@roger": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_send": "確認要發送嗎？",
+  "@sure_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_pay": "錢包支付",
+  "@wallet_pay": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_expired_notice": "信封過期通知",
+  "@envelope_expired_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refund": "退款金額",
+  "@amount_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_reason": "退款原因",
+  "@refund_reason": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_not_been_claimed": "信封已超過 24 小時未被領取",
+  "@envelope_has_not_been_claimed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "expiration_time": "到期時間",
+  "@expiration_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_time": "付款時間",
+  "@payment_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_detail": "查看詳情",
+  "@view_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_group_send": "群組發送信封",
+  "@envelope_group_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_state": "目前狀態",
+  "@current_state": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_unfinished": "未完成",
+  "@envelope_unfinished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_finished": "已完成",
+  "@envelope_finished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refunded": "已退款信封",
+  "@envelope_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund": "退款",
+  "@refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_time": "退款時間",
+  "@refund_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_amount": "退款金額",
+  "@refund_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refund": "數位信封 - 退款",
+  "@envelope_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_residue_envelope": "未完成信封退款",
+  "@refund_residue_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_expired": "此信封已過期",
+  "@envelope_has_expired": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_refunded": "此信封已退款",
+  "@envelope_has_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you": "您",
+  "@you": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "quote": "引用",
+  "@quote": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refunded": "已退還金額",
+  "@amount_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_not_display": "[此類訊息無法顯示]",
+  "@message_not_display": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "multiple": "多個",
+  "@multiple": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_message_num": "刪除 %s 條訊息",
+  "@delete_message_num": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_message": "您確定要刪除此訊息嗎？",
+  "@confirm_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_messages": "您確定要刪除這些訊息嗎？",
+  "@confirm_delete_messages": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_message": "同時刪除 %s 條訊息",
+  "@simultaneously_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_members": "同時刪除其他成員的訊息",
+  "@simultaneously_delete_messages_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_all_members": "同時刪除所有成員的訊息",
+  "@simultaneously_delete_messages_all_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "text_length_long": "輸入的文本太長，無法發送",
+  "@text_length_long": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends": "不允許將朋友加入群組",
+  "@no_adding_friends": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends_tip": "不允許將朋友加入群組。您無法將朋友加入群組",
+  "@no_adding_friends_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirming_blockchain_data": "確認區塊鏈數據...",
+  "@confirming_blockchain_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "contacts_book": "通訊錄",
+  "@contacts_book": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_chat": "群組聊天",
+  "@group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_save_your_password": "該密碼僅用於錢包的安全保護作用，TokenBuff 不會保存您的密碼，請您務必記得並保管好密碼！",
+  "@not_save_your_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "security_risks_present": "該手機系統已被破解，存在安全隱患，請謹慎使用。",
+  "@security_risks_present": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "done": "完成",
+  "@done": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear": "清除",
+  "@clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "setup_auto_clear": "%s設置了%s天內自動清除訊息",
+  "@setup_auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_call_invitation": "你有一个通话邀请",
+  "@have_call_invitation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+},
+  "current_account_not_support": "當前帳號不支持該網絡",
+  "@current_account_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_network_not_support": "當前網絡不支持該帳號",
+  "@current_network_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_import": "請選擇需要導入的網絡",
+  "@please_select_need_network_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_export": "請選擇需要導出的網絡",
+  "@please_select_need_network_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_main_network": "請選擇主網",
+  "@please_select_main_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_the_wallet": "已存在該錢包",
+  "@have_the_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  }
+
+}

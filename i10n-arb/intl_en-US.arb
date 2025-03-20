@@ -1,0 +1,3682 @@
+{
+  "@@last_modified": "2023-10-26T00:10:51.766481",
+  "@@locale": "en-US",
+  "title": "TokenBuff",
+  "@title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed_operation": "Operation failed",
+  "@failed_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "successful_operation": "Operation successful",
+  "@successful_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "tips": "Tips",
+  "@tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amicable_tips": "Friendly tips",
+  "@amicable_tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "loading": "Loading",
+  "@loading": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "next": "Next",
+  "@next": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login": "Login",
+  "@login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_logout": "Are you sure you want to log out?",
+  "@sure_logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_account": "Are you sure you want to delete your account?",
+  "@sure_delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_account": "Delete Account",
+  "@delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "phone_number": "Phone Number",
+  "@phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "email": "Email",
+  "@email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "facebook": "Facebook",
+  "@facebook": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whatapp": "WhatsApp",
+  "@whatapp": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "trade": "Trade",
+  "@trade": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "balance": "Balance",
+  "@balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mine": "Mine",
+  "@mine": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manage_money": "Manage Money",
+  "@manage_money": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_phone_number": "Please enter your phone number",
+  "@please_enter_your_phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_email": "Please enter your email",
+  "@please_enter_your_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_new_email": "Please enter your new email",
+  "@please_enter_your_new_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_password": "Login Password",
+  "@login_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_language": "Change Language",
+  "@change_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "second": "Second",
+  "@second": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password": "Password",
+  "@password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search": "Search",
+  "@search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "forget_password": "Forgot Password",
+  "@forget_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "none_data": "No data available",
+  "@none_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_for_country": "Search for country code",
+  "@search_for_country": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "get_verification_code": "Get Verification Code",
+  "@get_verification_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "advanced_chart": "Advanced chart with\nreal-time data",
+  "@advanced_chart": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "track_crypto": "Track your crypto positions and\nget access to analysis tools.",
+  "@track_crypto": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_wallet": "Import Wallet",
+  "@import_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_import_success": "Imported wallet successfully",
+  "@wallet_import_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_create_success": "Created wallet successfully",
+  "@wallet_create_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_create_wallet": "Create New Wallet",
+  "@new_create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet": "Create Wallet",
+  "@create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_import": "Import Mnemonic",
+  "@mnemonic_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key_import": "Import Private Key",
+  "@private_key_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_mnemonic": "Please import mnemonic",
+  "@please_import_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_private_key": "Please import private key",
+  "@please_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_name": "Wallet Name",
+  "@wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_wallet_name": "Enter wallet name",
+  "@enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_are_different": "Passwords are different",
+  "@passwords_are_different": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_not_digits": "Enter password, at least 8 digits",
+  "@enter_password_not_digits": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_token_password": "Set TokenBuff Password",
+  "@set_token_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_mnemonic_or_scan": "Enter mnemonic or scan QR code, please pay attention to case sensitivity",
+  "@enter_mnemonic_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_observer_wallet": "Enter observer wallet address",
+  "@enter_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_password": "Confirm Password",
+  "@confirm_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_read_and_agree": "I have read and agree to",
+  "@already_read_and_agree": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "user_agreement": "User Agreement",
+  "@user_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "need_camera_permission": "Camera permission is required to scan QR code",
+  "@need_camera_permission": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whether_enable_biometric_login": "Enable biometric login?",
+  "@whether_enable_biometric_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_agree_agreement": "Please agree to the agreement",
+  "@please_agree_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet": "Wallet",
+  "@wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat": "Chat",
+  "@chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join": "Join",
+  "@join": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "dapps": "DApps",
+  "@dapps": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account": "Transfer",
+  "@transfer_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment": "Payment",
+  "@payment": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "convert": "Convert",
+  "@convert": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_network": "Select Network",
+  "@select_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "show_test_network": "Show Test Network",
+  "@show_test_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_network": "Add Network",
+  "@add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_account": "Select Account",
+  "@select_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_language": "Select Language",
+  "@select_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_member": "Select Member",
+  "@select_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_token": "Select Token",
+  "@select_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash": "The best practice is to write down the mnemonic on paper and store it in a secure place",
+  "@mnemonic_stash": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_mnemonic": "Backup Mnemonic",
+  "@backup_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after1": "After copying the mnemonic,",
+  "@copy_mnemonic_after1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after2": "Do not open other applications",
+  "@copy_mnemonic_after2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after3": "to avoid being read from the clipboard",
+  "@copy_mnemonic_after3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic1": "Do not paste the mnemonic in",
+  "@not_paste_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic2": "any internet-connected application",
+  "@not_paste_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic3": "Do not use",
+  "@not_paste_mnemonic3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic4": "any cloud storage or chat tools for backup",
+  "@not_paste_mnemonic4": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic1": "Do not share your mnemonic with anyone. Please note that",
+  "@not_share_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic2": "We will never ask for your mnemonic",
+  "@not_share_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_remind": "\n• Do not disclose your mnemonic to anyone\n• Once the mnemonic is lost, your assets cannot be recovered\n• Do not backup and save the mnemonic through screenshots or network transmission\n• In any situation, do not uninstall the wallet app easily",
+  "@mnemonic_remind": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash2": "Write down your mnemonic on a piece of paper and store it in a secure place. The mnemonic is used to recover and reset your wallet password. Please copy the mnemonic accurately and store it securely.",
+  "@mnemonic_stash2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "later": "Later",
+  "@later": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verify_mnemonic": "Verify Mnemonic",
+  "@verify_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fill_mnemonic": "Please fill in the mnemonic in the order you backed up",
+  "@fill_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_check_failed": "Mnemonic verification failed",
+  "@mnemonic_check_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_check_success": "Mnemonic verification successful",
+  "@mnemonic_check_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "successfully_protected_your_wallet": "You have successfully protected your wallet. Remember to keep your mnemonic safe, as it cannot be recovered if lost! You can always back up your mnemonic by going to Settings -> Wallet Management -> Select Wallet -> Export Mnemonic",
+  "@successfully_protected_your_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "start_use_app": "Start using TokenBuff",
+  "@start_use_app": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_network": "Hot Networks",
+  "@hot_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manually_add_network": "Manually Add Network",
+  "@manually_add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_name": "Network Name",
+  "@network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_network_name": "Please enter the network name",
+  "@please_enter_network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_rpc_url": "New RPC URL",
+  "@new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_new_rpc_url": "Please enter the RPC URL",
+  "@please_enter_new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chain_id": "Chain ID",
+  "@chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_chain_id": "Please enter the Chain ID",
+  "@please_enter_chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "currency_symbol": "Currency Symbol",
+  "@currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_currency_symbol": "Please enter the currency symbol",
+  "@please_enter_currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser": "Blockchain Browser",
+  "@blockchain_browser": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser_url": "Blockchain Browser URL (optional)",
+  "@blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_blockchain_browser_url": "Enter the blockchain browser URL",
+  "@enter_blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_success": "Add successful",
+  "@add_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "do_not_click_frequently": "Please do not click frequently",
+  "@do_not_click_frequently": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_token": "Add Token",
+  "@add_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_token": "Hot Tokens",
+  "@hot_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_token": "Custom Token",
+  "@custom_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_or_create": "Import & Create",
+  "@import_or_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_method": "Creation Method",
+  "@create_method": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend": "Recommend",
+  "@recommend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "synchronize_wallet_to_network": "Synchronize wallets from other networks to this network",
+  "@synchronize_wallet_to_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_import_private_key": "No need to import private key, enter the account or corresponding public key to import",
+  "@no_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_observer_wallet": "Add Observer Wallet",
+  "@add_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_have_wallet_to_create": "Don't have a wallet? Create one now",
+  "@not_have_wallet_to_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "synchronization_with_evm": "One-click wallet creation, automatically synchronize EVM network",
+  "@synchronization_with_evm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet_count": "Enter the number of wallets to create (optional)",
+  "@create_wallet_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_create_count": "Create up to 10 wallets at a time, default is 1",
+  "@max_create_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_use_biometrics": "Please authorize the use of biometrics",
+  "@authorize_use_biometrics": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verification_failed": "Verification failed",
+  "@verification_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_address": "Token Address",
+  "@token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_token_address": "Please enter the token address",
+  "@please_enter_token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_symbol": "Token Symbol",
+  "@token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_token_symbol": "Please enter the token symbol",
+  "@please_enter_token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "decimal_places": "Decimal Places",
+  "@decimal_places": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "observer_wallet": "Observer Wallet",
+  "@observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account_record": "Transfer Records",
+  "@transfer_account_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "direct_transfer": "Direct Transfer",
+  "@direct_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_transfer": "Address Book Transfer",
+  "@address_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_transfer": "Scan Transfer",
+  "@scan_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_history": "Transfer History",
+  "@transfer_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "receive_address": "Receive Address",
+  "@receive_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_or_paste_address": "Enter or paste wallet address",
+  "@enter_or_paste_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_amount": "Transfer Amount",
+  "@transfer_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all": "All",
+  "@all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in": "Transfer In",
+  "@transfer_in": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_out": "Transfer Out",
+  "@transfer_out": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_balance": "Wallet Balance",
+  "@wallet_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_fee": "Network Fee",
+  "@network_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network": "Network",
+  "@network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "me": "Me",
+  "@me": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_update": "s to update",
+  "@after_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "estimated_cost": "Estimated Cost",
+  "@estimated_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_cost": "Max Cost",
+  "@max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_number": "Please enter a number",
+  "@please_enter_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "estimated_cost_and_max_cost": "Estimated Cost: The cost to be paid under normal circumstances\nMax Cost: The maximum acceptable cost, adjustable due to network fluctuations",
+  "@estimated_cost_and_max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_dapp_or_url": "Please enter website url",
+  "@search_dapp_or_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_manage": "Wallet Management",
+  "@wallet_manage": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_setting": "Security Settings",
+  "@use_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "help_feedback": "Help & Feedback",
+  "@help_feedback": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "newbie_guide": "Newbie Guide",
+  "@newbie_guide": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "about_us": "About Us",
+  "@about_us": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_success": "Copy Successfully",
+  "@copy_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_mnemonic": "Export Mnemonic",
+  "@export_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_private": "Export Private Key",
+  "@export_private": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_wallet": "Delete Wallet",
+  "@delete_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw": "Withdraw",
+  "@withdraw": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw_message": "Withdrew a message",
+  "@withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_wallet_name": "Change Wallet Name",
+  "@change_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_wallet_name": "Please enter wallet name",
+  "@please_enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_delete": "Enter 'Delete' to confirm wallet deletion",
+  "@enter_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter": "Please enter",
+  "@please_enter": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_delete": "Enter password to confirm wallet deletion",
+  "@enter_password_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password": "Enter password",
+  "@enter_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "language": "Language",
+  "@language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "monetary_unit": "Monetary Unit",
+  "@monetary_unit": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic": "Copy Mnemonic",
+  "@copy_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_careful_export": "The private key is not encrypted. Please export it with caution and make a secure backup. When backing up the private key, make sure there are no other people around!",
+  "@private_careful_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "click_show_qr": "Click to show QR code of private key",
+  "@click_show_qr": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "plaintext_private_key": "Plaintext Private Key",
+  "@plaintext_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safety_reminder": "Safety Reminder",
+  "@safety_reminder": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy": "Copy",
+  "@copy": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key": "Copy Private Key",
+  "@copy_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_private_key": "Backup Private Key",
+  "@backup_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_illegal": "Invalid address",
+  "@address_illegal": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key_after": "After copying the private key, please keep it safe. Otherwise, your assets may be lost.",
+  "@copy_private_key_after": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "session": "Session",
+  "@session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hold_talk": "Hold to Talk",
+  "@hold_talk": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "business_card": "Business Card",
+  "@business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "voice_call": "Voice Call",
+  "@voice_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_call": "Video Call",
+  "@video_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "take_photo": "Take Photo",
+  "@take_photo": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "album": "Album",
+  "@album": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video": "Video",
+  "@video": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "yesterday": "Yesterday",
+  "@yesterday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_friend": "Add Friend",
+  "@add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_group_chat": "Create Group Chat",
+  "@create_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan": "Scan",
+  "@scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat_info": "Chat Info",
+  "@chat_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nickname_or_address": "Enter nickname or wallet address to search",
+  "@enter_nickname_or_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "say_hello": "Say Hello",
+  "@say_hello": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "topping": "Pin",
+  "@topping": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "share_card": "Share Card",
+  "@share_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_chat_record": "Clear Chat Record",
+  "@clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_clear_chat_record": "Are you sure you want to clear the chat record?",
+  "@sure_clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "auto_clear": "Auto Clear",
+  "@auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_session": "Delete Session",
+  "@delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_session": "Are you sure you want to delete this session?",
+  "@sure_delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_this_network": "Do you want to add this network?",
+  "@add_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_this_network": "Do you want to delete this network?",
+  "@delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_delete_this_network": "After deletion, the assets will remain unchanged. If you add the network again, the assets will still exist in the current wallet.",
+  "@after_delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_this_network": "This network will be available in TokenBuff.\nTokenBuff does not guarantee custom networks or their use cases.",
+  "@use_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "show_name": "Show Name",
+  "@show_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_url": "Network URL",
+  "@network_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "approve": "Approve",
+  "@approve": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_address_search": "Enter contract address to search and add token",
+  "@enter_contract_address_search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_token_name": "Search token name/contract/project name",
+  "@enter_contract_token_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_detail": "Token Detail",
+  "@token_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "property_balance": "Asset Balance",
+  "@property_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_detail": "Transaction Detail",
+  "@transaction_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "finish": "Finish",
+  "@finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed": "Failed",
+  "@failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"in_transaction": "In Transaction",
+"@in_transaction": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"time": "Time",
+"@time": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"transaction_id": "Transaction ID",
+"@transaction_id": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"transfer_in_address": "Transfer In Address",
+"@transfer_in_address": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"collection_money": "Collection",
+"@collection_money": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"transfer_in_property": "Only transfer %s related assets to this address",
+"@transfer_in_property": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"collection_address": "Collection Address",
+"@collection_address": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"save_collection_code": "Save Collection Code",
+"@save_collection_code": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"save": "Save",
+"@save": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"save_success": "Save Successfully",
+"@save_success": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"password_error": "Incorrect Password",
+"@password_error": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"transfer_failed": "Transfer Failed",
+"@transfer_failed": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"transfer_to_contact": "Transfer to Contact",
+"@transfer_to_contact": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"community_name": "Community Name",
+"@community_name": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"join_community": "Join Community",
+"@join_community": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"see_more": "See More",
+"@see_more": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"cover": "Cover",
+"@cover": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"name": "Name",
+"@name": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"mingzi": "Name",
+"@mingzi": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"introduction": "Introduction",
+"@introduction": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"message_not_disturb": "Do Not Disturb",
+"@message_not_disturb": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"clear_history_message": "Clear Chat History",
+"@clear_history_message": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"select_auto_clear_history": "Select Auto Clear History",
+"@select_auto_clear_history": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"exit": "Exit",
+"@exit": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"invite_new_member": "Invite New Member",
+"@invite_new_member": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"all_member": "All Members",
+"@all_member": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"remove_member": "Remove Member",
+"@remove_member": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"search_member_name": "Search Member by Remark, Name, or Address",
+"@search_member_name": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"voice": "Voice",
+"@voice": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"picture": "Picture",
+"@picture": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"edit_info": "Edit Information",
+"@edit_info": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"user_in_here": "%s users are here",
+"@user_in_here": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"only_owner_modify_name": "Only the group owner can modify the group name",
+"@only_owner_modify_name": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"group_name_cannot_empty": "Group name cannot be empty",
+"@group_name_cannot_empty": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"sure_delete_chat_history": "Are you sure you want to delete the chat history?",
+"@sure_delete_chat_history": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"sure_exit_group": "Are you sure you want to exit the group?",
+"@sure_exit_group": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"update_to_last_version": "Update to the latest version",
+"@update_to_last_version": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"already_last_version": "Already the latest version",
+"@already_last_version": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"hello": "Hello",
+"@hello": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"no_clear": "Do Not Clear",
+"@no_clear": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"one_day": "1 day",
+"@one_day": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"three_day": "3 days",
+"@three_day": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"one_week": "1 week",
+"@one_week": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"one_month": "1 month",
+"@one_month": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+
+
+"notice": "Notice",
+  "@notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height_explain": "Block Height: A higher value indicates better synchronization of node data and greater stability. When node speeds are similar, choosing a higher block height provides a better experience.",
+  "@block_height_explain": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "node_speed": "Node Speed",
+  "@node_speed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fast": "Fast",
+  "@fast": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "middle": "Medium",
+  "@middle": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "slow": "Slow",
+  "@slow": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend_node": "Recommended Node",
+  "@recommend_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height": "Block Height",
+  "@block_height": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+
+  "answer": "Answer",
+  "@answer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ring_off": "Hang up",
+  "@ring_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_open": "Microphone on",
+  "@microphone_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_off": "Microphone off",
+  "@microphone_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_open": "Speaker on",
+  "@speaker_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_off": "Speaker off",
+  "@speaker_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "canceled": "Canceled",
+  "@canceled": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "call_duration": "Call duration",
+  "@call_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_duration": "Video duration",
+  "@video_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_open": "Camera on",
+  "@camera_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_off": "Camera off",
+  "@camera_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "share_to": "Share to",
+  "@share_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_unable_user": "Unable to find the user",
+  "@search_unable_user": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_withdraw_message": "You withdrew a message",
+  "@you_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "side_withdraw_message": "The other party withdrew a message",
+  "@side_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_select": "Select all",
+  "@all_select": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text1": "One-stop Web3 social",
+  "@login_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text2": "Multi-dimensional security services",
+  "@login_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text3": "Use a professional L2 wallet",
+  "@login_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text1": "Friend transfers, million people community, low-latency audio and video calls",
+  "@login_sub_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text2": "One-click query to remove authorization, token security check",
+  "@login_sub_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text3": "Decentralized social wallet based on WEB3 development",
+  "@login_sub_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "can_use_wallet": "Congratulations, you can use the wallet now!",
+  "@can_use_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_code": "Scan Code",
+  "@scan_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe_setting": "Security Settings",
+  "@safe_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_friend": "Invite Friends",
+  "@invite_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "check_update": "Check for Updates",
+  "@check_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_node": "Select Node",
+  "@select_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hello_welcome": "Hello, welcome to TokenBuff",
+  "@hello_welcome": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password": "Current Password",
+  "@current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_password": "Change Password",
+  "@change_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_current_password": "Enter Current Password",
+  "@enter_current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_password": "Set Password",
+  "@set_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password": "Please set a new password",
+  "@set_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_new_password": "Confirm New Password",
+  "@confirm_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password_again": "Please confirm the new password",
+  "@set_new_password_again": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password_incorrect": "Current password is incorrect",
+  "@current_password_incorrect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_not_match": "The new passwords do not match",
+  "@passwords_not_match": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_success": "Change successfully",
+  "@change_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history": "Clear all chat history",
+  "@clear_all_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history_tip": "Clearing all history will delete both text, audio and video call, and voice message chat records. The data cannot be recovered after cleaning. Are you sure you want to clear all history?",
+  "@clear_all_history_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "official_channels": "Official Channels",
+  "@official_channels": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally1": "I understand that the password is only saved locally on this device,",
+  "@password_only_saved_locally1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally2": "and cannot be recovered if forgotten",
+  "@password_only_saved_locally2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_cancel_send": "Release to cancel sending",
+  "@let_go_cancel_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_send_message": "Release to send message",
+  "@let_go_send_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "person_business_card": "Personal Business Card",
+  "@person_business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_poster": "Save Poster",
+  "@save_poster": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_qrcode": "My QR code",
+  "@my_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_add_friend": "Scan to add me as your TokenBuff friend",
+  "@scan_add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_qrcode": "Save QR Code",
+  "@save_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+    "not_developed": "Not yet developed",
+    "@not_developed": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+    "transfer_must_greater_0": "Transfer amount must be greater than 0",
+    "@transfer_must_greater_0": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+    "transfer_out_address": "Transfer Out Address",
+    "@transfer_out_address": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+  "not_updated": "Not Updated",
+  "@not_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "immediate_updated": "Update Now",
+  "@immediate_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "find_new_version": "New version found",
+  "@find_new_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_transfer": "Wallet Transfer",
+  "@wallet_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer": "Transfer",
+  "@transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_success": "Transfer successfully",
+  "@transfer_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_submitted": "Transfer submitted",
+  "@transfer_submitted": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"denial": "Denial",
+"@denial": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"apply_info_sign": "Apply for Information Signing",
+"@apply_info_sign": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"message": "Message",
+"@message": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"sign_wallet": "Sign Wallet",
+"@sign_wallet": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"unable_verify_token": "Unable to Verify the Authenticity of %s Custom Token. Please Confirm the Accuracy of the Token Contract You Added.",
+"@unable_verify_token": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"contract_address": "Contract Address",
+"@contract_address": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"remark": "Remark",
+"@remark": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"modify_remark": "Modify Remark",
+"@modify_remark": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+"relay": "Relay",
+"@relay": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+},
+  "relay_to": "Relay To",
+  "@relay_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "identify_qr_code": "Identify QR Code",
+  "@identify_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_qr_code": "Group QR Code",
+  "@group_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_code_join_group": "Scan to Join Group with TokenBuff App",
+  "@scan_code_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_info": "Transaction Information",
+  "@transaction_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_transfer_authorize": "Apply for %s Transfer Authorization",
+  "@apply_transfer_authorize": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_address": "Authorized Address",
+  "@authorize_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_group_nickname": "My Group Nickname",
+  "@my_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_group_nickname": "Modify Group Nickname",
+  "@modify_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_address": "Payment Address",
+  "@payment_address": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "transfer_out_now": "Transferring Out",
+  "@transfer_out_now": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "request_sign": "Request Signature",
+  "@request_sign": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "wallet_address": "Wallet Address",
+  "@wallet_address": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "sign_content": "Sign Content",
+  "@sign_content": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "switch_network": "Switch Network",
+  "@switch_network": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "sure_switch_network": "Detected that you have added %s. Do you want to switch to this network?",
+  "@sure_switch_network": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "network_not_detected": "Network Not Detected",
+  "@network_not_detected": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "authorize_number": "Authorization Amount",
+  "@authorize_number": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "data_detail": "Data Details",
+  "@data_detail": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "my_dapps": "My DApps",
+  "@my_dapps": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "more": "More",
+  "@more": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "collect": "Collect",
+  "@collect": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "none_collect": "No Collections",
+  "@none_collect": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "none_record": "No Records",
+  "@none_record": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "latest_visited": "Latest Visited",
+  "@latest_visited": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "history_record": "History Record",
+  "@history_record": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "refresh": "Refresh",
+  "@refresh": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "copy_url": "Copy URL",
+  "@copy_url": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "clear_cache": "Clear Cache",
+  "@clear_cache": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "community": "Community",
+  "@community": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "related_group": "Related Group",
+  "@related_group": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "dapp_service": "DApp service provided by %s",
+  "@dapp_service": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "close": "Close",
+  "@close": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "copy_failed": "Copy Failed",
+  "@copy_failed": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "unlimited": "Unlimited",
+  "@unlimited": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "transaction_number": "Transaction Number",
+  "@transaction_number": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "paste": "Paste",
+  "@paste": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_collected": "Not yet collected",
+  "@not_collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "distinguish_case": "Incorrect input, please distinguish case",
+  "@distinguish_case": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cannot_access": "Cannot access",
+  "@cannot_access": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_check_network_resend": "Please check the network and resend",
+  "@please_check_network_resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_send_failed": "Message sending failed",
+  "@message_send_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "resend": "Resend",
+  "@resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insufficient_gas_fee": "Insufficient gas fee",
+  "@insufficient_gas_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collected": "Collected",
+  "@collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+ },
+  "enter_private_key_or_scan": "Enter the private key or scan the QR code, please pay attention to capitalization",
+  "@enter_private_key_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic": "Mnemonic",
+  "@mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key": "Private key",
+  "@private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "the_other_side_offline": "Counterpart offline",
+  "@the_other_side_offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "online": "Online",
+  "@online": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "offline": "Offline",
+  "@offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_notice": "Group notice",
+  "@group_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_title": "Enter title",
+  "@enter_title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_notice_content": "Enter notice content",
+  "@enter_notice_content": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "publish_successful": "Publish successfully",
+  "@publish_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_want_delete_notice": "Are you sure you want to delete this notice?",
+  "@sure_want_delete_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_successful": "Delete successful",
+  "@delete_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_day": "Last login %s days ago",
+  "@last_login_in_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_hour": "Last login %s hours ago",
+  "@last_login_in_hour": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_minute": "Online %s minutes ago",
+  "@last_login_in_minute": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe": "Safe",
+  "@safe": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_morning": "Good morning!",
+  "@good_morning": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_noon": "Good noon!",
+  "@good_noon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_afternoon": "Good afternoon!",
+  "@good_afternoon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_evening": "Good evening!",
+  "@good_evening": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token": "Token",
+  "@token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "turnover": "Transactions",
+  "@turnover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "destination": "Destination",
+  "@destination": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_nft": "Add NFT",
+  "@add_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_nft": "Hot NFT",
+  "@hot_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_nft": "Custom NFT",
+  "@custom_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nft_address": "Enter NFT address",
+  "@enter_nft_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "people": "People",
+  "@people": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_join_group": "Invite to join group",
+  "@invite_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_the_group_chat": "Join group chat",
+  "@join_the_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_group_tip": "1. Do not grant permissions to Dapp links sent by users in the group without caution, be aware of the risk of token theft.\n\n2. Protect your private keys and recovery phrases, do not copy or forward them to others without discretion.",
+  "@join_group_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_all": "View all",
+  "@view_all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recent_login": "Recently logged in",
+  "@recent_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "file": "File",
+  "@file": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_added": "Token added",
+  "@token_added": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_error": "Network error, data cannot be displayed",
+  "@network_error": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key_illegal": "Invalid private key",
+  "@private_key_illegal": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_envelope": "Send envelope",
+  "@send_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fortune_envelope": "Lucky envelope",
+  "@fortune_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "general_envelope": "General envelope",
+  "@general_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_currency": "Select currency",
+  "@select_currency": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "balance2": "Balance",
+  "@balance2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_number": "Number of envelopes",
+  "@envelope_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "digital_envelope": "Digital envelope",
+  "@digital_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_number": "Enter number",
+  "@enter_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_luck": "Wishing you good luck and prosperity",
+  "@good_luck": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insert_money_to_envelope": "Insert money into envelope",
+  "@insert_money_to_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "master_envelope": "%s's envelope",
+  "@master_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "open": "Open",
+  "@open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_detail": "Envelope details",
+  "@envelope_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_total": "Received total",
+  "@received_total": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_total": "Sent total",
+  "@send_total": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_envelope": "Received envelopes",
+  "@received_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_out_envelope": "Sent envelopes",
+  "@send_out_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "browser": "Browser",
+  "@browser": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "release_sending": "Release to send",
+  "@release_sending": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "individual_amount": "Individual amount",
+  "@individual_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "compete": "Compete",
+  "@compete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_envelope_count": "Received %s envelopes",
+  "@received_envelope_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_envelope_count": "Sent %s envelopes",
+  "@send_envelope_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_snatched": "You have already snatched this envelope",
+  "@already_snatched": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_count": "Received %s/%s, total %s/%s %s",
+  "@received_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_receive_finish": "Oops! The envelope has been fully distributed",
+  "@envelope_receive_finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insufficient_balance": "Insufficient balance",
+  "@insufficient_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_your_envelope": "%s received your _envelope",
+  "@received_your_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_your_envelope_finish": "%s received your _envelope_, and your envelope has been fully distributed",
+  "@received_your_envelope_finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_envelope": "Create envelope",
+  "@create_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "receive_envelope": "Receive envelope",
+  "@receive_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope": "Envelope",
+  "@envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join": "Apply to join",
+  "@apply_join": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join_send": "Join request has been sent, please wait for review",
+  "@apply_join_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_admin": "Group Admin",
+  "@group_admin": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "open_group_verify": "Open join request",
+  "@open_group_verify": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager": "Group Manager",
+  "@group_manager": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip1": "Managers can assist the group owner in managing the group, including the ability to post group announcements and remove group members.",
+  "@group_manager_tip1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip2": "Only the group owner has the ability to set managers and dissolve the group.",
+  "@group_manager_tip2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip3": "Up to 3 managers can be set.",
+  "@group_manager_tip3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remove": "Remove",
+  "@remove": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_remove": "Confirm removal of (%s) manager?",
+  "@confirm_remove": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_apply_notice": "Group join request notification",
+  "@group_apply_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_group_apply_notice": "You have unread notification messages",
+  "@have_group_apply_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join_to": "Apply to join %s",
+  "@apply_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "agreed": "Agreed",
+  "@agreed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "rejected": "Rejected",
+  "@rejected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "agreed_join_to": "Do you agree to let %s join the group?",
+  "@agreed_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "rejected_join_to": "Do you reject %s from joining the group?",
+  "@rejected_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_master": "Group Owner",
+  "@group_master": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ban_speak": "Ban Speak",
+  "@ban_speak": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_banned_speak": "You are banned from speaking",
+  "@you_banned_speak": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "roger": "Roger",
+  "@roger": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_send": "Confirm to send?",
+  "@sure_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_pay": "Wallet Payment",
+  "@wallet_pay": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_expired_notice": "Envelope Expired Notice",
+  "@envelope_expired_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refund": "Amount to be Refunded",
+  "@amount_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_reason": "Refund Reason",
+  "@refund_reason": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_not_been_claimed": "Red envelope has not been claimed for over 24 hours",
+  "@envelope_has_not_been_claimed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "expiration_time": "Expiration Time",
+  "@expiration_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_time": "Payment Time",
+  "@payment_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_detail": "View Details",
+  "@view_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_group_send": "Envelope - Send Group Envelope",
+  "@envelope_group_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_state": "Current State",
+  "@current_state": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_unfinished": "Unfinished",
+  "@envelope_unfinished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_finished": "Finished",
+  "@envelope_finished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refunded": "Refunded",
+  "@envelope_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund": "Refund",
+  "@refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_time": "Refund Time",
+  "@refund_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_amount": "Refund Amount",
+  "@refund_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refund": "Digital Envelope - Refund",
+  "@envelope_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_residue_envelope": "Refund Unfinished Envelope",
+  "@refund_residue_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_expired": "This envelope has expired",
+  "@envelope_has_expired": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_refunded": "This envelope has been refunded",
+  "@envelope_has_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you": "You",
+  "@you": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "quote": "Quote",
+  "@quote": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refunded": "Refunded amount",
+  "@amount_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_not_display": "[This message type cannot be displayed]",
+  "@message_not_display": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "multiple": "Multiple",
+  "@multiple": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_message_num": "Delete %s messages",
+  "@delete_message_num": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_message": "Are you sure you want to delete this message?",
+  "@confirm_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_messages": "Are you sure you want to delete these messages?",
+  "@confirm_delete_messages": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_message": "Delete for %s simultaneously",
+  "@simultaneously_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_members": "Delete for other group members simultaneously",
+  "@simultaneously_delete_messages_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_all_members": "Delete for all group members simultaneously",
+  "@simultaneously_delete_messages_all_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "text_length_long": "The text you entered is too long to send",
+  "@text_length_long": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends": "Adding friends is prohibited in the group",
+  "@no_adding_friends": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends_tip": "Adding friends is prohibited in the group, you cannot add friends in the group",
+  "@no_adding_friends_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirming_blockchain_data": "Confirming blockchain data...",
+  "@confirming_blockchain_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "contacts_book": "Contacts Book",
+  "@contacts_book": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_chat": "Group Chat",
+  "@group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_save_your_password": "This password is only for the security of your wallet. TokenBuff does not save your password. Please remember and keep your password safe!",
+  "@not_save_your_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "security_risks_present": "The smartphone system has been compromised and may have security risks. Please use it with caution.",
+  "@security_risks_present": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "done": "Done",
+  "@done": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear": "Clear",
+  "@clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "setup_auto_clear": "%s has set to automatically clear messages within %s days.",
+  "@setup_auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_call_invitation": "You have a call invitation",
+  "@have_call_invitation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_account_not_support": "The current account does not support this network",
+  "@current_account_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_network_not_support": "The current network does not support this account",
+  "@current_network_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_import": "Please select the network you need to import",
+  "@please_select_need_network_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_export": "Please select the network you need to export",
+  "@please_select_need_network_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_main_network": "Please select the main network",
+  "@please_select_main_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_the_wallet": "This wallet already exists",
+  "@have_the_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  }
+
+
+}
+
+
+
+

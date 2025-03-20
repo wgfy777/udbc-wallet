@@ -1,0 +1,3697 @@
+{
+  "@@last_modified": "2023-10-26T00:47:02.199592",
+  "@@locale": "ja-JP",
+  "title": "TokenBuff",
+  "@title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed_operation": "操作に失敗しました",
+  "@failed_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "successful_operation": "操作が成功しました",
+  "@successful_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "tips": "ヒント",
+  "@tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amicable_tips": "親切なヒント",
+  "@amicable_tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "loading": "ロード中",
+  "@loading": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "next": "次へ",
+  "@next": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login": "ログイン",
+  "@login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "logout": "ログアウト",
+  "@logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_logout": "ログアウトしますか？",
+  "@sure_logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_account": "アカウントを削除しますか？",
+  "@sure_delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_account": "アカウントを削除",
+  "@delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "phone_number": "電話番号",
+  "@phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "email": "メール",
+  "@email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "facebook": "Facebook",
+  "@facebook": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whatapp": "Whatapp",
+  "@whatapp": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "trade": "取引",
+  "@trade": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "balance": "資産",
+  "@balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mine": "マイページ",
+  "@mine": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manage_money": "資産管理",
+  "@manage_money": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "please_enter_your_phone_number": "携帯番号を入力してください",
+  "@please_enter_your_phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_email": "メールアドレスを入力してください",
+  "@please_enter_your_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_new_email": "新しいメールアドレスを入力してください",
+  "@please_enter_your_new_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_password": "ログインパスワード",
+  "@login_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_language": "言語切り替え",
+  "@change_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "second": "秒",
+  "@second": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password": "パスワード",
+  "@password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search": "検索",
+  "@search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cancel": "キャンセル",
+  "@cancel": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm": "確認",
+  "@confirm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "forget_password": "パスワードを忘れた場合",
+  "@forget_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "none_data": "データがありません",
+  "@none_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_for_country": "国を検索",
+  "@search_for_country": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "get_verification_code": "認証コードを取得",
+  "@get_verification_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "advanced_chart": "リアルタイムデータを使用した\n高度なチャート",
+  "@advanced_chart": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "track_crypto": "暗号通貨のポジションを追跡し、\n分析ツールにアクセスできます。",
+  "@track_crypto": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_wallet": "ウォレットのインポート",
+  "@import_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_import_success": "ウォレットのインポートに成功しました",
+  "@wallet_import_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_create_success": "ウォレットの作成に成功しました",
+  "@wallet_create_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_create_wallet": "新しいウォレットの作成",
+  "@new_create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet": "ウォレットを作成",
+  "@create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_import": "ニーモニックのインポート",
+  "@mnemonic_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "private_key_import": "プライベートキーのインポート",
+  "@private_key_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_mnemonic": "ニーモニックをインポートしてください",
+  "@please_import_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_private_key": "プライベートキーをインポートしてください",
+  "@please_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_name": "ウォレット名",
+  "@wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_wallet_name": "ウォレット名を入力してください",
+  "@enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_are_different": "パスワードが一致しません",
+  "@passwords_are_different": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_not_digits": "8桁以上のパスワードを入力してください",
+  "@enter_password_not_digits": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_token_password": "TokenBuffパスワードを設定",
+  "@set_token_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_mnemonic_or_scan": "ニーモニックを入力またはQRコードをスキャンしてください（大文字と小文字に注意）",
+  "@enter_mnemonic_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_observer_wallet": "監視ウォレットのアドレスを入力してください",
+  "@enter_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_password": "パスワードを確認",
+  "@confirm_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_read_and_agree": "私は注意深く読み、同意します",
+  "@already_read_and_agree": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "user_agreement": "利用規約",
+  "@user_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "need_camera_permission": "カメラの許可が必要です",
+  "@need_camera_permission": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whether_enable_biometric_login": "生体認証ログインを有効にしますか？",
+  "@whether_enable_biometric_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_agree_agreement": "利用規約に同意してください",
+  "@please_agree_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "wallet": "ウォレット",
+  "@wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat": "チャット",
+  "@chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join": "参加する",
+  "@join": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "dapps": "DApps",
+  "@dapps": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "settings": "設定",
+  "@settings": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account": "送金",
+  "@transfer_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment": "受け取り",
+  "@payment": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "convert": "交換",
+  "@convert": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_network": "ネットワークを選択",
+  "@select_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "show_test_network": "テストネットワークを表示",
+  "@show_test_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_network": "ネットワークを追加",
+  "@add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_account": "アカウントを選択",
+  "@select_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_language": "言語を選択",
+  "@select_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_member": "メンバーを選択",
+  "@select_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_token": "トークンを選択",
+  "@select_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash": "最適な選択肢は、ニーモニックを紙に書き写して安全な場所に保管することです",
+  "@mnemonic_stash": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_mnemonic": "ニーモニックをバックアップ",
+  "@backup_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after1": "ニーモニックをコピーした後、",
+  "@copy_mnemonic_after1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after2": "他のアプリを開かないでください",
+  "@copy_mnemonic_after2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after3": "クリップボードからの読み取りを防止してください",
+  "@copy_mnemonic_after3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic1": "以下の場所には",
+  "@not_paste_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic2": "インターネットに接続されたアプリで貼り付けないでください",
+  "@not_paste_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "not_paste_mnemonic3": "他の場所には貼り付けないでください",
+  "@not_paste_mnemonic3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic4": "クラウドストレージやチャットツールにバックアップしないでください",
+  "@not_paste_mnemonic4": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic1": "誰ともニーモニックを共有しないでください。注意してください。",
+  "@not_share_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic2": "私たちは決してニーモニックを要求しません",
+  "@not_share_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_remind": "\n• ニーモニックを他の人に教えないでください\n• ニーモニックを失うと、資産を復元することはできません\n• スクリーンショットやネットワーク経由でのバックアップは避けてください\n• 問題が発生した場合、簡単にウォレットアプリをアンインストールしないでください",
+  "@mnemonic_remind": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash2": "パスワード用紙にニーモニックを書き留め、安全な場所に保管してください。ニーモニックはウォレットの復元やパスワードのリセットに使用されます。正確にニーモニックを書き留め、安全な場所に保管してください",
+  "@mnemonic_stash2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "later": "後で行う",
+  "@later": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verify_mnemonic": "ニーモニックの確認",
+  "@verify_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fill_mnemonic": "バックアップしたニーモニックに従って、順番に選択して入力してください",
+  "@fill_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_check_failed": "ニーモニックの確認に失敗しました",
+  "@mnemonic_check_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"mnemonic_check_success": "ニーモニックの確認に成功しました",
+  "@mnemonic_check_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "successfully_protected_your_wallet": "ウォレットの保護に成功しました。ニーモニックを安全に保管してください。紛失した場合は回復できません！バックアップのために、いつでも設定→ウォレット管理→ウォレットの選択→ニーモニックのエクスポートを行うことができます",
+  "@successfully_protected_your_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "start_use_app": "TokenBuff の使用を開始する",
+  "@start_use_app": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_network": "人気のあるネットワーク",
+  "@hot_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manually_add_network": "ネットワークを手動で追加する",
+  "@manually_add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_name": "ネットワーク名",
+  "@network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_network_name": "ネットワーク名を入力してください",
+  "@please_enter_network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_rpc_url": "新しい RPC URL",
+  "@new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_new_rpc_url": "新しい RPC URL を入力してください",
+  "@please_enter_new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chain_id": "チェーン ID",
+  "@chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_chain_id": "チェーン ID を入力してください",
+  "@please_enter_chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "currency_symbol": "通貨記号",
+  "@currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_currency_symbol": "通貨記号を入力してください",
+  "@please_enter_currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser": "ブロックチェーンブラウザ",
+  "@blockchain_browser": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser_url": "ブロックチェーンブラウザの URL（オプション）",
+  "@blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_blockchain_browser_url": "ブロックチェーンブラウザの URL を入力してください",
+  "@enter_blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+
+  "add_success": "追加成功",
+  "@add_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "do_not_click_frequently": "頻繁なクリックはしないでください",
+  "@do_not_click_frequently": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_token": "トークンを追加する",
+  "@add_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_token": "人気のあるトークン",
+  "@hot_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_token": "カスタムトークン",
+  "@custom_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_or_create": "インポートまたは作成",
+  "@import_or_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_method": "作成方法",
+  "@create_method": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend": "おすすめ",
+  "@recommend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "synchronize_wallet_to_network": "他のネットワークウォレットをこのネットワークに同期する",
+  "@synchronize_wallet_to_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_import_private_key": "プライベートキーのインポートは必要ありません。アカウントまたは対応する公開鍵を入力してインポートしてください",
+  "@no_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_observer_wallet": "ウォッチウォレットを追加する",
+  "@add_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_have_wallet_to_create": "まだウォレットがありませんか？今すぐ作成する",
+  "@not_have_wallet_to_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "synchronization_with_evm": "ワンクリックでウォレットを作成し、EVMネットワークを自動同期する",
+  "@synchronization_with_evm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet_count": "作成するウォレットの数を入力してください（オプション）",
+  "@create_wallet_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_create_count": "一度に最大10個のウォレットを作成できます。デフォルトでは1個作成されます",
+  "@max_create_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_use_biometrics": "生体認証の使用を許可してください",
+  "@authorize_use_biometrics": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verification_failed": "検証に失敗しました",
+  "@verification_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_address": "トークンのアドレス",
+  "@token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+"please_enter_token_address": "トークンのアドレスを入力してください",
+  "@please_enter_token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_symbol": "トークンシンボル",
+  "@token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_token_symbol": "トークンシンボルを入力してください",
+  "@please_enter_token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "decimal_places": "小数点以下の桁数",
+  "@decimal_places": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "observer_wallet": "ウォレットを監視する",
+  "@observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account_record": "送金履歴",
+  "@transfer_account_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "direct_transfer": "直接送金",
+  "@direct_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_transfer": "アドレス帳から送金",
+  "@address_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_transfer": "スキャンして送金",
+  "@scan_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_history": "送金履歴",
+  "@transfer_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "receive_address": "受け取りアドレス",
+  "@receive_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_or_paste_address": "アドレスを入力または貼り付けてください",
+  "@enter_or_paste_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_amount": "送金金額",
+  "@transfer_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all": "すべて",
+  "@all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in": "入金",
+  "@transfer_in": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_out": "出金",
+  "@transfer_out": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_balance": "ウォレット残高",
+  "@wallet_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_fee": "ネットワーク手数料",
+  "@network_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network": "ネットワーク",
+  "@network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "me": "私",
+  "@me": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_update": "秒後に更新",
+  "@after_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"estimated_cost": "予想費用",
+  "@estimated_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_cost": "最大費用",
+  "@max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_number": "数量を入力してください",
+  "@please_enter_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "estimated_cost_and_max_cost": "予想費用：通常の場合に支払う必要のあるコスト\n最大費用：ネットワークの変動により許容できる最大コスト、調整可能",
+  "@estimated_cost_and_max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_dapp_or_url": "DAppのアドレスを入力してリンクを開く",
+  "@search_dapp_or_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_manage": "ウォレット管理",
+  "@wallet_manage": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_setting": "設定を使用する",
+  "@use_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "help_feedback": "ヘルプとフィードバック",
+  "@help_feedback": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "newbie_guide": "初心者ガイド",
+  "@newbie_guide": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "about_us": "私たちについて",
+  "@about_us": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_success": "コピーが成功しました",
+  "@copy_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_mnemonic": "ニーモニックのエクスポート",
+  "@export_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_private": "プライベートキーのエクスポート",
+  "@export_private": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+"delete_wallet": "ウォレットを削除",
+  "@delete_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete": "削除",
+  "@delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw": "取り消し",
+  "@withdraw": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw_message": "メッセージを取り消しました",
+  "@withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_wallet_name": "ウォレット名を変更",
+  "@change_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_wallet_name": "ウォレット名を入力してください",
+  "@please_enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_delete": "Deleteを入力してウォレットを削除してください",
+  "@enter_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter": "入力してください",
+  "@please_enter": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_delete": "パスワードを入力してウォレットを削除してください",
+  "@enter_password_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password": "パスワードを入力してください",
+  "@enter_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "language": "言語",
+  "@language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "monetary_unit": "通貨単位",
+  "@monetary_unit": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic": "ニーモニックをコピー",
+  "@copy_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_careful_export": "プライベートキーは暗号化されていません。エクスポートする際は注意し、安全なバックアップを作成してください！プライベートキーをバックアップする際には、周囲に他の人がいないことを確認してください！",
+  "@private_careful_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "click_show_qr": "QRコードを表示するにはクリックしてください",
+  "@click_show_qr": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "plaintext_private_key": "平文のプライベートキー",
+  "@plaintext_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+"safety_reminder": "安全提醒",
+  "@safety_reminder": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy": "コピー",
+  "@copy": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key": "プライベートキーをコピー",
+  "@copy_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_private_key": "プライベートキーをバックアップ",
+  "@backup_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_illegal": "アドレスが無効です",
+  "@address_illegal": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key_after": "プライベートキーをコピーした後、必ずプライベートキーを安全に保管してください。さもないと資産が失われる可能性があります",
+  "@copy_private_key_after": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "session": "セッション",
+  "@session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hold_talk": "話し続ける",
+  "@hold_talk": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "business_card": "名刺",
+  "@business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "voice_call": "音声通話",
+  "@voice_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_call": "ビデオ通話",
+  "@video_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "take_photo": "写真を撮る",
+  "@take_photo": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "album": "アルバム",
+  "@album": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video": "ビデオ",
+  "@video": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "yesterday": "昨日",
+  "@yesterday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_friend": "友達を追加",
+  "@add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+
+ "create_group_chat": "グループチャットを作成",
+  "@create_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan": "スキャン",
+  "@scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat_info": "チャット情報",
+  "@chat_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nickname_or_address": "ニックネームまたはウォレットアドレスを入力して検索",
+  "@enter_nickname_or_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "say_hello": "挨拶する",
+  "@say_hello": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "topping": "トッピング",
+  "@topping": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "share_card": "名刺を共有",
+  "@share_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_chat_record": "チャット履歴をクリア",
+  "@clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_clear_chat_record": "チャット履歴を削除してもよろしいですか？",
+  "@sure_clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "auto_clear": "自動クリア",
+  "@auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_session": "会話を削除",
+  "@delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_session": "この会話を削除しますか？",
+  "@sure_delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_this_network": "このネットワークを追加しますか？",
+  "@add_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_this_network": "このネットワークを削除しますか？",
+  "@delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_delete_this_network": "削除後、資産は変わらず、再度ネットワークを追加すると、資産は現在のウォレットに残ります",
+  "@after_delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_this_network": "これにより、TokenBuffでこのネットワークを使用できるようになります。\nTokenBuffはカスタムネットワークやその使用に対して保証を提供しません。",
+  "@use_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "show_name": "表示名",
+  "@show_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_url": "ネットワークURL",
+  "@network_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+ "approve": "承認",
+  "@approve": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_address_search": "契約アドレスを入力してトークンを検索して追加",
+  "@enter_contract_address_search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_token_name": "トークン名/契約/プロジェクト名を検索",
+  "@enter_contract_token_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_detail": "トークンの詳細",
+  "@token_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "property_balance": "資産残高",
+  "@property_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_detail": "取引詳細",
+  "@transaction_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "finish": "完了",
+  "@finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed": "失敗",
+  "@failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "in_transaction": "取引中",
+  "@in_transaction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "time": "時間",
+  "@time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_id": "取引ID",
+  "@transaction_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in_address": "送信アドレス",
+  "@transfer_in_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collection_money": "受け取る",
+  "@collection_money": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in_property": "このアドレスにのみ%s関連の資産を移動する",
+  "@transfer_in_property": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collection_address": "受け取りアドレス",
+  "@collection_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_collection_code": "受け取りコードを保存",
+  "@save_collection_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save": "保存",
+  "@save": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_success": "保存に成功しました",
+  "@save_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+
+ "password_error": "パスワードエラー",
+  "@password_error": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_failed": "送金に失敗しました",
+  "@transfer_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_to_contact": "連絡先に送金する",
+  "@transfer_to_contact": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "community_name": "コミュニティ名",
+  "@community_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_community": "コミュニティに参加する",
+  "@join_community": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "see_more": "もっと見る",
+  "@see_more": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cover": "カバー",
+  "@cover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "name": "名前",
+  "@name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mingzi": "名前",
+  "@mingzi": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "introduction": "紹介",
+  "@introduction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_not_disturb": "メッセージの通知をオフにする",
+  "@message_not_disturb": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_history_message": "チャット履歴を削除する",
+  "@clear_history_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_auto_clear_history": "自動削除周期を選択する",
+  "@select_auto_clear_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "exit": "退出する",
+  "@exit": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_new_member": "新しいメンバーを招待する",
+  "@invite_new_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_member": "全メンバー",
+  "@all_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remove_member": "メンバーを削除する",
+  "@remove_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_member_name": "メンバーの備考、名前、またはアドレスを検索",
+  "@search_member_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "voice": "音声",
+  "@voice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "picture": "画像",
+  "@picture": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "edit_info": "情報を編集する",
+  "@edit_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+
+
+  "user_in_here": "このグループには%s人のユーザーがいます",
+  "@user_in_here": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [
+    ],
+    "placeholders": {}
+  },
+  "only_owner_modify_name": "グループ名の変更はグループオーナーのみ可能です",
+  "@only_owner_modify_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_name_cannot_empty": "グループ名を入力してください",
+  "@group_name_cannot_empty": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_chat_history": "チャット履歴を削除してもよろしいですか？",
+  "@sure_delete_chat_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_exit_group": "グループから退出しますか？",
+  "@sure_exit_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "update_to_last_version": "最新バージョンに更新する",
+  "@update_to_last_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_last_version": "既に最新バージョンです",
+  "@already_last_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hello": "こんにちは",
+  "@hello": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_clear": "クリアしない",
+  "@no_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_day": "1日",
+  "@one_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "three_day": "3日",
+  "@three_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_week": "1週間",
+  "@one_week": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_month": "1ヶ月",
+  "@one_month": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+
+"notice": "お知らせ",
+  "@notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height_explain": "ブロックの高さ：高い値はノードデータの同期がより完全で安定していることを示します。ノードの速度がほぼ同じ場合、高い高さのノードを選択してより良い体験を得ることができます。",
+  "@block_height_explain": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "node_speed": "ノードの速度",
+  "@node_speed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fast": "速い",
+  "@fast": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "middle": "中間",
+  "@middle": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "slow": "遅い",
+  "@slow": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend_node": "推奨ノード",
+  "@recommend_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height": "ブロックの高さ",
+  "@block_height": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+
+
+  "answer": "応答",
+  "@answer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ring_off": "切断",
+  "@ring_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_open": "マイクオン",
+  "@microphone_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_off": "マイクオフ",
+  "@microphone_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_open": "スピーカーオン",
+  "@speaker_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_off": "スピーカーオフ",
+  "@speaker_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "canceled": "キャンセル済み",
+  "@canceled": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "call_duration": "通話時間",
+  "@call_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_duration": "ビデオ時間",
+  "@video_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_open": "カメラオン",
+  "@camera_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_off": "カメラオフ",
+  "@camera_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "share_to": "共有",
+  "@share_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_unable_user": "ユーザーが見つかりません",
+  "@search_unable_user": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_withdraw_message": "あなたはメッセージを取り消しました",
+  "@you_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "side_withdraw_message": "相手がメッセージを取り消しました",
+  "@side_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_select": "すべて選択",
+  "@all_select": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text1": "ワンストップWeb3ソーシャル",
+  "@login_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text2": "多方面のセキュリティサービス",
+  "@login_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text3": "専門のL2ウォレットを使用",
+  "@login_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text1": "友達への送金、ミリオン人のコミュニティ、低遅延の音声/ビデオ通話",
+  "@login_sub_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text2": "ワンクリックで権限解除のクエリ、トークンの安全チェック",
+  "@login_sub_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text3": "WEB3ベースのLayer2分散型ソーシャルウォレット",
+  "@login_sub_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "can_use_wallet": "おめでとうございます、ウォレットを使用することができます！",
+  "@can_use_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_code": "QRコードをスキャン",
+  "@scan_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe_setting": "セキュリティ設定",
+  "@safe_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_friend": "友達を招待",
+  "@invite_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "check_update": "アップデートを確認",
+  "@check_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_node": "ノードを選択",
+  "@select_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hello_welcome": "こんにちは、TokenBuffへようこそ",
+  "@hello_welcome": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password": "現在のパスワード",
+  "@current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_password": "パスワードの変更",
+  "@change_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_current_password": "現在のパスワードを入力してください",
+  "@enter_current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_password": "パスワードを設定する",
+  "@set_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password": "新しいパスワードを設定してください",
+  "@set_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_new_password": "新しいパスワードを確認してください",
+  "@confirm_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password_again": "新しいパスワードをもう一度設定してください",
+  "@set_new_password_again": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password_incorrect": "現在のパスワードが正しくありません",
+  "@current_password_incorrect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_not_match": "新しいパスワードが一致しません",
+  "@passwords_not_match": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_success": "変更が成功しました",
+  "@change_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history": "すべてのチャット履歴をクリアする",
+  "@clear_all_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history_tip": "クリアすると、テキスト、音声/ビデオ通話、音声メッセージなどの両方向のチャット履歴が削除されます。データをクリアした後は復元できません。クリアしてもよろしいですか？",
+  "@clear_all_history_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "official_channels": "公式チャンネル",
+  "@official_channels": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally1": "パスワードはローカルにのみ保存されます。",
+  "@password_only_saved_locally1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally2": "忘れた場合は取得できません",
+  "@password_only_saved_locally2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_cancel_send": "離すと送信をキャンセル",
+  "@let_go_cancel_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_send_message": "離すとメッセージを送信",
+  "@let_go_send_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "person_business_card": "個人名刺",
+  "@person_business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_poster": "ポスターを保存",
+  "@save_poster": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_qrcode": "マイQRコード",
+  "@my_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_add_friend": "QRコードをスキャンしてTokenBuffの友達を追加しましょう",
+  "@scan_add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_qrcode": "QRコードを保存",
+  "@save_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+    "not_developed": "まだ開発されていません",
+    "@not_developed": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+    "transfer_must_greater_0": "まだ開発されていません",
+    "@transfer_must_greater_0": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+    "transfer_out_address": "送金先アドレス",
+    "@transfer_out_address": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+  "not_updated": "更新しない",
+  "@not_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "immediate_updated": "すぐに更新",
+  "@immediate_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "find_new_version": "新しいバージョンが見つかりました",
+  "@find_new_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_transfer": "ウォレット送金",
+  "@wallet_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer": "送金",
+  "@transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_success": "転送が成功しました",
+  "@transfer_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_submitted": "送金が提出されました",
+  "@transfer_submitted": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "denial": "拒否",
+  "@denial": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_info_sign": "情報の署名申請",
+  "@apply_info_sign": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message": "メッセージ",
+  "@message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_wallet": "署名ウォレット",
+  "@sign_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "unable_verify_token": "%sのカスタムトークンの真正性を確認できません。追加したトークン契約の正確性を確認してください。",
+  "@unable_verify_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "contract_address": "契約アドレス",
+  "@contract_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remark": "備考",
+  "@remark": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_remark": "備考を変更する",
+  "@modify_remark": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "relay": "転送",
+  "@relay": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "relay_to": "転送する",
+  "@relay_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "identify_qr_code": "QRコードを識別する",
+  "@identify_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_qr_code": "グループQRコード",
+  "@group_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_code_join_group": "TokenBuffアプリでスキャンしてグループに参加する",
+  "@scan_code_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_info": "取引情報",
+  "@transaction_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_transfer_authorize": "%sの送金承認を申請する",
+  "@apply_transfer_authorize": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_address": "承認アドレス",
+  "@authorize_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_group_nickname": "私のグループニックネーム",
+  "@my_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_group_nickname": "グループニックネームを変更する",
+  "@modify_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_address": "支払いアドレス",
+  "@payment_address": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "transfer_out_now": "送金中",
+  "@transfer_out_now": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "request_sign": "署名リクエスト",
+  "@request_sign": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "wallet_address": "ウォレットアドレス",
+  "@wallet_address": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "sign_content": "署名内容",
+  "@sign_content": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "switch_network": "ネットワーク切替",
+  "@switch_network": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "sure_switch_network": "%sが追加されました。このネットワークに切り替えますか？",
+  "@sure_switch_network": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "network_not_detected": "ネットワークが検出されません",
+  "@network_not_detected": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "authorize_number": "承認数量",
+  "@authorize_number": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "data_detail": "データの詳細",
+  "@data_detail": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "my_dapps": "マイDApps",
+  "@my_dapps": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "more": "もっと見る",
+  "@more": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "collect": "コレクト",
+  "@collect": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "none_collect": "コレクションなし",
+  "@none_collect": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "none_record": "記録なし",
+  "@none_record": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "latest_visited": "最近の訪問",
+  "@latest_visited": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "history_record": "履歴記録",
+  "@history_record": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "refresh": "更新",
+  "@refresh": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "copy_url": "URLのコピー",
+  "@copy_url": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "clear_cache": "キャッシュのクリア",
+  "@clear_cache": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "community": "コミュニティ",
+  "@community": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "related_group": "関連グループ",
+  "@related_group": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "dapp_service": "DAppサービスは%sによって提供されます",
+  "@dapp_service": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "close": "閉じる",
+  "@close": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "copy_failed": "コピーに失敗しました",
+  "@copy_failed": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "unlimited": "無制限",
+  "@unlimited": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "transaction_number": "取引数量",
+  "@transaction_number": {
+  "description": "",
+  "type": "text",
+  "placeholders_order": [],
+  "placeholders": {}
+  },
+  "paste": "ペースト",
+  "@paste": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_collected": "コレクションされていません",
+  "@not_collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "distinguish_case": "入力が正しくありません。大文字と小文字を区別してください",
+  "@distinguish_case": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cannot_access": "アクセスできません",
+  "@cannot_access": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_check_network_resend": "ネットワークを確認して再送してください",
+  "@please_check_network_resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_send_failed": "メッセージ送信に失敗しました",
+  "@message_send_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "resend": "再送信",
+  "@resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insufficient_gas_fee": "手数料が足りない",
+  "@insufficient_gas_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collected": "お気に入り",
+  "@collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+ },
+  "enter_private_key_or_scan": "秘密鍵を入力するか、QRコードをスキャンします。大文字と小文字に注意してください",
+  "@enter_private_key_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic": "助記詞",
+  "@mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key": "秘密鍵",
+  "@private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "the_other_side_offline": "对方不在线",
+  "@the_other_side_offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "online": "オンライン",
+  "@online": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "offline": "オフライン",
+  "@offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_notice": "群公告",
+  "@group_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_title": "入力タイトル",
+  "@enter_title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_notice_content": "投稿内容の入力",
+  "@enter_notice_content": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "publish_successful": "公開に成功しました",
+  "@publish_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_want_delete_notice": "本当にこの投稿を削除しますか？",
+  "@sure_want_delete_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_successful": "削除に成功しました",
+  "@delete_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_day": "最後のログインは%s日前です",
+  "@last_login_in_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_hour": "最後のログインは%s時間前です",
+  "@last_login_in_hour": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_minute": "オンライン%s分前です",
+  "@last_login_in_minute": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe": "安全",
+  "@safe": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_morning": "おはようございます！",
+  "@good_morning": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_noon": "こんにちは！",
+  "@good_noon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_afternoon": "こんにちは！",
+  "@good_afternoon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_evening": "こんばんは！",
+  "@good_evening": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token": "トークン",
+  "@token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "turnover": "売上高",
+  "@turnover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "destination": "目的地",
+  "@destination": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_nft": "NFTを追加",
+  "@add_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_nft": "人気のあるNFT",
+  "@hot_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_nft": "カスタムNFT",
+  "@custom_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nft_address": "NFTのアドレスを入力",
+  "@enter_nft_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "people": "人",
+  "@people": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_join_group": "グループに招待する",
+  "@invite_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_the_group_chat": "グループチャットに参加",
+  "@join_the_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_group_tip": "1. グループのユーザーからのDappリンクに対しては注意して権限を付与しないでください。トークンの盗難リスクに注意してください。\n\n2. プライベートキーとリカバリーフレーズを保護し、慎重に他の人にコピーしたり転送したりしないでください。",
+  "@join_group_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_all": "すべて表示",
+  "@view_all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recent_login": "最近のログイン",
+  "@recent_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "file": "ファイル",
+  "@file": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_added": "トークンが追加されました",
+  "@token_added": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+
+  "network_error": "ネットワークエラー_データが表示できません",
+  "@network_error": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key_illegal": "無効なプライベートキー",
+  "@private_key_illegal": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_envelope": "赤い封筒を送る",
+  "@send_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fortune_envelope": "お楽しみ封筒",
+  "@fortune_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "general_envelope": "一般的な封筒",
+  "@general_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_currency": "通貨を選択",
+  "@select_currency": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "balance2": "残高",
+  "@balance2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_number": "封筒の数",
+  "@envelope_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "digital_envelope": "デジタル封筒",
+  "@digital_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_number": "数を入力",
+  "@enter_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_luck": "ご多幸を祈ります",
+  "@good_luck": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insert_money_to_envelope": "封筒にお金を入れる",
+  "@insert_money_to_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "master_envelope": "%sの封筒",
+  "@master_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "open": "開く",
+  "@open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_detail": "封筒の詳細",
+  "@envelope_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_total": "合計受け取り",
+  "@received_total": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_total": "合計送信",
+  "@send_total": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_envelope": "受け取った封筒",
+  "@received_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_out_envelope": "送信した封筒",
+  "@send_out_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "browser": "ブラウザ",
+  "@browser": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "release_sending": "送信解除",
+  "@release_sending": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "individual_amount": "個別の金額",
+  "@individual_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "compete": "競争する",
+  "@compete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_envelope_count": "%s個の封筒を受け取りました",
+  "@received_envelope_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_envelope_count": "%s個の封筒を送信しました",
+  "@send_envelope_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_snatched": "既にこの封筒を取得しました",
+  "@already_snatched": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_count": "受け取り済み %s/%s、合計 %s/%s %s",
+  "@received_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_receive_finish": "手遅れです、封筒が完全に配布されました",
+  "@envelope_receive_finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insufficient_balance": "残高が不足しています",
+  "@insufficient_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_your_envelope": "%sがあなたの_封筒_を受け取りました",
+  "@received_your_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_your_envelope_finish": "%sがあなたの_封筒_を受け取りました、あなたの封筒は完全に配布されました",
+  "@received_your_envelope_finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_envelope": "封筒を作成",
+  "@create_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "receive_envelope": "封筒を受け取る",
+  "@receive_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope": "封筒",
+  "@envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join": "参加申請",
+  "@apply_join": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join_send": "参加申請が送信されました。審査をお待ちください",
+  "@apply_join_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_admin": "グループ管理者",
+  "@group_admin": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "open_group_verify": "参加申請を開く",
+  "@open_group_verify": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager": "グループマネージャー",
+  "@group_manager": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip1": "マネージャーはグループオーナーの管理をサポートし、グループのお知らせの投稿やメンバーの削除などの機能を持っています。",
+  "@group_manager_tip1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip2": "グループオーナーのみがマネージャーを設定したり、グループを解散したりする権限を持っています。",
+  "@group_manager_tip2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip3": "最大で3人のマネージャーを設定できます。",
+  "@group_manager_tip3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remove": "削除",
+  "@remove": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_remove": "この（%s）マネージャーを削除しますか？",
+  "@confirm_remove": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_apply_notice": "グループ参加申請の通知",
+  "@group_apply_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_group_apply_notice": "未読の通知メッセージがあります",
+  "@have_group_apply_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join_to": "%sへの参加申請",
+  "@apply_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "agreed": "承認済み",
+  "@agreed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "rejected": "拒否済み",
+  "@rejected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "agreed_join_to": "%sをグループに参加させますか？",
+  "@agreed_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "rejected_join_to": "%sをグループから拒否しますか？",
+  "@rejected_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_master": "グループオーナー",
+  "@group_master": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ban_speak": "発言禁止",
+  "@ban_speak": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_banned_speak": "発言禁止中です",
+  "@you_banned_speak": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "roger": "了解",
+  "@roger": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_send": "送信しますか？",
+  "@sure_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_pay": "ウォレット支払い",
+  "@wallet_pay": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_expired_notice": "封筒の有効期限が切れましたのお知らせ",
+  "@envelope_expired_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refund": "返金額",
+  "@amount_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_reason": "返金理由",
+  "@refund_reason": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_not_been_claimed": "封筒は24時間以上未受け取りです",
+  "@envelope_has_not_been_claimed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "expiration_time": "有効期限時刻",
+  "@expiration_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_time": "支払い時刻",
+  "@payment_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_detail": "詳細を表示",
+  "@view_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_group_send": "封筒 - グループ送信",
+  "@envelope_group_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_state": "現在の状態",
+  "@current_state": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_unfinished": "未完了",
+  "@envelope_unfinished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_finished": "完了",
+  "@envelope_finished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refunded": "返金済み",
+  "@envelope_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund": "返金",
+  "@refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_time": "返金時刻",
+  "@refund_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_amount": "返金額",
+  "@refund_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refund": "デジタル封筒 - 返金",
+  "@envelope_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_residue_envelope": "未完了封筒の返金",
+  "@refund_residue_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_expired": "この封筒は期限切れです",
+  "@envelope_has_expired": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_refunded": "この封筒は返金されました",
+  "@envelope_has_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you": "あなた",
+  "@you": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "quote": "引用",
+  "@quote": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refunded": "払い戻された金額",
+  "@amount_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_not_display": "[このタイプのメッセージは表示できません]",
+  "@message_not_display": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "multiple": "複数",
+  "@multiple": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_message_num": "%s 件のメッセージを削除",
+  "@delete_message_num": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_message": "このメッセージを削除してもよろしいですか？",
+  "@confirm_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_messages": "これらのメッセージを削除してもよろしいですか？",
+  "@confirm_delete_messages": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_message": "%s に同時に削除する",
+  "@simultaneously_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_members": "他のメンバーに同時に削除する",
+  "@simultaneously_delete_messages_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_all_members": "すべてのメンバーに同時に削除する",
+  "@simultaneously_delete_messages_all_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "text_length_long": "入力したテキストが長すぎて送信できません",
+  "@text_length_long": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends": "グループへの友達追加は禁止されています",
+  "@no_adding_friends": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends_tip": "グループへの友達追加は禁止されています。グループに友達を追加することはできません",
+  "@no_adding_friends_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirming_blockchain_data": "ブロックチェーンデータの確認中...",
+  "@confirming_blockchain_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "contacts_book": "連絡先帳",
+  "@contacts_book": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_chat": "グループチャット",
+  "@group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_save_your_password": "このパスワードはウォレットのセキュリティのためだけです。TokenBuffはパスワードを保存しません。パスワードを覚えて安全に保管してください！",
+  "@not_save_your_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "security_risks_present": "スマートフォンシステムが侵害されており、セキュリティのリスクが存在しますので、注意して使用してください。",
+  "@security_risks_present": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "done": "完了",
+  "@done": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear": "クリア",
+  "@clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "setup_auto_clear": "%s は %s 日以内に自動的にメッセージをクリアするように設定しました",
+  "@setup_auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_call_invitation": "通話の招待があります",
+  "@have_call_invitation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_account_not_support": "現在のアカウントは、該当のネットワークをサポートしていません",
+  "@current_account_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_network_not_support": "現在のネットワークは、該当のアカウントをサポートしていません",
+  "@current_network_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_import": "必要なネットワークをインポートするのを選択してください",
+  "@please_select_need_network_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_export": "必要なネットワークをエクスポートするのを選択してください",
+  "@please_select_need_network_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_main_network": "メインネットワークを選択してください",
+  "@please_select_main_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_the_wallet": "該当のウォレットは既に存在します",
+  "@have_the_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  }
+
+}

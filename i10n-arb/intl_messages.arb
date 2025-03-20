@@ -1,0 +1,4588 @@
+{
+  "@@last_modified": "2024-11-22T11:00:58.585181",
+  "title": "TokenBuff",
+  "@title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed_operation": "操作失败",
+  "@failed_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "successful_operation": "操作成功",
+  "@successful_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "tips": "提示",
+  "@tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amicable_tips": "温馨提示",
+  "@amicable_tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "loading": "加载中",
+  "@loading": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "next": "下一步",
+  "@next": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login": "登录",
+  "@login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "logout": "退出登录",
+  "@logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_logout": "确定要退出登录吗？",
+  "@sure_logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_account": "确定要删除账号吗？",
+  "@sure_delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_account": "删除账号",
+  "@delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "phone_number": "手机号",
+  "@phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "email": "邮箱",
+  "@email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "facebook": "Facebook",
+  "@facebook": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whatapp": "Whatapp",
+  "@whatapp": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "trade": "交易",
+  "@trade": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "balance": "资产",
+  "@balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mine": "我的",
+  "@mine": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manage_money": "理财",
+  "@manage_money": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_phone_number": "请输入手机号",
+  "@please_enter_your_phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_email": "请输入邮箱",
+  "@please_enter_your_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_new_email": "请输入新邮箱",
+  "@please_enter_your_new_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_password": "登录密码",
+  "@login_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_language": "语言切换",
+  "@change_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "second": "秒",
+  "@second": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password": "密码",
+  "@password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search": "搜索",
+  "@search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cancel": "取消",
+  "@cancel": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm": "确认",
+  "@confirm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "forget_password": "忘记密码",
+  "@forget_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "none_data": "暂无数据",
+  "@none_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_for_country": "搜索区号",
+  "@search_for_country": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "get_verification_code": "获取验证码",
+  "@get_verification_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "advanced_chart": "Advanced chart with\nreal-time data",
+  "@advanced_chart": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "track_crypto": "Track your crypto positions and\nget access to analysis tools.",
+  "@track_crypto": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_wallet": "导入钱包",
+  "@import_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_import_success": "钱包导入成功",
+  "@wallet_import_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_create_success": "钱包创建成功",
+  "@wallet_create_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_create_wallet": "新建钱包",
+  "@new_create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet": "创建钱包",
+  "@create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_import": "助记词导入",
+  "@mnemonic_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key_import": "私钥导入",
+  "@private_key_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_mnemonic": "请导入助记词",
+  "@please_import_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_private_key": "请导入私钥",
+  "@please_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_name": "钱包名称",
+  "@wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_wallet_name": "请输入钱包名称",
+  "@enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_are_different": "两次密码不一样",
+  "@passwords_are_different": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_not_digits": "请输入密码，不少于 8 位数",
+  "@enter_password_not_digits": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_token_password": "设置TokenBuff密码",
+  "@set_token_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_mnemonic_or_scan": "输入助记词或扫描二维码，请注意大小写",
+  "@enter_mnemonic_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_observer_wallet": "输入观察钱包的地址",
+  "@enter_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_password": "确认密码",
+  "@confirm_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_read_and_agree": "我已仔细阅读并同意",
+  "@already_read_and_agree": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "user_agreement": "用户协议",
+  "@user_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "need_camera_permission": "需要摄像头权限才能扫描二维码",
+  "@need_camera_permission": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whether_enable_biometric_login": "是否开始生物识别登录？",
+  "@whether_enable_biometric_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_agree_agreement": "请同意协议",
+  "@please_agree_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet": "钱包",
+  "@wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat": "聊天",
+  "@chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join": "加入",
+  "@join": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "dapps": "DAPPs",
+  "@dapps": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "settings": "设置",
+  "@settings": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account": "转账",
+  "@transfer_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment": "收款",
+  "@payment": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "convert": "兑换",
+  "@convert": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_network": "选择网络",
+  "@select_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "show_test_network": "显示测试网络",
+  "@show_test_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_network": "添加网络",
+  "@add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_account": "选择账户",
+  "@select_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_language": "选择语言",
+  "@select_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_member": "选择成员",
+  "@select_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_token": "选择代币",
+  "@select_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash": "最优的选择是将助记词抄写在密码纸并存放到您认为安全的地方",
+  "@mnemonic_stash": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_mnemonic": "备份助记词",
+  "@backup_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after1": "复制助记词后，",
+  "@copy_mnemonic_after1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after2": "不打开其他应用",
+  "@copy_mnemonic_after2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after3": "避免被读取粘贴板",
+  "@copy_mnemonic_after3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic1": "不在",
+  "@not_paste_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic2": "任何连网的应用中进行粘贴，",
+  "@not_paste_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic3": "不用",
+  "@not_paste_mnemonic3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic4": "任何网盘、聊天工具进行备份",
+  "@not_paste_mnemonic4": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic1": "不将助记词分享给任何人，请注意，",
+  "@not_share_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic2": "我们永远不会向您索要助记词",
+  "@not_share_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_remind": "\n•请勿将助记词透露给任何人\n•助记词一旦丢失，资产将无法恢复\n•请勿通过截屏、网络传输的方式进行备份保存\n•遇到任何情况，请不要轻易卸载钱包 App ",
+  "@mnemonic_remind": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash2": "把你的助记词语写在一张密码纸上，存放在安全的地助方记词用于恢复钱包及重置钱包密码，请准确无误抄写助记词，并存放在安全的地方",
+  "@mnemonic_stash2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "later": "稍后进行",
+  "@later": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verify_mnemonic": "验证助记词",
+  "@verify_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fill_mnemonic": "请根据您备份的助记词，按顺序选择填充",
+  "@fill_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_check_failed": "助记词验证失败",
+  "@mnemonic_check_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_check_success": "助记词验证成功",
+  "@mnemonic_check_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "successfully_protected_your_wallet": "你已经成功地保护了你的钱包。记住保护你的助记词安全，丢失后将无法找回！你可以随时在设置→钱包管理→选择钱包→导出助记词进行备份",
+  "@successfully_protected_your_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "start_use_app": "开始使用 TokenBuff",
+  "@start_use_app": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_network": "热门网络",
+  "@hot_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manually_add_network": "手动添加网络",
+  "@manually_add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_name": "网络名称",
+  "@network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_network_name": "请输入网络名称",
+  "@please_enter_network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_rpc_url": "新的 RPC URL",
+  "@new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_new_rpc_url": "请输入RCP URL链接",
+  "@please_enter_new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chain_id": "链 ID",
+  "@chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_chain_id": "请输入链ID",
+  "@please_enter_chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "currency_symbol": "货币符号",
+  "@currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_currency_symbol": "请输入货币符号",
+  "@please_enter_currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser": "区块链浏览器",
+  "@blockchain_browser": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser_url": "区块链浏览器 URL(可选)",
+  "@blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_blockchain_browser_url": "区块浏览器链接",
+  "@enter_blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_success": "添加成功",
+  "@add_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "do_not_click_frequently": "请勿频繁点击",
+  "@do_not_click_frequently": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_token": "添加代币",
+  "@add_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_token": "热门代币",
+  "@hot_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_token": "自定义代币",
+  "@custom_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_or_create": "导入 & 新建",
+  "@import_or_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_method": "创建方式",
+  "@create_method": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend": "推荐",
+  "@recommend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "synchronize_wallet_to_network": "将其他网络钱包同步至本网络",
+  "@synchronize_wallet_to_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_import_private_key": "无需导入私钥，输入账号或者对应公钥即可导入",
+  "@no_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_observer_wallet": "添加观察钱包",
+  "@add_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_have_wallet_to_create": "还没有钱包？立即创建",
+  "@not_have_wallet_to_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "synchronization_with_evm": "一键创建钱包，自动同步EVM网络",
+  "@synchronization_with_evm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet_count": "填写创建数量(选填)",
+  "@create_wallet_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_create_count": "单次最高创建10个钱包，默认创建1个",
+  "@max_create_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_use_biometrics": "请授权使用生物识别",
+  "@authorize_use_biometrics": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verification_failed": "校验失败",
+  "@verification_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_address": "代币地址",
+  "@token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_token_address": "请输入代币地址",
+  "@please_enter_token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_symbol": "代币符号",
+  "@token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_token_symbol": "请输入代币符号",
+  "@please_enter_token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "decimal_places": "小数位",
+  "@decimal_places": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "observer_wallet": "观察钱包",
+  "@observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account_record": "转账记录",
+  "@transfer_account_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "direct_transfer": "直接转账",
+  "@direct_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_transfer": "地址本转账",
+  "@address_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_transfer": "扫码转账",
+  "@scan_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_history": "转账历史",
+  "@transfer_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "receive_address": "收款地址",
+  "@receive_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_or_paste_address": "输入或粘贴钱包地址",
+  "@enter_or_paste_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_amount": "转账金额",
+  "@transfer_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all": "全部",
+  "@all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in": "转入",
+  "@transfer_in": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_out": "转出",
+  "@transfer_out": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_balance": "钱包余额",
+  "@wallet_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_fee": "网络费",
+  "@network_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network": "网络",
+  "@network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "me": "我",
+  "@me": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_update": "秒后更新",
+  "@after_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "estimated_cost": "预估费用",
+  "@estimated_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_cost": "最高费用",
+  "@max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_number": "请输入数量",
+  "@please_enter_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "estimated_cost_and_max_cost": "预估费用：正常情况需支付的成本\n最高费用：网络波动，最大可接受的成本，可调节",
+  "@estimated_cost_and_max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_dapp_or_url": "请输入网站地址",
+  "@search_dapp_or_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_manage": "钱包管理",
+  "@wallet_manage": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_setting": "使用设置",
+  "@use_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "help_feedback": "帮助与反馈",
+  "@help_feedback": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "newbie_guide": "新手反馈",
+  "@newbie_guide": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "about_us": "关于我们",
+  "@about_us": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_success": "复制成功",
+  "@copy_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_mnemonic": "导出助记词",
+  "@export_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_private": "导出私钥",
+  "@export_private": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_wallet": "删除钱包",
+  "@delete_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete": "删除",
+  "@delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw": "撤回",
+  "@withdraw": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw_message": "撤回了一条消息",
+  "@withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_wallet_name": "更换钱包名",
+  "@change_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_wallet_name": "请输入钱包名",
+  "@please_enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_delete": "输入Delete确认删除钱包",
+  "@enter_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter": "请输入",
+  "@please_enter": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_delete": "输入密码确认删除钱包",
+  "@enter_password_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password": "输入密码",
+  "@enter_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "language": "语言",
+  "@language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "monetary_unit": "货币单位",
+  "@monetary_unit": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic": "复制助记词",
+  "@copy_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_careful_export": "私钥未加密，请谨慎导出，做好安全备份！做私钥备份时，请确保周边没有其他人！",
+  "@private_careful_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "click_show_qr": "点击展示私钥二维码",
+  "@click_show_qr": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "plaintext_private_key": "明文私钥",
+  "@plaintext_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safety_reminder": "安全提醒",
+  "@safety_reminder": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy": "复制",
+  "@copy": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key": "复制私钥",
+  "@copy_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_private_key": "备份私钥",
+  "@backup_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_illegal": "地址不合法",
+  "@address_illegal": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key_after": "复制私钥后，务必对私钥进行妥善保管，否则会造成资产丢失",
+  "@copy_private_key_after": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "session": "会话",
+  "@session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hold_talk": "按住说话",
+  "@hold_talk": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "business_card": "名片",
+  "@business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "voice_call": "语音通话",
+  "@voice_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_call": "视频通话",
+  "@video_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "take_photo": "拍照",
+  "@take_photo": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "album": "相册",
+  "@album": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video": "视频",
+  "@video": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "yesterday": "昨天",
+  "@yesterday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_friend": "添加好友",
+  "@add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_group_chat": "创建群聊",
+  "@create_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan": "扫一扫",
+  "@scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat_info": "聊天信息",
+  "@chat_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nickname_or_address": "输入昵称或者钱包地址进行搜索",
+  "@enter_nickname_or_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "say_hello": "打招呼",
+  "@say_hello": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "topping": "置顶",
+  "@topping": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "share_card": "分享名片",
+  "@share_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_chat_record": "清除聊天记录",
+  "@clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_clear_chat_record": "确定要清除聊天记录？",
+  "@sure_clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "auto_clear": "自动清除",
+  "@auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_session": "删除对话",
+  "@delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_session": "您是否要删除该对话？",
+  "@sure_delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_this_network": "想要添加此网络吗？",
+  "@add_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_this_network": "想要删除此网络吗？",
+  "@delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_delete_this_network": "删除之后资产不变，再次添加该网络资产仍会存在当前钱包内",
+  "@after_delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_this_network": "这样，此网络就可以在TokenBuff中使用\nTokenBuff对自定义网络或其案例性不提供保证。",
+  "@use_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "show_name": "显示名称",
+  "@show_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_url": "网络URL",
+  "@network_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "approve": "批准",
+  "@approve": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_address_search": "输入合约地址搜索并添加代币",
+  "@enter_contract_address_search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_token_name": "搜索代币名称/合约/项目名称",
+  "@enter_contract_token_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_detail": "Token详情",
+  "@token_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "property_balance": "资产余额",
+  "@property_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_detail": "交易详情",
+  "@transaction_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "finish": "完成",
+  "@finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed": "失败",
+  "@failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "in_transaction": "交易中",
+  "@in_transaction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "time": "时间",
+  "@time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_id": "交易ID",
+  "@transaction_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in_address": "转入地址",
+  "@transfer_in_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collection_money": "收款",
+  "@collection_money": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in_property": "仅向该地址转入%s相关资产",
+  "@transfer_in_property": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collection_address": "收款地址",
+  "@collection_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_collection_code": "保存收款码",
+  "@save_collection_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save": "保存",
+  "@save": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_success": "保存成功",
+  "@save_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_error": "密码错误",
+  "@password_error": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_failed": "转账失败",
+  "@transfer_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_to_contact": "给联系人转账",
+  "@transfer_to_contact": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "community_name": "社群名称",
+  "@community_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_community": "加入社群",
+  "@join_community": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "see_more": "查看更多",
+  "@see_more": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cover": "封面",
+  "@cover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "name": "名称",
+  "@name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mingzi": "名字",
+  "@mingzi": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "introduction": "简介",
+  "@introduction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_not_disturb": "消息免打扰",
+  "@message_not_disturb": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_history_message": "清除历史消息",
+  "@clear_history_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_auto_clear_history": "选择自动清空周期",
+  "@select_auto_clear_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "exit": "退出",
+  "@exit": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_new_member": "邀请新成员",
+  "@invite_new_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_member": "所有成员",
+  "@all_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remove_member": "移除成员",
+  "@remove_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_member_name": "搜索成员备注、名称或地址",
+  "@search_member_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "voice": "语音",
+  "@voice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "picture": "图片",
+  "@picture": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "edit_info": "编辑信息",
+  "@edit_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "user_in_here": "%s个用户在这里",
+  "@user_in_here": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "only_owner_modify_name": "只有群主才可以修改群名称",
+  "@only_owner_modify_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_name_cannot_empty": "群名称不能为空",
+  "@group_name_cannot_empty": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_chat_history": "确定删除聊天记录吗？",
+  "@sure_delete_chat_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_exit_group": "您是否要退出群组？",
+  "@sure_exit_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "update_to_last_version": "更新到最新版本",
+  "@update_to_last_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_last_version": "已经是最新版本",
+  "@already_last_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hello": "Hello",
+  "@hello": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_clear": "不清除",
+  "@no_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_day": "1天",
+  "@one_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "three_day": "3天",
+  "@three_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_week": "一周",
+  "@one_week": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_month": "一月",
+  "@one_month": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "notice": "公告",
+  "@notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height_explain": "区块高度：高度值越大，代表节点数据同步更完善，其稳定性更好。在节点速度差不多的情况下，选择高度值大的节点，体验更好",
+  "@block_height_explain": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "node_speed": "节点速度",
+  "@node_speed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fast": "快",
+  "@fast": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "middle": "中",
+  "@middle": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "slow": "慢",
+  "@slow": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend_node": "推荐节点",
+  "@recommend_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height": "区块高度",
+  "@block_height": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "answer": "接听",
+  "@answer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ring_off": "挂断",
+  "@ring_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_open": "麦克风已开",
+  "@microphone_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_off": "麦克风已关",
+  "@microphone_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_open": "扬声器已开",
+  "@speaker_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_off": "扬声器已关",
+  "@speaker_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "canceled": "已取消",
+  "@canceled": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "call_duration": "通话时长",
+  "@call_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_duration": "视频时长",
+  "@video_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_open": "摄像头已开",
+  "@camera_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_off": "摄像头已关",
+  "@camera_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "share_to": "分享到",
+  "@share_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_unable_user": "搜索不到该用户",
+  "@search_unable_user": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_withdraw_message": "您撤回了一条消息",
+  "@you_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "side_withdraw_message": "对方撤回了一条消息",
+  "@side_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_select": "全选",
+  "@all_select": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text1": "一站式Web3社交",
+  "@login_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text2": "多方位安全服务",
+  "@login_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text3": "使用专业的L2钱包",
+  "@login_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text1": "好友转账，百万人社群，低延迟音视频通话",
+  "@login_sub_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text2": "一键查询解除授权，代币安全检测",
+  "@login_sub_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text3": "基于WEB3开发的Layer2去中心化社交钱包",
+  "@login_sub_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "can_use_wallet": "恭喜您，可以使用钱包啦！",
+  "@can_use_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_code": "扫码",
+  "@scan_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe_setting": "安全设置",
+  "@safe_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_friend": "邀请好友",
+  "@invite_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "check_update": "检查更新",
+  "@check_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_node": "选择节点",
+  "@select_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hello_welcome": "Hello, welcome to TokenBuff",
+  "@hello_welcome": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password": "当前密码",
+  "@current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_password": "修改密码",
+  "@change_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_current_password": "输入当前密码",
+  "@enter_current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_password": "设定密码",
+  "@set_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password": "请设定新密码",
+  "@set_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_new_password": "确定新密码",
+  "@confirm_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password_again": "请再次确认新设置的密码",
+  "@set_new_password_again": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password_incorrect": "当前密码不正确",
+  "@current_password_incorrect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_not_match": "两次新密码不匹配",
+  "@passwords_not_match": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_success": "修改成功",
+  "@change_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history": "一键清除历史聊天记录",
+  "@clear_all_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history_tip": "一键清除将执行双向清理包括文字，音视频通话，语音消息等聊天记录，数据清理后将无法恢复，是否确认清除？",
+  "@clear_all_history_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "official_channels": "官方渠道",
+  "@official_channels": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally1": "我知晓密码仅在本机保存，",
+  "@password_only_saved_locally1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally2": "忘记后无法找回",
+  "@password_only_saved_locally2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_cancel_send": "松手取消发送",
+  "@let_go_cancel_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_send_message": "松手发送消息",
+  "@let_go_send_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "person_business_card": "个人名片",
+  "@person_business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_poster": "保存海报",
+  "@save_poster": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_qrcode": "我的二维码",
+  "@my_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_add_friend": "扫码添加我的TokenBuff好友吧",
+  "@scan_add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_qrcode": "保存二维码",
+  "@save_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_developed": "暂未开发",
+  "@not_developed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_must_greater_0": "转账金额必须大于0",
+  "@transfer_must_greater_0": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_out_address": "转出地址",
+  "@transfer_out_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_updated": "暂不更新",
+  "@not_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "immediate_updated": "立即更新",
+  "@immediate_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "find_new_version": "发现新版本",
+  "@find_new_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_transfer": "钱包转账",
+  "@wallet_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer": "转账",
+  "@transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_success": "转账成功",
+  "@transfer_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_submitted": "转账已提交",
+  "@transfer_submitted": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "denial": "拒绝",
+  "@denial": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_info_sign": "申请对信息进行签名",
+  "@apply_info_sign": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message": "消息",
+  "@message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_wallet": "签名钱包",
+  "@sign_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "unable_verify_token": "%s无法验证自定义代币的真伪，请确认您添加的代币合约准确无误",
+  "@unable_verify_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "contract_address": "合约地址",
+  "@contract_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remark": "备注",
+  "@remark": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_remark": "修改备注",
+  "@modify_remark": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "relay": "转发",
+  "@relay": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "relay_to": "转发到",
+  "@relay_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "identify_qr_code": "识别二维码",
+  "@identify_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_qr_code": "群二维码",
+  "@group_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_code_join_group": "使用TokenBuff App扫码进群",
+  "@scan_code_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_info": "交易信息",
+  "@transaction_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_transfer_authorize": "申请%s转账授权",
+  "@apply_transfer_authorize": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_address": "授权地址",
+  "@authorize_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_group_nickname": "我的群昵称",
+  "@my_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_group_nickname": "修改群昵称",
+  "@modify_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_address": "付款地址",
+  "@payment_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_out_now": "正在转出",
+  "@transfer_out_now": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "request_sign": "请求签名",
+  "@request_sign": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_address": "钱包地址",
+  "@wallet_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_content": "签名内容",
+  "@sign_content": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "switch_network": "切换网络",
+  "@switch_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_switch_network": "检测到您已添加%s，是否切换到该网络",
+  "@sure_switch_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_not_detected": "未检测到该网络",
+  "@network_not_detected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_number": "授权数量",
+  "@authorize_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "data_detail": "数据详情",
+  "@data_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_dapps": "我的DApps",
+  "@my_dapps": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "more": "更多",
+  "@more": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collect": "收藏",
+  "@collect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "none_collect": "暂无收藏",
+  "@none_collect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "none_record": "暂无记录",
+  "@none_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "latest_visited": "最近访问",
+  "@latest_visited": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "history_record": "历史记录",
+  "@history_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refresh": "刷新",
+  "@refresh": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_url": "复制链接",
+  "@copy_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_cache": "清除缓存",
+  "@clear_cache": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "community": "社区",
+  "@community": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "related_group": "相关群",
+  "@related_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "dapp_service": "DApp服务由%s提供",
+  "@dapp_service": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "close": "关闭",
+  "@close": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_failed": "复制失败",
+  "@copy_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "unlimited": "无限制",
+  "@unlimited": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_number": "交易数量",
+  "@transaction_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "paste": "粘贴",
+  "@paste": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collected": "已收藏",
+  "@collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_collected": "尚未收藏任何内容",
+  "@not_collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "distinguish_case": "输入不正确，请区分大小写",
+  "@distinguish_case": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cannot_access": "无法访问",
+  "@cannot_access": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_check_network_resend": "请检查网络并重新发送",
+  "@please_check_network_resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_send_failed": "消息发送失败",
+  "@message_send_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "resend": "重新发送",
+  "@resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insufficient_gas_fee": "手续费不足",
+  "@insufficient_gas_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_private_key_or_scan": "输入私钥或扫描二维码，请注意大小写",
+  "@enter_private_key_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic": "助记词",
+  "@mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key": "私钥",
+  "@private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "the_other_side_offline": "对方不在线",
+  "@the_other_side_offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "online": "在线",
+  "@online": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "offline": "离线",
+  "@offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_notice": "群公告",
+  "@group_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_title": "输入标题",
+  "@enter_title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_notice_content": "输入公告内容",
+  "@enter_notice_content": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "publish_successful": "发布成功",
+  "@publish_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_want_delete_notice": "确定要删除这条公告吗？",
+  "@sure_want_delete_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_successful": "删除成功",
+  "@delete_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_day": "最近登录于%s天前",
+  "@last_login_in_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_hour": "最后上线于%s小时前",
+  "@last_login_in_hour": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_minute": "%s分钟前在线",
+  "@last_login_in_minute": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe": "安全",
+  "@safe": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_morning": "早上好！",
+  "@good_morning": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_noon": "中午好！",
+  "@good_noon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_afternoon": "下午好！",
+  "@good_afternoon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_evening": "晚上好！",
+  "@good_evening": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token": "代币",
+  "@token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "turnover": "流水",
+  "@turnover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "destination": "去向",
+  "@destination": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_nft": "添加NFT",
+  "@add_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_nft": "热门NFT",
+  "@hot_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_nft": "自定NFT",
+  "@custom_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nft_address": "输入NFT合约",
+  "@enter_nft_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "people": "人",
+  "@people": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_join_group": "邀请加群",
+  "@invite_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_the_group_chat": "确认加入群聊",
+  "@join_the_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_group_tip": "1，请不要随意授权群内用户发出的Dapp链接，谨防代币授权产生被盗风险\n\n2，请保护好自己的私钥与助记词，不要随意复制或转发给他人",
+  "@join_group_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_all": "查看全部",
+  "@view_all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recent_login": "近期曾上线",
+  "@recent_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "file": "文件",
+  "@file": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_added": "代币已添加",
+  "@token_added": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_error": "网络异常，数据无法显示",
+  "@network_error": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key_illegal": "无效的私钥",
+  "@private_key_illegal": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_envelope": "发红包",
+  "@send_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fortune_envelope": "拼手气红包",
+  "@fortune_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "general_envelope": "普通红包",
+  "@general_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_currency": "选择币种",
+  "@select_currency": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "balance2": "余额",
+  "@balance2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_number": "红包个数",
+  "@envelope_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "digital_envelope": "数字红包",
+  "@digital_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_number": "填写个数",
+  "@enter_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_luck": "恭喜发财，大吉大利",
+  "@good_luck": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insert_money_to_envelope": "塞钱进红包",
+  "@insert_money_to_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "master_envelope": "%s的红包",
+  "@master_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "open": "开",
+  "@open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_detail": "红包详情",
+  "@envelope_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_total": "共收到",
+  "@received_total": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_total": "共发出",
+  "@send_total": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_envelope": "收到的红包",
+  "@received_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_out_envelope": "发出的红包",
+  "@send_out_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "browser": "浏览器",
+  "@browser": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "release_sending": "松开发送",
+  "@release_sending": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "individual_amount": "单个金额",
+  "@individual_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "compete": "拼",
+  "@compete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_envelope_count": "收到%s个红包",
+  "@received_envelope_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send_envelope_count": "发出%s个红包",
+  "@send_envelope_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_snatched": "您已经抢过该红包",
+  "@already_snatched": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_count": "已领取 %s/%s，共 %s/%s %s",
+  "@received_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_receive_finish": "手慢了，红包派完了",
+  "@envelope_receive_finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insufficient_balance": "余额不足",
+  "@insufficient_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_your_envelope": "%s领取了你的_红包",
+  "@received_your_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "received_your_envelope_finish": "%s领取了你的_红包_，你的红包已被领完",
+  "@received_your_envelope_finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_envelope": "创建红包",
+  "@create_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "receive_envelope": "领取红包",
+  "@receive_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope": "红包",
+  "@envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join": "申请加入",
+  "@apply_join": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join_send": "加入申请已发送，请等待审核",
+  "@apply_join_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_admin": "群管理",
+  "@group_admin": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "open_group_verify": "开启申请加入",
+  "@open_group_verify": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager": "群管理员",
+  "@group_manager": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip1": "管理员可协助群主管理群聊，拥有发布群公告，移除群成员等能力。",
+  "@group_manager_tip1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip2": "只有群主具备设置管理员、解散群聊的能力。",
+  "@group_manager_tip2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_manager_tip3": "最多可设置3个管理员。",
+  "@group_manager_tip3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remove": "移除",
+  "@remove": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_remove": "确认移除该(%s)管理员?",
+  "@confirm_remove": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_apply_notice": "入群申请通知",
+  "@group_apply_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_group_apply_notice": "您有未读的通知消息",
+  "@have_group_apply_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_join_to": "申请加入%s",
+  "@apply_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "agreed": "已同意",
+  "@agreed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "rejected": "已拒绝",
+  "@rejected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "agreed_join_to": "是否同意%s进群？",
+  "@agreed_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "rejected_join_to": "是否拒绝%s进群？",
+  "@rejected_join_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_master": "群主",
+  "@group_master": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ban_speak": "禁言",
+  "@ban_speak": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_banned_speak": "您已被禁言",
+  "@you_banned_speak": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "roger": "知道了",
+  "@roger": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_send": "确认要发送吗？",
+  "@sure_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_pay": "钱包支付",
+  "@wallet_pay": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_expired_notice": "红包过期通知",
+  "@envelope_expired_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refund": "待退还金额",
+  "@amount_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_reason": "退还原因",
+  "@refund_reason": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_not_been_claimed": "数字红包超过24小时未被领取",
+  "@envelope_has_not_been_claimed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "expiration_time": "过期时间",
+  "@expiration_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_time": "支付时间",
+  "@payment_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_detail": "查看详情",
+  "@view_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_group_send": "红包-发出群红包",
+  "@envelope_group_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_state": "当前状态",
+  "@current_state": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_unfinished": "未抢完",
+  "@envelope_unfinished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_finished": "已抢完",
+  "@envelope_finished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refunded": "已退回",
+  "@envelope_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund": "退回",
+  "@refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_time": "退款时间",
+  "@refund_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_amount": "退回金额",
+  "@refund_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refund": "数字红包-退款",
+  "@envelope_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_residue_envelope": "退回未抢完红包",
+  "@refund_residue_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_expired": "该红包已过期",
+  "@envelope_has_expired": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_refunded": "该红包已退回",
+  "@envelope_has_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you": "您",
+  "@you": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "quote": "引用",
+  "@quote": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refunded": "已退还金额",
+  "@amount_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_not_display": "[该消息类型暂不能显示]",
+  "@message_not_display": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "multiple": "多选",
+  "@multiple": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_message_num": "删除%s条消息",
+  "@delete_message_num": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_message": "您确定要删除这条消息吗？",
+  "@confirm_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_messages": "您确定要删除这些消息吗？",
+  "@confirm_delete_messages": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_message": "同时为%s删除",
+  "@simultaneously_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_members": "同时为其他群成员删除",
+  "@simultaneously_delete_messages_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_all_members": "同时为所有群成员删除",
+  "@simultaneously_delete_messages_all_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "text_length_long": "您输入的文字过长，无法发送",
+  "@text_length_long": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends": "群内禁止加好友",
+  "@no_adding_friends": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends_tip": "群内禁止加好友已开启，无法在群内添加好友",
+  "@no_adding_friends_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirming_blockchain_data": "正在确认区块链数据..",
+  "@confirming_blockchain_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "contacts_book": "通讯录",
+  "@contacts_book": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_chat": "群聊",
+  "@group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_save_your_password": "该密码仅做为钱包的安全保护作用，TokenBuff不会保存您的密码，请您务必记得并保管好密码！",
+  "@not_save_your_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "security_risks_present": "该手机系统已被破解，存在安全隐患，请谨慎使用。",
+  "@security_risks_present": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "done": "完成",
+  "@done": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear": "清除",
+  "@clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "setup_auto_clear": "%s设置了%s天内自动清除消息",
+  "@setup_auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_call_invitation": "你有一个通话邀请",
+  "@have_call_invitation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_account_not_support": "当前账号不支持该网络",
+  "@current_account_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_network_not_support": "当前网络不支持该账号",
+  "@current_network_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_import": "请选择需要导入的网络",
+  "@please_select_need_network_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_export": "请选择需要导出的网络",
+  "@please_select_need_network_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_main_network": "请选择主网",
+  "@please_select_main_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_the_wallet": "已存在该钱包",
+  "@have_the_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_exit_group": "你已退出该群聊",
+  "@you_exit_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "unable_to_send_messages": "无法在已退出的群聊中发送信息",
+  "@unable_to_send_messages": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_your_friend": "对方不是您的好友",
+  "@not_your_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "unable_send_messages": "无法发送信息",
+  "@unable_send_messages": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_not_finished_transaction": "您有未完成的交易，请稍待再试",
+  "@have_not_finished_transaction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "moments": "朋友圈",
+  "@moments": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "publish_time": "发表时间",
+  "@publish_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "today": "今天",
+  "@today": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "publish": "发表",
+  "@publish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "thoughts_at_moment": "这一刻的想法...",
+  "@thoughts_at_moment": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "who_can_view": "谁可以查看",
+  "@who_can_view": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "public": "公开",
+  "@public": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "partially_visible": "部分可见",
+  "@partially_visible": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private": "私密",
+  "@private": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_show_anyone": "不给谁看",
+  "@not_show_anyone": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_friends_visible": "所有朋友可见",
+  "@all_friends_visible": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "self_visible": "仅自己可见",
+  "@self_visible": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "selected_friends_visible": "选中的朋友可见",
+  "@selected_friends_visible": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "selected_friends_not_visible": "选中的朋友不可见",
+  "@selected_friends_not_visible": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_friends": "选择朋友",
+  "@select_friends": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select": "选择",
+  "@select": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_moment": "确定要删除这条朋友圈吗？",
+  "@confirm_delete_moment": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_to_album": "保存到相册",
+  "@save_to_album": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "detail": "详情",
+  "@detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "month": "月",
+  "@month": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_visible": "修改可见范围",
+  "@change_visible": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify": "修改",
+  "@modify": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "comment": "评论",
+  "@comment": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "moment_like": "点赞",
+  "@moment_like": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "send": "发送",
+  "@send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "reply": "回复",
+  "@reply": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clean": "清空",
+  "@clean": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_clean_message": "确认要清空消息？",
+  "@sure_clean_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "full_text": "全文",
+  "@full_text": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fold": "折叠",
+  "@fold": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cannot_post_moments": "不能发表超过2000字的朋友圈",
+  "@cannot_post_moments": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "exit_edit_confirm": "退出此次编辑？",
+  "@exit_edit_confirm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_edit_confirm": "保存此次编辑？",
+  "@save_edit_confirm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_save": "不保存",
+  "@not_save": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "drag_here_delete": "拖拽到此处删除",
+  "@drag_here_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "release_to_delete": "松手即可删除",
+  "@release_to_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_msg_count": "%s条新消息",
+  "@new_msg_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_collect": "我的收藏",
+  "@my_collect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_community": "创建社区",
+  "@create_community": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "community_member": "社区成员",
+  "@community_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "joined": "已加入",
+  "@joined": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "just": "刚刚",
+  "@just": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "minute_ago": "%s分钟前",
+  "@minute_ago": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hour_ago": "%s小时前",
+  "@hour_ago": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "day_ago": "%s天前",
+  "@day_ago": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "community_address_url": "社区地址链接",
+  "@community_address_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_community": "您确定要删除该社区吗？",
+  "@confirm_delete_community": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "deleted": "已删除",
+  "@deleted": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "release": "发布",
+  "@release": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "click_change_community_cover": "点击更换社区封面",
+  "@click_change_community_cover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "input_community_name": "输入社区名称",
+  "@input_community_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "input_community_english_name": "输入社区英文名称（必填）",
+  "@input_community_english_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "input_community_introduction": "请输入社区简介（30字以内）",
+  "@input_community_introduction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group": "群组",
+  "@group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_group_hint": "选择群组(只能选择该地址创建的群组)",
+  "@select_group_hint": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_group": "选择群组",
+  "@select_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "tag": "标签（最多选择三个）",
+  "@tag": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "link": "链接",
+  "@link": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "twitter_link": "例如：www.twitter.com",
+  "@twitter_link": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "telegram_link": "例如：www.telegram.com",
+  "@telegram_link": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "discord_link": "例如：www.discord.com",
+  "@discord_link": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "name_cannot_exceed_8": "名称不能大于8个字符",
+  "@name_cannot_exceed_8": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "english_name_cannot_exceed_16": "英文名称不能大于16个字符",
+  "@english_name_cannot_exceed_16": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "introduction_cannot_exceed_30": "简介不能大于30个字符",
+  "@introduction_cannot_exceed_30": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_group": "请选择群组",
+  "@please_select_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "least_one_select_tag": "至少选择一个标签",
+  "@least_one_select_tag": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_success": "创建成功",
+  "@create_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "news_message": "讯息",
+  "@news_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_failed_16": "修改失败，不能大于16个字符",
+  "@modify_failed_16": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "distance_level": "距%s等级还需%s",
+  "@distance_level": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_level": "当前等级",
+  "@current_level": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "daily_sign": "每日签到",
+  "@daily_sign": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_rule": "签到规则",
+  "@sign_rule": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_rule_1": "1.每日签到，连续签到3天奖励依次为：5/10/15积分，依次循环；",
+  "@sign_rule_1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_rule_2": "2.中途漏签，则从5积分开始重新计算奖励。",
+  "@sign_rule_2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "integral": "积分",
+  "@integral": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "integral_detail": "积分明细",
+  "@integral_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "daily_task": "每日任务",
+  "@daily_task": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "more_integral": "更多积分奖励任务",
+  "@more_integral": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_invite_friend_count": "当前邀请好友人数",
+  "@current_invite_friend_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_code": "邀请码",
+  "@invite_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "referrer": "推荐人",
+  "@referrer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "input_reference_code": "输入推荐码",
+  "@input_reference_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "bind": "绑定",
+  "@bind": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_reward": "签到奖励",
+  "@sign_reward": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "continuous_sign_reward": "连续签到%s天奖励%s积分",
+  "@continuous_sign_reward": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "back_tomorrow": "明日再来",
+  "@back_tomorrow": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_find_me": "可在【钱包-个人中心】中找到我",
+  "@wallet_find_me": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "monday": "周一",
+  "@monday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "tuesday": "周二",
+  "@tuesday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wednesday": "周三",
+  "@wednesday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "thursday": "周四",
+  "@thursday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "friday": "周五",
+  "@friday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "saturday": "周六",
+  "@saturday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sunday": "周日",
+  "@sunday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "i_got_it": "我知道了",
+  "@i_got_it": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "task_day": "日常任务",
+  "@task_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "task_beginner": "新手任务",
+  "@task_beginner": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "task_grow_up": "成长任务",
+  "@task_grow_up": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "task_interactive": "互动任务",
+  "@task_interactive": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "finished": "已完成",
+  "@finished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_finished": "未完成",
+  "@not_finished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "draw": "领取",
+  "@draw": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "go_follow": "去关注",
+  "@go_follow": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "draw_success": "领取成功",
+  "@draw_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_mnemonic_to_safe": "备份助记词，让你的资产更安全！",
+  "@backup_mnemonic_to_safe": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "immediately_backup": "立即备份",
+  "@immediately_backup": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "home": "首页",
+  "@home": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "find": "发现",
+  "@find": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "more_content_for_your": "更多内容 等你发现",
+  "@more_content_for_your": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "total_asset_valuation": "总资产估值",
+  "@total_asset_valuation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_news": "热点快讯",
+  "@hot_news": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "news": "快讯",
+  "@news": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cooperative_merchants": "合作商家",
+  "@cooperative_merchants": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cancel_topping": "取消置顶",
+  "@cancel_topping": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "web3_only_enter": "Web3 入口，一个就够了",
+  "@web3_only_enter": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_transaction_nft": "钱包 · 交易 · NFT · DeFi · Dapp",
+  "@wallet_transaction_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manage": "管理",
+  "@manage": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_book": "地址簿",
+  "@address_book": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_number": "转账数量",
+  "@transfer_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "usable": "可用",
+  "@usable": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_address": "暂无地址",
+  "@no_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_address": "添加地址",
+  "@add_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_address_transfer": "添加常用地址，转账更方便",
+  "@add_address_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "web3_wallet": "Web3钱包",
+  "@web3_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "input_name_20": "请输入名称，最多 20 个字符",
+  "@input_name_20": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  }
+}

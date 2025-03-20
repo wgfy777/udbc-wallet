@@ -1,0 +1,3732 @@
+{
+  "@@last_modified": "2023-12-09T09:36:43.416432",
+  "@@locale": "nl-NL",
+  "title": "TokenBuff",
+  "@title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed_operation": "Mislukte operatie",
+  "@failed_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "successful_operation": "Succesvolle operatie",
+  "@successful_operation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "tips": "Tips",
+  "@tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amicable_tips": "Vriendelijke tips",
+  "@amicable_tips": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "loading": "Bezig met laden",
+  "@loading": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "next": "Volgende",
+  "@next": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login": "Inloggen",
+  "@login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "logout": "Uitloggen",
+  "@logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_logout": "Weet u zeker dat u wilt uitloggen?",
+  "@sure_logout": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_account": "Weet u zeker dat u uw account wilt verwijderen?",
+  "@sure_delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_account": "Account verwijderen",
+  "@delete_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "phone_number": "Telefoonnummer",
+  "@phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "email": "E-mail",
+  "@email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "facebook": "Facebook",
+  "@facebook": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whatapp": "WhatsApp",
+  "@whatapp": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "trade": "Handelen",
+  "@trade": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "balance": "Saldo",
+  "@balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mine": "Mijn account",
+  "@mine": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manage_money": "Geld beheren",
+  "@manage_money": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_phone_number": "Voer uw telefoonnummer in",
+  "@please_enter_your_phone_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_email": "Voer uw e-mailadres in",
+  "@please_enter_your_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_your_new_email": "Voer uw nieuwe e-mailadres in",
+  "@please_enter_your_new_email": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_password": "Inlogwachtwoord",
+  "@login_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_language": "Taal wijzigen",
+  "@change_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "second": "seconde",
+  "@second": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password": "Wachtwoord",
+  "@password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search": "Zoeken",
+  "@search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cancel": "Annuleren",
+  "@cancel": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm": "Bevestigen",
+  "@confirm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "forget_password": "Wachtwoord vergeten",
+  "@forget_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "none_data": "Geen gegevens",
+  "@none_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_for_country": "Zoeken naar land",
+  "@search_for_country": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "get_verification_code": "Verificatiecode ophalen",
+  "@get_verification_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "advanced_chart": "Gedetailleerde grafiek met real-time gegevens",
+  "@advanced_chart": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "track_crypto": "Volg uw cryptocurrency-posities en krijg toegang tot analysetools.",
+  "@track_crypto": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_wallet": "Wallet importeren",
+  "@import_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_import_success": "Wallet succesvol geïmporteerd",
+  "@wallet_import_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_create_success": "Wallet succesvol aangemaakt",
+  "@wallet_create_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_create_wallet": "Nieuwe wallet aanmaken",
+  "@new_create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet": "Wallet aanmaken",
+  "@create_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key_import": "Importeer privésleutel",
+  "@private_key_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_mnemonic": "Importeer de herstelzin",
+  "@please_import_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_import_private_key": "Importeer de privésleutel",
+  "@please_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_name": "Portefeuillenaam",
+  "@wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_wallet_name": "Voer de portefeuillenaam in",
+  "@enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_are_different": "Wachtwoorden komen niet overeen",
+  "@passwords_are_different": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_not_digits": "Voer een wachtwoord in met minimaal 8 tekens",
+  "@enter_password_not_digits": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_token_password": "Stel een wachtwoord in voor de token",
+  "@set_token_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_mnemonic_or_scan": "Voer de herstelzin in of scan de QR-code, let op hoofdletters en kleine letters",
+  "@enter_mnemonic_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_observer_wallet": "Voer het adres van de waarnemende portefeuille in",
+  "@enter_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_password": "Bevestig wachtwoord",
+  "@confirm_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_read_and_agree": "Ik heb gelezen en ga akkoord",
+  "@already_read_and_agree": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "user_agreement": "gebruikersovereenkomst",
+  "@user_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "need_camera_permission": "Camera-toegang is vereist om de QR-code te scannen",
+  "@need_camera_permission": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "whether_enable_biometric_login": "Wilt u biometrische login inschakelen?",
+  "@whether_enable_biometric_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_agree_agreement": "Ga akkoord met de overeenkomst",
+  "@please_agree_agreement": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet": "Portefeuille",
+  "@wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat": "Chat",
+  "@chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join": "Doe mee",
+  "@join": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "dapps": "DApps",
+  "@dapps": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "settings": "Instellingen",
+  "@settings": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account": "Account overdragen",
+  "@transfer_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment": "Betaling",
+  "@payment": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "convert": "Converteren",
+  "@convert": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_network": "Selecteer netwerk",
+  "@select_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "show_test_network": "Toon testnetwerk",
+  "@show_test_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_network": "Netwerk toevoegen",
+  "@add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_account": "Selecteer account",
+  "@select_account": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_language": "Selecteer taal",
+  "@select_language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_member": "Selecteer lid",
+  "@select_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_token": "Selecteer token",
+  "@select_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash": "De beste keuze is om de herstelzin op papier te kopiëren en veilig op te bergen",
+  "@mnemonic_stash": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_mnemonic": "Maak een back-up van de herstelzin",
+  "@backup_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after1": "Nadat u de herstelzin heeft gekopieerd,",
+  "@copy_mnemonic_after1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after2": "open geen andere app",
+  "@copy_mnemonic_after2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic_after3": "om te voorkomen dat deze wordt gelezen vanuit het geheugen",
+  "@copy_mnemonic_after3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic1": "Niet plakken",
+  "@not_paste_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic2": "uw herinneringszin in een app die verbonden is met internet,",
+  "@not_paste_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic3": "gebruik het niet",
+  "@not_paste_mnemonic3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_paste_mnemonic4": "back-up maken op een online opslagdienst of chattool",
+  "@not_paste_mnemonic4": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic1": "Deel uw herinneringszin nooit met iemand,",
+  "@not_share_mnemonic1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_share_mnemonic2": "wij zullen nooit om uw herinneringszin vragen",
+  "@not_share_mnemonic2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_remind": "\n• Onthul uw herinneringszin aan niemand\n• Als u uw herinneringszin verliest, kunt u uw activa niet herstellen\n• Maak geen back-up van uw herinneringszin door schermafbeeldingen te maken of deze via internet te verzenden\n• Verwijder de wallet-app niet gemakkelijk bij problemen",
+  "@mnemonic_remind": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_stash2": "Schrijf uw herinneringszin op een veilig papier. Gebruik het om uw wallet te herstellen en uw wachtwoord opnieuw in te stellen. Kopieer de herinneringszin nauwkeurig en bewaar deze op een veilige plaats.",
+  "@mnemonic_stash2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "later": "Later",
+  "@later": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verify_mnemonic": "Herinneringszin verifiëren",
+  "@verify_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fill_mnemonic": "Vul alstublieft in de volgorde de herstelwoorden in die u hebt bewaard",
+  "@fill_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_check_failed": "Herstelwoordcontrole mislukt",
+  "@mnemonic_check_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic_check_success": "Herstelwoordcontrole succesvol",
+  "@mnemonic_check_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "successfully_protected_your_wallet": "U heeft uw portemonnee succesvol beveiligd. Vergeet niet om uw herstelwoorden veilig te bewaren, want bij verlies kunnen ze niet worden hersteld! U kunt op elk moment een back-up maken door naar Instellingen → Portemonneebeheer → Selecteer de portemonnee → Herstelwoorden exporteren te gaan.",
+  "@successfully_protected_your_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "start_use_app": "Begin met het gebruik van TokenBuff",
+  "@start_use_app": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_network": "Populair netwerk",
+  "@hot_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "manually_add_network": "Voeg handmatig een netwerk toe",
+  "@manually_add_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_name": "Netwerknaam",
+  "@network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_network_name": "Voer alstublieft de netwerknaam in",
+  "@please_enter_network_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "new_rpc_url": "Nieuwe RPC-URL",
+  "@new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_new_rpc_url": "Voer alstublieft de nieuwe RPC-URL in",
+  "@please_enter_new_rpc_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chain_id": "Chain ID",
+  "@chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_chain_id": "Voer alstublieft de Chain ID in",
+  "@please_enter_chain_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "currency_symbol": "Valutasymbool",
+  "@currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_currency_symbol": "Voer alstublieft het valutasymbool in",
+  "@please_enter_currency_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser": "Blockchain-browser",
+  "@blockchain_browser": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "blockchain_browser_url": "Blockchain-browser URL (optioneel)",
+  "@blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_blockchain_browser_url": "Voer de URL van de blockchain-browser in",
+  "@enter_blockchain_browser_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_success": "Succesvol toegevoegd",
+  "@add_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "do_not_click_frequently": "Gelieve niet frequent te klikken",
+  "@do_not_click_frequently": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_token": "Token toevoegen",
+  "@add_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_token": "Populaire token",
+  "@hot_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_token": "Aangepaste token",
+  "@custom_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "import_or_create": "Importeren en aanmaken",
+  "@import_or_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_method": "Aanmaakmethode",
+  "@create_method": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend": "Aanbevelen",
+  "@recommend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "synchronize_wallet_to_network": "Synchroniseer de portemonnee van een ander netwerk met dit netwerk",
+  "@synchronize_wallet_to_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_import_private_key": "Geen behoefte om een privésleutel te importeren, voer het overeenkomende account of openbare sleutel in om te importeren",
+  "@no_import_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_observer_wallet": "Voeg een waarnemersportemonnee toe",
+  "@add_observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_have_wallet_to_create": "Heeft u momenteel geen portemonnee? Maak er nu een aan",
+  "@not_have_wallet_to_create": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "synchronization_with_evm": "Maak een portemonnee aan met één klik, automatische synchronisatie met het EVM-netwerk",
+  "@synchronization_with_evm": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_wallet_count": "Geef het aantal aan te maken portemonnees op (optioneel)",
+  "@create_wallet_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_create_count": "Maximaal 10 portemonnees per aanmaak, standaard wordt er slechts één portemonnee aangemaakt",
+  "@max_create_count": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_use_biometrics": "Gelieve het gebruik van biometrie toe te staan",
+  "@authorize_use_biometrics": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "verification_failed": "Verificatie mislukt",
+  "@verification_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_address": "Tokenadres",
+  "@token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_token_address": "Gelieve het tokenadres in te voeren",
+  "@please_enter_token_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_symbol": "Tokensymbool",
+  "@token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_token_symbol": "Gelieve het tokensymbool in te voeren",
+  "@please_enter_token_symbol": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "decimal_places": "Decimale plaatsen",
+  "@decimal_places": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "observer_wallet": "Waarnemersportefeuille",
+  "@observer_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_account_record": "Overdrachtsaccountrecord",
+  "@transfer_account_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "direct_transfer": "Directe overdracht",
+  "@direct_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_transfer": "Adresoverdracht",
+  "@address_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_transfer": "Scanoverdracht",
+  "@scan_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_history": "Overdrachtsgeschiedenis",
+  "@transfer_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "receive_address": "Ontvangadres",
+  "@receive_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_or_paste_address": "Voer het portefeuilleadres in of plak het",
+  "@enter_or_paste_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_amount": "Overdrachtsbedrag",
+  "@transfer_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all": "Alle",
+  "@all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in": "Inkomende overdracht",
+  "@transfer_in": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_out": "Uitgaande overdracht",
+  "@transfer_out": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_balance": "Portefeuillesaldo",
+  "@wallet_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_fee": "Netwerkkosten",
+  "@network_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network": "Netwerk",
+  "@network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "me": "Ik",
+  "@me": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_update": "seconden voor update",
+  "@after_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "estimated_cost": "Geschatte kosten",
+  "@estimated_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "max_cost": "Maximale kosten",
+  "@max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_number": "Gelieve een nummer in te voeren",
+  "@please_enter_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "estimated_cost_and_max_cost": "Geschatte kosten: kosten die in normale omstandigheden moeten worden betaald\nMaximale kosten: netwerkfluctuatie, maximale acceptabele kosten, aanpasbaar",
+  "@estimated_cost_and_max_cost": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_dapp_or_url": "Zoek of voer DAPP-url in",
+  "@search_dapp_or_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_manage": "Portefeuille beheren",
+  "@wallet_manage": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_setting": "Instellingen gebruiken",
+  "@use_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "help_feedback": "Hulp en feedback",
+  "@help_feedback": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "newbie_guide": "Handleiding voor beginners",
+  "@newbie_guide": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "about_us": "Over ons",
+  "@about_us": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_success": "Succesvol gekopieerd",
+  "@copy_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_mnemonic": "Exporteer herstelzin",
+  "@export_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "export_private": "Exporteer privésleutel",
+  "@export_private": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_wallet": "Portefeuille verwijderen",
+  "@delete_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete": "Verwijderen",
+  "@delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw": "Opnemen",
+  "@withdraw": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "withdraw_message": "Bericht intrekken",
+  "@withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_wallet_name": "Portefeuillenaam wijzigen",
+  "@change_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter_wallet_name": "Voer de naam van de portemonnee in",
+  "@please_enter_wallet_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_delete": "Voer Delete in om de portemonnee te bevestigen",
+  "@enter_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_enter": "Voer alstublieft in",
+  "@please_enter": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password_delete": "Voer het wachtwoord in om de portemonnee te bevestigen",
+  "@enter_password_delete": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_password": "Voer het wachtwoord in",
+  "@enter_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "language": "Taal",
+  "@language": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "monetary_unit": "Valuta-eenheid",
+  "@monetary_unit": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_mnemonic": "Kopieer de herstelzin",
+  "@copy_mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_careful_export": "De privésleutel is niet versleuteld, exporteer deze zorgvuldig en maak een veilige back-up! Zorg ervoor dat er niemand in de buurt is wanneer u de privésleutel back-upt!",
+  "@private_careful_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "click_show_qr": "Klik om de QR-code van de privésleutel te tonen",
+  "@click_show_qr": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "plaintext_private_key": "Plaintekst privésleutel",
+  "@plaintext_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safety_reminder": "Veiligheidsinstructies",
+  "@safety_reminder": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy": "Kopiëren",
+  "@copy": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key": "Kopieer privésleutel",
+  "@copy_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "backup_private_key": "Maak een back-up van de privésleutel",
+  "@backup_private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "address_illegal": "Ongeldig adres",
+  "@address_illegal": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_private_key_after": "Zorg ervoor dat u de privésleutel veilig bewaart nadat u deze heeft gekopieerd, anders kunt u uw activa verliezen",
+  "@copy_private_key_after": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "session": "Sessie",
+  "@session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hold_talk": "Houd ingedrukt om te praten",
+  "@hold_talk": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "business_card": "Visitekaartje",
+  "@business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "voice_call": "Telefoongesprek",
+  "@voice_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_call": "Videogesprek",
+  "@video_call": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "take_photo": "Foto maken",
+  "@take_photo": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "album": "Album",
+  "@album": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video": "Video",
+  "@video": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "yesterday": "Gisteren",
+  "@yesterday": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_friend": "Vriend toevoegen",
+  "@add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "create_group_chat": "Groepschat aanmaken",
+  "@create_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan": "Scannen",
+  "@scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "chat_info": "Chatinformatie",
+  "@chat_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nickname_or_address": "Voer een bijnaam of adres in om te zoeken",
+  "@enter_nickname_or_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "say_hello": "Zeg hallo",
+  "@say_hello": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "topping": "Vastzetten",
+  "@topping": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "share_card": "Kaart delen",
+  "@share_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_chat_record": "Chatgeschiedenis wissen",
+  "@clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_clear_chat_record": "Weet je zeker dat je de chatgeschiedenis wilt wissen?",
+  "@sure_clear_chat_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "auto_clear": "Automatisch wissen",
+  "@auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_session": "Sessie verwijderen",
+  "@delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_session": "Weet je zeker dat je deze sessie wilt verwijderen?",
+  "@sure_delete_session": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_this_network": "Wil je dit netwerk toevoegen?",
+  "@add_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_this_network": "Wil je dit netwerk verwijderen?",
+  "@delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "after_delete_this_network": "Na het verwijderen blijven de activa ongewijzigd. De activa van dit netwerk blijven aanwezig in je huidige portefeuille als je ze opnieuw toevoegt.",
+  "@after_delete_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "use_this_network": "Op deze manier kan dit netwerk worden gebruikt in TokenBuff.\nTokenBuff garandeert geen compatibiliteit met aangepaste netwerken of specifieke gevallen.",
+  "@use_this_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "show_name": "Naam weergeven",
+  "@show_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_url": "Netwerk-URL",
+  "@network_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "approve": "Goedkeuren",
+  "@approve": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_address_search": "Voer het contractadres in om te zoeken en een token toe te voegen",
+  "@enter_contract_address_search": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_contract_token_name": "Zoek de tokennaam/contract/project",
+  "@enter_contract_token_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_detail": "Tokengegevens",
+  "@token_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "property_balance": "Activasaldo",
+  "@property_balance": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_detail": "Transactiegegevens",
+  "@transaction_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "finish": "Voltooien",
+  "@finish": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "failed": "Mislukt",
+  "@failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "in_transaction": "In transactie",
+  "@in_transaction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "time": "Tijd",
+  "@time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_id": "Transactie-ID",
+  "@transaction_id": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in_address": "Inkomend overdrachtsadres",
+  "@transfer_in_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collection_money": "Geld innen",
+  "@collection_money": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_in_property": "Alleen activa gerelateerd aan %s naar dit adres overmaken",
+  "@transfer_in_property": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": ["%s"],
+    "placeholders": {}
+  },
+  "collection_address": "Inningsadres",
+  "@collection_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_collection_code": "Inningscode opslaan",
+  "@save_collection_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save": "Opslaan",
+  "@save": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_success": "Opslaan gelukt",
+  "@save_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_error": "Onjuist wachtwoord",
+  "@password_error": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_failed": "Overboeking mislukt",
+  "@transfer_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_to_contact": "Overboeken naar contact",
+  "@transfer_to_contact": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "community_name": "Gemeenschapsnaam",
+  "@community_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_community": "Deelnemen aan gemeenschap",
+  "@join_community": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "see_more": "Meer bekijken",
+  "@see_more": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cover": "Omslag",
+  "@cover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "name": "Naam",
+  "@name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mingzi": "Naam",
+  "@mingzi": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "introduction": "Introductie",
+  "@introduction": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_not_disturb": "Niet storen",
+  "@message_not_disturb": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_history_message": "Geschiedenis van berichten wissen",
+  "@clear_history_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_auto_clear_history": "Selecteer automatische geschiedeniswissing",
+  "@select_auto_clear_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "exit": "Afsluiten",
+  "@exit": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_new_member": "Nieuw lid uitnodigen",
+  "@invite_new_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_member": "Alle leden",
+  "@all_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remove_member": "Lid verwijderen",
+  "@remove_member": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_member_name": "Zoek lidnaam, notitie of adres",
+  "@search_member_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "voice": "Geluid",
+  "@voice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "picture": "Afbeelding",
+  "@picture": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "edit_info": "Informatie bewerken",
+  "@edit_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "user_in_here": "Er zijn %s gebruiker(s) hier",
+  "@user_in_here": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": ["%s"],
+    "placeholders": {}
+  },
+  "only_owner_modify_name": "Alleen de eigenaar kan de groepsnaam wijzigen",
+  "@only_owner_modify_name": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_name_cannot_empty": "De groepsnaam mag niet leeg zijn",
+  "@group_name_cannot_empty": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_delete_chat_history": "Weet je zeker dat je de chatgeschiedenis wilt verwijderen?",
+  "@sure_delete_chat_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_exit_group": "Weet je zeker dat je de groep wilt verlaten?",
+  "@sure_exit_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "update_to_last_version": "Bijwerken naar de laatste versie",
+  "@update_to_last_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "already_last_version": "Al de laatste versie",
+  "@already_last_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hello": "Hallo",
+  "@hello": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_clear": "Niet wissen",
+  "@no_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_day": "1 hari",
+  "@one_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "three_day": "3 hari",
+  "@three_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_week": "1 minggu",
+  "@one_week": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "one_month": "1 bulan",
+  "@one_month": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "notice": "notis",
+  "@notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height_explain": "Ketinggian Blok: Semakin tinggi ketinggian blok, semakin baik sinkronisasi data nod dan kestabilannya. Dalam keadaan kelajuan nod yang hampir sama, pilih nod dengan ketinggian blok yang tinggi untuk pengalaman yang lebih baik.",
+  "@block_height_explain": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "node_speed": "Kelajuan nod",
+  "@node_speed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "fast": "Pantas",
+  "@fast": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "middle": "Sederhana",
+  "@middle": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "slow": "Lambat",
+  "@slow": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recommend_node": "Nod yang dicadangkan",
+  "@recommend_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "block_height": "Ketinggian Blok",
+  "@block_height": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "answer": "Jawapan",
+  "@answer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "ring_off": "Letak",
+  "@ring_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_open": "Mikrofon dibuka",
+  "@microphone_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "microphone_off": "Mikrofon ditutup",
+  "@microphone_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_open": "Pembesar suara dibuka",
+  "@speaker_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "speaker_off": "Pembesar suara ditutup",
+  "@speaker_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "canceled": "Dibatalkan",
+  "@canceled": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "call_duration": "Tempoh panggilan",
+  "@call_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "video_duration": "Tempoh video",
+  "@video_duration": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_open": "Kamera dibuka",
+  "@camera_open": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "camera_off": "Kamera ditutup",
+  "@camera_off": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "share_to": "Kongsi dengan",
+  "@share_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "search_unable_user": "Tidak dapat mencari pengguna",
+  "@search_unable_user": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you_withdraw_message": "Anda telah menarik balik mesej",
+  "@you_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "side_withdraw_message": "Orang lain telah menarik balik mesej",
+  "@side_withdraw_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text3": "Gebruik de professionele L2-portefeuille",
+  "@login_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text1": "Vriendentransfers, een gemeenschap van miljoenen mensen, audio- en videogesprekken met lage latentie",
+  "@login_sub_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text2": "Intrekking van machtigingen met één klik, tokenbeveiligingscontrole",
+  "@login_sub_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_sub_text3": "Decentrale sociale portefeuille gebaseerd op WEB3 Layer2-ontwikkeling",
+  "@login_sub_text3": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "can_use_wallet": "Gefeliciteerd, u kunt nu de portefeuille gebruiken!",
+  "@can_use_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_code": "Scan de code",
+  "@scan_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe_setting": "Veiligheidsinstellingen",
+  "@safe_setting": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_friend": "Nodig vrienden uit",
+  "@invite_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "check_update": "Controleer op updates",
+  "@check_update": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "select_node": "Selecteer een knooppunt",
+  "@select_node": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hello_welcome": "Hallo, welkom bij TokenBuff",
+  "@hello_welcome": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password": "Huidig wachtwoord",
+  "@current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_password": "Wijzig wachtwoord",
+  "@change_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_current_password": "Voer het huidige wachtwoord in",
+  "@enter_current_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_password": "Stel een wachtwoord in",
+  "@set_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password": "Stel een nieuw wachtwoord in",
+  "@set_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_new_password": "Bevestig het nieuwe wachtwoord",
+  "@confirm_new_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "set_new_password_again": "Bevestig opnieuw het ingestelde nieuwe wachtwoord",
+  "@set_new_password_again": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_password_incorrect": "Huidig wachtwoord onjuist",
+  "@current_password_incorrect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "passwords_not_match": "De twee nieuwe wachtwoorden komen niet overeen",
+  "@passwords_not_match": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "change_success": "Wijziging succesvol",
+  "@change_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history": "Wis alle gespreksgeschiedenis met één klik",
+  "@clear_all_history": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_all_history_tip": "Het wissen van alles verwijdert conversatiegegevens, inclusief tekstberichten, audio- en videogesprekken, spraakberichten, enz., in beide richtingen. Verwijderde gegevens kunnen niet worden hersteld. Weet u zeker dat u de geschiedenis wilt wissen?",
+  "@clear_all_history_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "official_channels": "Officiële kanalen",
+  "@official_channels": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally1": "Ik begrijp dat het wachtwoord alleen lokaal op dit apparaat wordt opgeslagen,",
+  "@password_only_saved_locally1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally2": "en dat het niet kan worden hersteld als u het vergeet",
+  "@password_only_saved_locally2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_cancel_send": "Laat los om te annuleren",
+  "@let_go_cancel_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_select": "Alles selecteren",
+  "@all_select": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text1": "All-in-one Web3 sociale dienst",
+  "@login_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text2": "Multidimensionale beveiligingsdienst",
+  "@login_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally1": "Ik begrijp dat het wachtwoord alleen lokaal wordt opgeslagen op dit apparaat,",
+  "@password_only_saved_locally1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally2": "en niet kan worden hersteld als het vergeten is.",
+  "@password_only_saved_locally2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_cancel_send": "Laat los om te annuleren",
+  "@let_go_cancel_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "all_select": "Tout sélectionner",
+  "@all_select": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text1": "Service social Web3 tout-en-un",
+  "@login_text1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "login_text2": "Service de sécurité multidimensionnel",
+  "@login_text2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally1": "Je comprends que le mot de passe est uniquement enregistré localement sur cet appareil,",
+  "@password_only_saved_locally1": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "password_only_saved_locally2": "et ne peut pas être récupéré en cas d'oubli.",
+  "@password_only_saved_locally2": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_cancel_send": "Relâchez pour annuler l'envoi",
+  "@let_go_cancel_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "let_go_send_message": "Relâchez pour envoyer le message",
+  "@let_go_send_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "person_business_card": "Carte de visite personnelle",
+  "@person_business_card": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_poster": "Enregistrer l'affiche",
+  "@save_poster": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_qrcode": "Mon code QR",
+  "@my_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_add_friend": "Scanner pour ajouter mon ami TokenBuff",
+  "@scan_add_friend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "save_qrcode": "Enregistrer le code QR",
+  "@save_qrcode": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_developed": "Non développé",
+  "@not_developed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_must_greater_0": "Le montant du transfert doit être supérieur à 0",
+  "@transfer_must_greater_0": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_out_address": "Adresse de transfert",
+  "@transfer_out_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_updated": "Non mis à jour",
+  "@not_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "immediate_updated": "Mettre à jour immédiatement",
+  "@immediate_updated": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "find_new_version": "Trouver une nouvelle version",
+  "@find_new_version": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_transfer": "Transfert de portefeuille",
+  "@wallet_transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer": "Transférer",
+  "@transfer": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_success": "Transfert réussi",
+  "@transfer_success": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_submitted": "Transfert soumis",
+  "@transfer_submitted": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "denial": "Refus",
+  "@denial": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_info_sign": "Demander une signature d'information",
+  "@apply_info_sign": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message": "Message",
+  "@message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_wallet": "Signer le portefeuille",
+  "@sign_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "unable_verify_token": "%s ne peut pas vérifier l'authenticité de votre jeton spécial. Veuillez vous assurer que le contrat de jeton que vous avez ajouté est correct et précis",
+  "@unable_verify_token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "contract_address": "Alamat kontrak",
+  "@contract_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "remark": "Catatan",
+  "@remark": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_remark": "Ubah catatan",
+  "@modify_remark": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "relay": "Teruskan",
+  "@relay": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "relay_to": "Teruskan ke",
+  "@relay_to": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "identify_qr_code": "Kenalpasti kod QR",
+  "@identify_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_qr_code": "Kod QR kumpulan",
+  "@group_qr_code": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "scan_code_join_group": "Gunakan TokenBuff App untuk mengimbas kod dan sertai kumpulan",
+  "@scan_code_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_info": "Maklumat transaksi",
+  "@transaction_info": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "apply_transfer_authorize": "Memohon kebenaran pemindahan %s",
+  "@apply_transfer_authorize": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_address": "Alamat kebenaran",
+  "@authorize_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_group_nickname": "Nama samaran kumpulan saya",
+  "@my_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "modify_group_nickname": "Ubah nama samaran kumpulan",
+  "@modify_group_nickname": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_address": "Alamat pembayaran",
+  "@payment_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transfer_out_now": "Sedang memindahkan",
+  "@transfer_out_now": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "request_sign": "Permintaan tandatangan",
+  "@request_sign": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_address": "Alamat dompet",
+  "@wallet_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sign_content": "Kandungan tandatangan",
+  "@sign_content": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "switch_network": "Tukar rangkaian",
+  "@switch_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_switch_network": "Dikesan bahawa anda telah menambahkan %s. Adakah anda ingin menukar ke rangkaian ini?",
+  "@sure_switch_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "network_not_detected": "Rangkaian tidak dikesan",
+  "@network_not_detected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "authorize_number": "Bilangan kebenaran",
+  "@authorize_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "data_detail": "Gegevensdetails",
+  "@data_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "my_dapps": "Mijn DApps",
+  "@my_dapps": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "more": "Meer",
+  "@more": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collect": "Toevoegen aan favorieten",
+  "@collect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "none_collect": "Geen favorieten",
+  "@none_collect": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "none_record": "Geen records",
+  "@none_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "latest_visited": "Laatst bezocht",
+  "@latest_visited": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "history_record": "Geschiedenis van records",
+  "@history_record": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refresh": "Vernieuwen",
+  "@refresh": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_url": "Kopieer link",
+  "@copy_url": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear_cache": "Cache wissen",
+  "@clear_cache": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "community": "Gemeenschap",
+  "@community": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "related_group": "Gerelateerde groep",
+  "@related_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "dapp_service": "DApp-service wordt geleverd door %s",
+  "@dapp_service": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "close": "Sluiten",
+  "@close": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "copy_failed": "Kopiëren mislukt",
+  "@copy_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "unlimited": "Onbeperkt",
+  "@unlimited": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "transaction_number": "Aantal transacties",
+  "@transaction_number": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "paste": "Plakken",
+  "@paste": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "collected": "Toegevoegd aan favorieten",
+  "@collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_collected": "Geen inhoud toegevoegd aan favorieten",
+  "@not_collected": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "distinguish_case": "Onjuiste invoer, gelieve hoofdletters en kleine letters te onderscheiden",
+  "@distinguish_case": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "cannot_access": "Kan geen toegang krijgen",
+  "@cannot_access": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_check_network_resend": "Controleer het netwerk en stuur opnieuw",
+  "@please_check_network_resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_send_failed": "Bericht verzenden mislukt",
+  "@message_send_failed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "resend": "Opnieuw verzenden",
+  "@resend": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "insufficient_gas_fee": "Onvoldoende gasvergoeding",
+  "@insufficient_gas_fee": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_private_key_or_scan": "Voer de privésleutel in of scan de QR-code, let op hoofdletters en kleine letters",
+  "@enter_private_key_or_scan": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "mnemonic": "Mnemonic",
+  "@mnemonic": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "private_key": "Privésleutel",
+  "@private_key": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "the_other_side_offline": "De andere partij is offline",
+  "@the_other_side_offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "online": "Online",
+  "@online": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "offline": "Offline",
+  "@offline": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_notice": "Groepsbericht",
+  "@group_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_title": "Voer de titel in",
+  "@enter_title": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_notice_content": "Voer de inhoud van de mededeling in",
+  "@enter_notice_content": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "publish_successful": "Succesvol gepubliceerd",
+  "@publish_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "sure_want_delete_notice": "Weet u zeker dat u deze melding wilt verwijderen?",
+  "@sure_want_delete_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_successful": "Succesvol verwijderd",
+  "@delete_successful": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_day": "Laatste login %s dagen geleden",
+  "@last_login_in_day": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_hour": "Laatste login %s uur geleden",
+  "@last_login_in_hour": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "last_login_in_minute": "Online %s minuten geleden",
+  "@last_login_in_minute": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "safe": "Veilig",
+  "@safe": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_morning": "Goedemorgen!",
+  "@good_morning": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_noon": "Goedemiddag!",
+  "@good_noon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_afternoon": "Goedemiddag!",
+  "@good_afternoon": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "good_evening": "Goedenavond!",
+  "@good_evening": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token": "Token",
+  "@token": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "turnover": "Omzet",
+  "@turnover": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "destination": "Bestemming",
+  "@destination": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "add_nft": "NFT toevoegen",
+  "@add_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "hot_nft": "Populaire NFT",
+  "@hot_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "custom_nft": "Aangepaste NFT",
+  "@custom_nft": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "enter_nft_address": "Voer het NFT-adres in",
+  "@enter_nft_address": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "people": "Mensen",
+  "@people": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "invite_join_group": "Uitnodigen om lid te worden van de groep",
+  "@invite_join_group": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_the_group_chat": "Deelnemen aan de groepschat",
+  "@join_the_group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "join_group_tip": "1. Let op dat u geen machtigingen verleent aan Dapp-links van gebruikers in de groep om token-diefstal te voorkomen.\n\n2. Bescherm uw privésleutel en herstelzin, kopieer deze niet en stuur ze niet onvoorzichtig door naar anderen.",
+  "@join_group_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_all": "Alles bekijken",
+  "@view_all": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "recent_login": "Recente login",
+  "@recent_login": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "file": "Bestand",
+  "@file": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "token_added": "Token toegevoegd",
+  "@token_added": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+    "network_error": "Netwerkfout: Kan gegevens niet weergeven",
+    "@network_error": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "private_key_illegal": "Ongeldige privésleutel",
+    "@private_key_illegal": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "send_envelope": "Stuur envelop",
+    "@send_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "fortune_envelope": "Geluksenvelop",
+    "@fortune_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "general_envelope": "Normale envelop",
+    "@general_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "select_currency": "Selecteer valuta",
+    "@select_currency": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "balance2": "Saldo",
+    "@balance2": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "envelope_number": "Aantal enveloppen",
+    "@envelope_number": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "digital_envelope": "Digitale envelop",
+    "@digital_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "enter_number": "Voer aantal in",
+    "@enter_number": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "good_luck": "Geluk en voorspoed",
+    "@good_luck": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "insert_money_to_envelope": "Stop geld in de envelop",
+    "@insert_money_to_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "master_envelope": "Envelop van %s",
+    "@master_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "open": "Open",
+    "@open": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "envelope_detail": "Envelopdetails",
+    "@envelope_detail": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "received_total": "Totaal ontvangen",
+    "@received_total": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "send_total": "Totaal verzonden",
+    "@send_total": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "received_envelope": "Ontvangen enveloppen",
+    "@received_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "send_out_envelope": "Verzonden enveloppen",
+    "@send_out_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "browser": "Browser",
+    "@browser": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "release_sending": "Loslaten om te verzenden",
+    "@release_sending": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "individual_amount": "Individueel bedrag",
+    "@individual_amount": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "compete": "Doe mee",
+    "@compete": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "received_envelope_count": "Ontvangen %s enveloppen",
+    "@received_envelope_count": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "send_envelope_count": "Verzonden %s enveloppen",
+    "@send_envelope_count": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "already_snatched": "U heeft deze envelop al geopend",
+    "@already_snatched": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "received_count": "Ontvangen %s/%s, totaal %s/%s %s",
+    "@received_count": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "envelope_receive_finish": "Te laat, de envelop is op",
+    "@envelope_receive_finish": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "insufficient_balance": "Onvoldoende saldo",
+    "@insufficient_balance": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "received_your_envelope": "%s heeft uw _envelop_ ontvangen",
+    "@received_your_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "received_your_envelope_finish": "%s heeft uw _envelop_ ontvangen, uw envelop is leeg",
+    "@received_your_envelope_finish": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "create_envelope": "Maak envelop",
+    "@create_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "receive_envelope": "Ontvang envelop",
+    "@receive_envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "envelope": "Envelop",
+    "@envelope": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "apply_join": "Aanmelden",
+    "@apply_join": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "apply_join_send": "Aanmelding verzonden. Wacht op beoordeling",
+    "@apply_join_send": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "group_admin": "Groepsbeheerder",
+    "@group_admin": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "open_group_verify": "Open aanmelding",
+    "@open_group_verify": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "group_manager": "Groepsmanager",
+    "@group_manager": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "group_manager_tip1": "De manager helpt de eigenaar van de groep bij het beheren van de groep, inclusief het versturen van groepsaankondigingen en het verwijderen van leden.",
+    "@group_manager_tip1": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "group_manager_tip2": "Alleen de eigenaar van de groep heeft de macht om managers aan te stellen of de groep te ontbinden.",
+    "@group_manager_tip2": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "group_manager_tip3": "U kunt maximaal 3 managers aanstellen.",
+    "@group_manager_tip3": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "remove": "Verwijderen",
+    "@remove": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "confirm_remove": "Wilt u deze manager verwijderen (%s)?",
+    "@confirm_remove": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "group_apply_notice": "Groepsaanmeldingsmelding",
+    "@group_apply_notice": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "have_group_apply_notice": "U heeft ongelezen meldingen",
+    "@have_group_apply_notice": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "apply_join_to": "Aanmelden bij %s",
+    "@apply_join_to": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "agreed": "Akkoord",
+    "@agreed": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "rejected": "Afgewezen",
+    "@rejected": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "agreed_join_to": "Wilt u %s toevoegen aan de groep?",
+    "@agreed_join_to": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "rejected_join_to": "Wilt u %s afwijzen als lid van de groep?",
+    "@rejected_join_to": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "group_master": "Groepseigenaar",
+    "@group_master": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "ban_speak": "Spreekverbod",
+    "@ban_speak": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "you_banned_speak": "U heeft een spreekverbod",
+    "@you_banned_speak": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+    },
+    "roger": "Begrepen",
+    "@roger": {
+      "description": "",
+      "type": "text",
+      "placeholders_order": [],
+      "placeholders": {}
+  },
+  "sure_send": "Bevestigen om te verzenden?",
+  "@sure_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "wallet_pay": "Portemonnee Betalen",
+  "@wallet_pay": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_expired_notice": "Envelop Vervallen Bericht",
+  "@envelope_expired_notice": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refund": "Terugbetalingsbedrag",
+  "@amount_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_reason": "Reden voor Terugbetaling",
+  "@refund_reason": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_not_been_claimed": "Envelop is al meer dan 24 uur niet opgeëist",
+  "@envelope_has_not_been_claimed": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "expiration_time": "Vervaltijd",
+  "@expiration_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "payment_time": "Betalingsmoment",
+  "@payment_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "view_detail": "Bekijk Details",
+  "@view_detail": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_group_send": "Envelop - Groep Verzenden",
+  "@envelope_group_send": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_state": "Huidige Staat",
+  "@current_state": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_unfinished": "Onvoltooid",
+  "@envelope_unfinished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_finished": "Voltooid",
+  "@envelope_finished": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refunded": "Envelop Terugbetaald",
+  "@envelope_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund": "Terugbetaling",
+  "@refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_time": "Terugbetalingstijd",
+  "@refund_time": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_amount": "Terugbetalingsbedrag",
+  "@refund_amount": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_refund": "Digitale Envelop - Terugbetaling",
+  "@envelope_refund": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "refund_residue_envelope": "Terugbetaling voor Onvoltooide Envelop",
+  "@refund_residue_envelope": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_expired": "Deze envelop is verlopen",
+  "@envelope_has_expired": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "envelope_has_refunded": "Deze envelop is terugbetaald",
+  "@envelope_has_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "you": "Jij",
+  "@you": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "quote": "Citaat",
+  "@quote": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "amount_refunded": "Terugbetaald bedrag",
+  "@amount_refunded": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "message_not_display": "[Dit type bericht kan niet worden weergegeven]",
+  "@message_not_display": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "multiple": "Meerdere",
+  "@multiple": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "delete_message_num": "%s berichten verwijderen",
+  "@delete_message_num": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_message": "Weet u zeker dat u dit bericht wilt verwijderen?",
+  "@confirm_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirm_delete_messages": "Weet u zeker dat u deze berichten wilt verwijderen?",
+  "@confirm_delete_messages": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_message": "%s tegelijk verwijderen",
+  "@simultaneously_delete_message": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_members": "Andere groepsleden tegelijk verwijderen",
+  "@simultaneously_delete_messages_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "simultaneously_delete_messages_all_members": "Alle groepsleden tegelijk verwijderen",
+  "@simultaneously_delete_messages_all_members": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "text_length_long": "De ingevoerde tekst is te lang en kan niet worden verzonden",
+  "@text_length_long": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends": "Vrienden toevoegen aan de groep is niet toegestaan",
+  "@no_adding_friends": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "no_adding_friends_tip": "Vrienden toevoegen aan de groep is niet toegestaan. U kunt geen vrienden toevoegen aan de groep",
+  "@no_adding_friends_tip": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "confirming_blockchain_data": "Bevestigen van blockchaingegevens...",
+  "@confirming_blockchain_data": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "contacts_book": "Contactenboek",
+  "@contacts_book": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "group_chat": "Groepschat",
+  "@group_chat": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "not_save_your_password": "Dit wachtwoord is alleen voor de beveiliging van uw portemonnee. TokenBuff slaat uw wachtwoord niet op. Onthoud en bewaar uw wachtwoord veilig!",
+  "@not_save_your_password": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "security_risks_present": "Het smartphone-systeem is gecompromitteerd en kan beveiligingsrisico's hebben. Gebruik het met voorzichtigheid.",
+  "@security_risks_present": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "done": "Klaar",
+  "@done": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "clear": "Wissen",
+  "@clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "setup_auto_clear": "%s heeft ingesteld om berichten automatisch te wissen binnen %s dagen.",
+  "@setup_auto_clear": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_call_invitation": "U heeft een oproepuitnodiging",
+  "@have_call_invitation": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_account_not_support": "Het huidige account niet ondersteunt dit netwerk",
+  "@current_account_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "current_network_not_support": "Het huidige netwerk niet ondersteunt dit account",
+  "@current_network_not_support": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_import": "Selecteer het netwerk dat moet worden geïmporteerd",
+  "@please_select_need_network_import": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_need_network_export": "Selecteer het netwerk dat moet worden geëxporteerd",
+  "@please_select_need_network_export": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "please_select_main_network": "Selecteer het hoofdnetwerk",
+  "@please_select_main_network": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "have_the_wallet": "De portefeuille al bestaat",
+  "@have_the_wallet": {
+    "description": "",
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  }
+
+
+
+
+}
