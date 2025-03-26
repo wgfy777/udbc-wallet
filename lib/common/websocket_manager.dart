@@ -119,7 +119,15 @@ class WebSocketManager{
         lastHeartbeatTime = DateTime.now().millisecondsSinceEpoch;
         _sendHeartbeat();
         MessageManager.clearStaleData();
-        MessageManager.getServiceSessionList(_context);
+        // MessageManager.getServiceSessionList(_context);
+        // getCurrentUserInfo(_context);
+
+        Global.chatLoading = true;
+        unawaited(
+            Future(() => MessageManager.getServiceSessionList(_context)).then((_) {
+              Global.chatLoading = false;
+            }).catchError((e) => debugPrint('ERROR: $e'))
+        );
         getCurrentUserInfo(_context);
       }
     });
@@ -136,8 +144,8 @@ class WebSocketManager{
   }
 
   static Future<Message?> handMessage(String message,{bool notification = true,bool responseServer = false,}) async {
-    print('推送最新通知pppppppppppppppppppppppppp');
-    print(message.toString());
+    // print('推送最新通知pppppppppppppppppppppppppp');
+    // print(message.toString());
     var data = jsonDecode(message);
     switch(data["command"]){
       case 13:

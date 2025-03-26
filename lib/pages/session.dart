@@ -1971,6 +1971,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
         var data = {};
         data["command"] = 11;
         data["data"] = element;
+
         var message = await WebSocketManager.handMessage(jsonEncode(data),notification: false);
         WebSocketManager.sendMessageNotification(message);
       });

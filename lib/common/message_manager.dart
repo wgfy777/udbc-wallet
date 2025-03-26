@@ -10,6 +10,7 @@ import 'package:FlutterProject/common/text.dart';
 import 'package:FlutterProject/common/websocket_manager.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter/cupertino.dart';
+import 'package:flutter/foundation.dart';
 import 'package:provider/provider.dart';
 import 'package:uuid/uuid.dart';
 
@@ -65,6 +66,7 @@ class MessageManager{
       //   result = await Api().chatSessionListV1(Global.profile.currentAccount?.address);
       // }
       // logPrint(jsonEncode(result));
+      print(result);
       int count = 0;
       unreadCountMap.forEach((key, value) {
         count = count + (value ?? 0);
@@ -146,12 +148,11 @@ class MessageManager{
       // if(msgList != null && msgList.length > 0){
       //   msgListString = jsonEncode(msgList);
       // }
-
       var list = await Api().chatUnreadListV1(Global.profile.currentAccount!.address!,chatId: session?.chatId);
       var dataList = list as List;
       String ids = "";
-
       for(var element in dataList){
+
         var data = {};
         data["command"] = 11;
         data["data"] = element;
@@ -174,6 +175,7 @@ class MessageManager{
       print(e);
     }
   }
+
 
 
   // 上传文件并发送消息

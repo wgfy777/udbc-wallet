@@ -190,7 +190,7 @@ class _HomeScreenState extends State with RouteAware, WidgetsBindingObserver  {
                                       mainAxisSize: MainAxisSize.min,
                                       children: [
                                         if(user!.account != null && user.account!.unreadCount != null && user.account!.unreadCount! > 0)Container(
-                                          // child: Text("${user.account?.unreadCount}",style: TextStyle(color: ColorStyle.white,fontSize: 7),),
+                                          child: Text("${user.account?.unreadCount}",style: TextStyle(color: ColorStyle.white,fontSize: 7),),
                                           constraints: BoxConstraints(minHeight: 10, minWidth: 10),
                                           padding: EdgeInsets.all(3),
                                           decoration: BoxDecoration(

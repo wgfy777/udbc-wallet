@@ -45,6 +45,8 @@ class Global {
 
   static bool isUpgrade = false;
 
+  static bool chatLoading = false;
+
   static bool isPhoneNumberRegister = true;
 
   static bool isHMS = EnvironmentConfig.APP_CHANNEL == "HMS" && !Platform.isIOS;

@@ -249,9 +249,22 @@ class _ChatScreenState extends State with RouteAware, WidgetsBindingObserver,Aut
                               selectAccount();
                             },
                           ),
-                          Align(
-                            child: Container(
-                              child: Text(LanguageLocalizations.of(context).message,style: TextStyle(color: ColorHolder.text,fontSize: 16),),
+                          if(Global.chatLoading) Align(
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Text(LanguageLocalizations.of(context).loading,style: TextStyle(color: ColorHolder.text,fontSize: 16),),
+                                SizedBox(width: 5,),
+                                SizedBox(
+                                  width: 14,
+                                  height: 14,
+                                  child: CircularProgressIndicator(
+                                    color: ColorStyle.tbRed, // 进度条颜色
+                                    strokeWidth: 2, // 默认是4.0
+                                    backgroundColor: Colors.grey[200], // 背景圆环颜色
+                                  )
+                                )
+                              ],
                             ),
                             alignment: Alignment.center,
                           ),
@@ -405,6 +418,9 @@ class _ChatScreenState extends State with RouteAware, WidgetsBindingObserver,Aut
                                     showMessageMenu(session);
                                   },
                                   onPressed: () async {
+                                    if(Global.chatLoading){
+                                      return;
+                                    }
                                     if(session.type == 20){
                                       setState(() {
                                         session.unreadCount = 0;

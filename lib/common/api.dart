@@ -102,6 +102,7 @@ class Api {
       String path, Map<String, dynamic> map,
       [bool json = false]) async {
     // print("==>lang:${Global.profile.locale}");
+    print("==>path:${path}");
     var response = await dio.post(path,
         data: map,
         options: json
