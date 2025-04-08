@@ -369,7 +369,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
               Container(width: 15,)
             ]
         ).init(context),
-        backgroundColor: ColorHolder.background,
+        backgroundColor: ColorHolder.card,
         body: Container(
           color: ColorHolder.card.withAlpha(150),
           child: GestureDetector(
@@ -805,7 +805,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
         mainAxisSize: MainAxisSize.min,
         children: [
 
-          if(isRecording == true) Container(
+          if(isRecording == true) Container (
             child: Column(
               mainAxisSize: MainAxisSize.min,
               mainAxisAlignment: MainAxisAlignment.center,
@@ -1233,35 +1233,35 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                         ),
                       ),
                     ),
-                    GestureDetector(
-                      onTap: () async {
-                        var image = await ImagePicker().pickImage(source: ImageSource.camera);
-                        photoPath = image?.path;
-                        if(TextUtils.isEmpty(photoPath)){
-                          return;
-                        }
-                        showConfirmDialog(context, LanguageLocalizations.of(context).sure_send,customView: MediaThumbnail(path: photoPath,type: 6,),callback: (){
-                          send(type: 6);
-                        });
-                      },
-                      child: Container(
-                        width: 80,
-                        child: Column(
-                          children: [
-                            ClipRRect(
-                              borderRadius: BorderRadius.circular(10),
-                              child: Container(
-                                decoration: BoxDecoration(
-                                ),
-                                child: Image.asset("images/icon_chat_camera.png"),
-                              ),
-                            ),
-                            Container(height: 5,),
-                            Text(LanguageLocalizations.of(context).take_photo,style: TextStyle(fontSize: 12),),
-                          ],
-                        ),
-                      ),
-                    ),
+                    // GestureDetector(
+                    //   onTap: () async {
+                    //     var image = await ImagePicker().pickImage(source: ImageSource.camera);
+                    //     photoPath = image?.path;
+                    //     if(TextUtils.isEmpty(photoPath)){
+                    //       return;
+                    //     }
+                    //     showConfirmDialog(context, LanguageLocalizations.of(context).sure_send,customView: MediaThumbnail(path: photoPath,type: 6,),callback: (){
+                    //       send(type: 6);
+                    //     });
+                    //   },
+                    //   child: Container(
+                    //     width: 80,
+                    //     child: Column(
+                    //       children: [
+                    //         ClipRRect(
+                    //           borderRadius: BorderRadius.circular(10),
+                    //           child: Container(
+                    //             decoration: BoxDecoration(
+                    //             ),
+                    //             child: Image.asset("images/icon_chat_camera.png"),
+                    //           ),
+                    //         ),
+                    //         Container(height: 5,),
+                    //         Text(LanguageLocalizations.of(context).take_photo,style: TextStyle(fontSize: 12),),
+                    //       ],
+                    //     ),
+                    //   ),
+                    // ),
                     if(session?.type == 2) GestureDetector(
                       onTap: () async {
                         var result = await Navigator.of(context).pushNamed("transfer_account_contact",arguments: {"session":session});
@@ -1288,7 +1288,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                         ),
                       ),
                     ),
-                    GestureDetector(
+                    if(session?.type == 1) GestureDetector(
                       onTap: () async {
                         var result = await Navigator.of(context).pushNamed("envelope_send",arguments: {"session":session});
                       },
@@ -1301,7 +1301,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                               child: Container(
                                 decoration: BoxDecoration(
                                 ),
-                                child: Image.asset("images/icon_chat_envelope.png",),
+                                child: Image.asset("images/icon_chat_redpack.png",),
                               ),
                             ),
                             Container(height: 5,),
@@ -1323,7 +1323,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                               child: Container(
                                 decoration: BoxDecoration(
                                 ),
-                                child: Image.asset("images/icon_chat_voice.png"),
+                                child: Image.asset("images/icon_chat_envelope.png"),
                               ),
                             ),
                             Container(height: 5,),
@@ -1345,7 +1345,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                               child: Container(
                                 decoration: BoxDecoration(
                                 ),
-                                child: Image.asset("images/icon_chat_video.png"),
+                                child: Image.asset("images/icon_chat_voice.png"),
                               ),
                             ),
                             Container(height: 5,),
@@ -1401,6 +1401,28 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                             ),
                             Container(height: 5,),
                             Text(LanguageLocalizations.of(context).file,style: TextStyle(fontSize: 12),),
+                          ],
+                        ),
+                      ),
+                    ),
+                    if(session?.type == 1) GestureDetector(
+                      onTap: () async {
+                        showInfo(context,LanguageLocalizations.of(context).soon);
+                      },
+                      child: Container(
+                        width: 80,
+                        child: Column(
+                          children: [
+                            ClipRRect(
+                              borderRadius: BorderRadius.circular(10),
+                              child: Container(
+                                decoration: BoxDecoration(
+                                ),
+                                child: Image.asset("images/icon_chat_meet.png"),
+                              ),
+                            ),
+                            Container(height: 5,),
+                            Text(LanguageLocalizations.of(context).chat_group_meet,style: TextStyle(fontSize: 12),),
                           ],
                         ),
                       ),

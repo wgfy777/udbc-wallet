@@ -96,16 +96,16 @@ class _SessionGroupQrcodeScreenState extends State<SessionGroupQrcodeScreen> wit
         appBar: Appbar(
           title: LanguageLocalizations.of(context).group_qr_code,
           returnValue: refresh,
-          textColor: Colors.white,
-          iconColor: Colors.white,
-          backgroundColor: ColorStyle.tbRed,
+          textColor: Colors.black,
+          iconColor: Colors.black,
+          backgroundColor: ColorStyle.white,
         ).init(context),
-        backgroundColor: ColorStyle.tbRed,
+        backgroundColor: Colors.white,
         resizeToAvoidBottomInset: false,
         body: AnnotatedRegion(
           value: SystemUiOverlayStyle(
-              statusBarColor: ColorStyle.tbRed,
-              systemNavigationBarColor: ColorStyle.tbRed,
+              statusBarColor: ColorStyle.white,
+              systemNavigationBarColor: ColorStyle.white,
               systemNavigationBarIconBrightness: Brightness.light
           ),
           child:  GestureDetector(
@@ -120,71 +120,106 @@ class _SessionGroupQrcodeScreenState extends State<SessionGroupQrcodeScreen> wit
                 crossAxisAlignment: CrossAxisAlignment.center,
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Container(
-                    child: RepaintBoundary(
-                      key: _globalKey,
-                      child: Container(
-                        width: MediaQuery.of(context).size.width * 1,
-                        decoration: BoxDecoration(
-                          color: ColorStyle.tbRed,
-                        ),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.center,
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Container(height: 30,),
-                            SessionAvatar(session,width: 80,height: 80,radius: 10),
-                            Container(height: 10,),
-                            Text(session!.name!,style: TextStyle(fontSize: 18,fontWeight: FontWeight.w500,color: Colors.white),),
-                            Container(height: 30,),
-                            Container(
-                              width: MediaQuery.of(context).size.width * 0.5,
-                              height: MediaQuery.of(context).size.width * 0.5,
-                              child: Stack(
-                                children: [
-                                  Align(
-                                    child: ClipRRect(
-                                      child: QrImageView(
-                                        errorCorrectionLevel: QrErrorCorrectLevel.H,
-                                        padding: EdgeInsets.all(0),
-                                        backgroundColor: ColorHolder.tbRed,
-                                        foregroundColor: Colors.white.withOpacity(1),
-                                        data: qrcode,
-                                        version: QrVersions.auto,
-                                        size: MediaQuery.of(context).size.width * 0.5,
+                  RepaintBoundary(
+                    key: _globalKey,
+                    child: Container(
+                      width: double.infinity,
+                      color: Colors.white,
+                      child: Column(
+                        children: [
+
+                          SizedBox(height: 30,),
+                          Container(
+                            width: MediaQuery.of(context).size.width * 0.88,
+                            decoration: BoxDecoration(
+                                color: ColorStyle.white,
+                                borderRadius: BorderRadius.circular(15),
+                                border: Border.all(width: 1.5,color: Color(0xffF2E4E4))
+                            ),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.center,
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Container(height: 38,),
+                                SessionAvatar(session,width: 56,height: 56,radius: 10),
+                                Container(height: 10,),
+                                Text("${session!.name!}(${session!.memberNumber})",style: TextStyle(fontSize: 18,fontWeight: FontWeight.w500,color: Colors.black),),
+                                Container(height: 30,),
+                                Container(
+                                  width: MediaQuery.of(context).size.width * 0.5,
+                                  height: MediaQuery.of(context).size.width * 0.5,
+                                  decoration: BoxDecoration(
+                                      borderRadius: BorderRadius.circular(15),
+                                      border: Border.all(width: 6,color: Color(0x0A000000))
+                                  ),
+                                  child: Stack(
+                                    children: [
+                                      Align(
+                                        child: ClipRRect(
+                                          borderRadius: BorderRadius.circular(15),
+                                          child: QrImageView(
+                                            errorCorrectionLevel: QrErrorCorrectLevel.H,
+                                            padding: EdgeInsets.all(10),
+                                            backgroundColor: ColorStyle.white,
+                                            foregroundColor: Colors.black.withOpacity(1),
+                                            data: qrcode,
+                                            version: QrVersions.auto,
+                                            size: MediaQuery.of(context).size.width * 0.5,
+                                          ),
+                                        ),
+                                        alignment: Alignment.center,
                                       ),
-                                    ),
-                                    alignment: Alignment.center,
+                                      Align(
+                                        child: Container(
+                                          decoration: BoxDecoration(
+                                              border: Border.all(width: 2,color: Colors.white),
+                                              borderRadius: BorderRadius.circular(10)
+                                          ),
+                                          child: Image.asset('images/img_address_logo.png',width: 50,height: 50,),
+                                        ),
+                                        alignment: Alignment.center,
+                                      ),
+                                    ],
                                   ),
-                                  Align(
-                                    child: Image.asset('images/img_address_logo.png',width: 50,height: 50,),
-                                    alignment: Alignment.center,
-                                  ),
-                                ],
-                              ),
+                                ),
+                                Container(
+                                  padding: EdgeInsets.all(15),
+                                  margin: EdgeInsets.all(15),
+                                  alignment: Alignment.center,
+                                  child: Text( LanguageLocalizations.of(context).qrcode_join_group,textAlign: TextAlign.center,style: TextStyle(color: Colors.black),),
+                                ),
+                                // if(isSaveImg) Container(
+                                //   width: MediaQuery.of(context).size.width * 0.88,
+                                //   child: Column(
+                                //     children: [
+                                //       SizedBox(height: 10,),
+                                //       Text("TOKENBUFF",style: TextStyle(fontWeight: FontWeight.bold,color: Colors.white,fontSize: 20),),
+                                //       SizedBox(height: 10,),
+                                //       Text(LanguageLocalizations.of(context).wallet_transaction_nft,style: TextStyle(fontSize: 14,color: ColorStyle.subTextColor),),
+                                //       SizedBox(height: 5,),
+                                //     ],
+                                //   ),
+                                // ),
+                              ],
                             ),
-                            Container(
-                              padding: EdgeInsets.all(15),
-                              margin: EdgeInsets.all(15),
-                              alignment: Alignment.center,
-                              child: Text( LanguageLocalizations.of(context).qrcode_join_group,textAlign: TextAlign.center,style: TextStyle(color: Colors.white),),
+                          ),
+
+                          SizedBox(height: 20,),
+                          Container(
+                            width: MediaQuery.of(context).size.width * 0.88,
+                            child: Column(
+                              children: [
+                                SizedBox(height: 10,),
+                                Text("TOKENBUFF",style: TextStyle(fontWeight: FontWeight.bold,color: Colors.black,fontSize: 20),),
+                                SizedBox(height: 10,),
+                                Text(LanguageLocalizations.of(context).one_web3_app,style: TextStyle(fontSize: 14,color: ColorStyle.black),),
+                                SizedBox(height: 5,),
+                              ],
                             ),
-                            // if(isSaveImg) Container(
-                            //   width: MediaQuery.of(context).size.width * 0.88,
-                            //   child: Column(
-                            //     children: [
-                            //       SizedBox(height: 10,),
-                            //       Text("TOKENBUFF",style: TextStyle(fontWeight: FontWeight.bold,color: Colors.white,fontSize: 20),),
-                            //       SizedBox(height: 10,),
-                            //       Text(LanguageLocalizations.of(context).wallet_transaction_nft,style: TextStyle(fontSize: 14,color: ColorStyle.subTextColor),),
-                            //       SizedBox(height: 5,),
-                            //     ],
-                            //   ),
-                            // ),
-                            Container(height: 20,),
-                          ],
-                        ),
+                          ),
+                          SizedBox(height: 15,),
+                        ],
                       ),
                     ),
                   ),
@@ -197,7 +232,7 @@ class _SessionGroupQrcodeScreenState extends State<SessionGroupQrcodeScreen> wit
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        Text(LanguageLocalizations.of(context).save_as_image,style: TextStyle(fontFamily: Global.fontFamily,color: Colors.white))
+                        Text(LanguageLocalizations.of(context).save_as_image,style: TextStyle(fontFamily: Global.fontFamily,color: Colors.black))
                       ],
                     ),
                   ),

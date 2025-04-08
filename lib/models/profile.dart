@@ -28,6 +28,8 @@ Profile _$ProfileFromJson(Map<String, dynamic> json) {
     ..balanceMap = json['balanceMap'] as dynamic
     ..cache = json['cache'] == null? null: CacheConfig.fromJson(json['cache'])
     ..showGuide = json['showGuide'] == null ? true : json['showGuide'] as bool
+    ..hideMinCoin = json['hideMinCoin'] == null ? true : json['hideMinCoin'] as bool
+    ..coinSortPrice = json['coinSortPrice'] == null ? true : json['coinSortPrice'] as bool
     ..useBiometrics = json['useBiometrics'] == null ? true : json['useBiometrics'] as bool
     ..notificationSwitch = json['notificationSwitch'] == null ? true : json['notificationSwitch'] as bool
     ..canLocation = json['canLocation'] == null ? true : json['canLocation'] as bool
@@ -38,6 +40,8 @@ Profile _$ProfileFromJson(Map<String, dynamic> json) {
     ..networkList = json['networkList'] == null ? null : NetworkList.fromJsonList(json['networkList']).list
     ..collectDApps = json['collectDApps'] == null ? null : DAppList.fromJsonList(json['collectDApps']).list
     ..latestDApps = json['latestDApps'] == null ? null : DAppList.fromJsonList(json['latestDApps']).list
+    ..isFirst = json['isFirst'] as bool?
+    ..firstCreateType = json['firstCreateType'] as String?
     ..locale = json['locale'] as String?;
 }
 
@@ -62,7 +66,11 @@ Map<String, dynamic> _$ProfileToJson(Profile instance) => <String, dynamic>{
   'coinMap': instance.coinMap,
   'nftMap': instance.nftMap,
   'password': instance.password,
+  'hideMinCoin': instance.hideMinCoin,
   'useBiometrics': instance.useBiometrics,
+  'coinSortPrice': instance.coinSortPrice,
+  'isFirst': instance.isFirst,
+  'firstCreateType': instance.firstCreateType,
   'offlineMsg': instance.offlineMsg,
   'balanceMap': instance.balanceMap,
   'changePasswordErrorTime': instance.changePasswordErrorTime,
@@ -81,6 +89,8 @@ class Profile {
   bool? showGuide = true;
   bool? notificationSwitch = true;
   bool? useBiometrics = false;
+  bool? hideMinCoin = false;
+  bool? coinSortPrice = false;
   bool? canLocation = true;
   String? userPhoneNumber;
   String? userEmail;
@@ -95,7 +105,9 @@ class Profile {
   Network? currentNetwork;
   Account? currentAccount;
   String? offlineMsg;
+  String? firstCreateType;
   int? changePasswordErrorTime;
+  bool? isFirst;
 
   factory Profile.fromJson(Map<String,dynamic> json) => _$ProfileFromJson(json);
   Map<String, dynamic> toJson() => _$ProfileToJson(this);

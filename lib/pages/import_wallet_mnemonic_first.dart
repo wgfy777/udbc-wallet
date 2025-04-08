@@ -396,7 +396,12 @@ class _ImportWalletMnemonicFirstScreenState extends State<ImportWalletMnemonicFi
                         Navigator.of(context).pop();
                         // showSuccess(context, LanguageLocalizations.of(context).wallet_import_success);
                         Navigator.of(context).pop(true);
-                        Navigator.of(context).pushNamed("create_wallet_success");
+                        // Navigator.of(context).pushNamed("create_wallet_success");
+
+                        Global.profile.isFirst = true;
+                        Global.profile.firstCreateType = '2';
+                        Global.saveProfile();
+                        Navigator.of(context).pushNamedAndRemoveUntil("home", ModalRoute.withName('/'));
                       });
 
                       // Navigator.of(context).pushNamed("create_wallet_success");

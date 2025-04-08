@@ -80,13 +80,24 @@ class _DAppHistoryScreenState extends State<DAppHistoryScreen> with RouteAware, 
                       Container(height: 46,),
 
                       Container(
-                        margin: EdgeInsets.only(left: 15),
+                        margin: EdgeInsets.only(left: 0),
                         child: Row(
                           children: [
+                            GestureDetector(
+                              child: Container(
+                                color: Colors.transparent,
+                                height: 50,
+                                padding: EdgeInsets.only(left: 15,right: 15),
+                                child: Image.asset("images/arrow-left.png",width: 30,height: 30,),
+                              ),
+                              onTap: (){
+                                Navigator.of(context!).pop();
+                              },
+                            ),
                             Expanded(
                                 child: Container(
                                   decoration: BoxDecoration(
-                                      border: Border.all(color: ColorStyle.themeLightColor,width: 0.75),
+                                      border: Border.all(color: Color(0x26000000),width: 0.75),
                                       // color: ColorHolder.text.withAlpha(25),
                                       borderRadius: BorderRadius.circular(50)
                                   ),
@@ -125,7 +136,8 @@ class _DAppHistoryScreenState extends State<DAppHistoryScreen> with RouteAware, 
                                         child: Container(
                                           padding: EdgeInsets.all(10),
                                           color: Colors.transparent,
-                                          child: Image.asset("images/icon_copy.png",color: ColorHolder.text,),
+                                          // child: Image.asset("images/icon_copy.png",color: ColorHolder.text,),
+                                          child: Text(LanguageLocalizations.of(context).paste,style: TextStyle(color: ColorHolder.text),)
                                         ),
                                         onTap: () async {
                                           ClipboardData? data = await Clipboard.getData(Clipboard.kTextPlain);
@@ -154,19 +166,42 @@ class _DAppHistoryScreenState extends State<DAppHistoryScreen> with RouteAware, 
                                   ),
                                 )
                             ),
-                            SmartButton(
-                              text: LanguageLocalizations.of(context).cancel,
-                              onPressed: (){
-                                Navigator.of(context!).pop();
+                            // SmartButton(
+                            //   text: LanguageLocalizations.of(context).cancel,
+                            //   onPressed: (){
+                            //     Navigator.of(context!).pop();
+                            //   },
+                            // )
+                            GestureDetector(
+                              child: Container(
+                                color: Colors.transparent,
+                                height: 50,
+                                // padding: EdgeInsets.only(left: 15,right: 15),
+                                child: Image.asset("images/icon_scan.png",color: ColorStyle.black,),
+                              ),
+                              onTap: () async {
+                                var result = await Navigator.of(context!).pushNamed("scan");
+                                if(result != null){
+                                  setState(() async {
+
+                                    await Navigator.of(context).pushNamed("dapp_browser",arguments: {"url":result});
+                                    _DApps = Global.profile.latestDApps;
+                                    if(_DApps != null && _DApps!.length > 0){
+                                      _DApps?.sort((a, b) => b!.visitedTime!.compareTo(a!.visitedTime!));
+                                    }
+                                    setState(() {});
+                                    // searchText = result.toString();
+                                    // _searchTextEditingController.text = searchText!;
+                                  });
+                                }
                               },
                             )
-
                           ],
                         ),
                       ),
 
                       Container(height: 10,),
-                      Container(height: 10,color: ColorStyle.lineColor,),
+                      // Container(height: 10,color: ColorStyle.lineColor,),
                       Container(height: 10,),
                       
                       Container(
@@ -175,7 +210,7 @@ class _DAppHistoryScreenState extends State<DAppHistoryScreen> with RouteAware, 
                           children: [
                             Expanded(child: Text(LanguageLocalizations.of(context).latest_visited),),
                             GestureDetector(
-                              child: Image.asset("images/icon_clear.png",color: ColorStyle.subTextColor,),
+                              child: Image.asset("images/icon_clear.png"),
                               onTap: (){
                                 Global.profile.latestDApps = [];
                                 Global.saveProfile();
@@ -199,7 +234,7 @@ class _DAppHistoryScreenState extends State<DAppHistoryScreen> with RouteAware, 
                                 return SmartButton(
                                   height: 60,
                                   child: Container(
-                                    padding: EdgeInsets.only(top: 8,bottom: 8,left: 15,right: 15),
+                                    padding: EdgeInsets.only(top: 8,bottom: 8,left: 15,right: 0),
                                     child: Row(
                                       children: [
                                         CachedNetworkImage(
@@ -223,6 +258,21 @@ class _DAppHistoryScreenState extends State<DAppHistoryScreen> with RouteAware, 
 
                                               ],
                                             )
+                                        ),
+
+                                        SmartButton(
+                                          padding: EdgeInsets.only(left: 15),
+                                          child: Icon(Icons.close_rounded,color: Color(0x50171717),),
+                                          onPressed: (){
+                                            for (int i = 0; i < _DApps!.length; i++) {
+                                              if(_DApps![i]!.url == dapp?.url){
+                                                setState(() {
+                                                  _DApps!.removeAt(i);
+                                                });
+                                                return;
+                                              }
+                                            }
+                                          },
                                         )
 
                                       ],

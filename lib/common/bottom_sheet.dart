@@ -27,6 +27,7 @@ import '../widgets/select_account.dart';
 import '../widgets/select_contact.dart';
 import '../widgets/select_country_view.dart';
 import '../widgets/select_network.dart';
+import '../widgets/select_network_node.dart';
 import '../widgets/smart_text_field.dart';
 import 'global.dart';
 
@@ -1027,7 +1028,26 @@ void showIdentityVerification(BuildContext? context ,{String? title,String? hint
 
 }
 
-
+void showSelectNetworkAndNode(BuildContext? context ,List<dynamic> nodes,{ValueChanged<Network?>? onSelect,bool onlySelect = false,String? title,List<Network?>? networks,ValueChanged<dynamic>? onSelectNode}){
+  showModalBottomSheet(
+      backgroundColor: ColorStyle.transparent,
+      isScrollControlled: true,
+      builder: (BuildContext context) {
+        //构建弹框中的内容
+        return AnimatedPadding(
+          padding: MediaQuery.of(context).viewInsets,
+          duration: const Duration(milliseconds: 80),
+          child: ClipRRect(
+            // borderRadius: BorderRadius.only(topRight: Radius.circular(Constant.buttonRadius),topLeft: Radius.circular(Constant.buttonRadius)),
+            child: Container(
+              width: double.infinity,
+              color: ColorStyle.white,
+              child: SelectNetworkNodeView(onSelect: onSelect,onlySelect: onlySelect,title: title,networks: networks,onSelectNode : onSelectNode,nodes : nodes),
+            ),
+          ),
+        );
+      }, context: context!);
+}
 
 
 void showSelectNetwork(BuildContext? context ,{ValueChanged<Network?>? onSelect,bool onlySelect = false,String? title,List<Network?>? networks}){
@@ -1040,10 +1060,10 @@ void showSelectNetwork(BuildContext? context ,{ValueChanged<Network?>? onSelect,
           padding: MediaQuery.of(context).viewInsets,
           duration: const Duration(milliseconds: 80),
           child: ClipRRect(
-            borderRadius: BorderRadius.only(topRight: Radius.circular(Constant.buttonRadius),topLeft: Radius.circular(Constant.buttonRadius)),
+            // borderRadius: BorderRadius.only(topRight: Radius.circular(Constant.buttonRadius),topLeft: Radius.circular(Constant.buttonRadius)),
             child: Container(
               width: double.infinity,
-              color: ColorStyle.colorF5F5F5,
+              color: ColorStyle.white,
               child: SelectNetworkView(onSelect: onSelect,onlySelect: onlySelect,title: title,networks: networks,),
             ),
           ),
@@ -1062,10 +1082,10 @@ void showSelectAccount(BuildContext? context ,{ValueChanged<Account?>? onSelect}
             padding: MediaQuery.of(context).viewInsets,
             duration: const Duration(milliseconds: 80),
             child: ClipRRect(
-              borderRadius: BorderRadius.only(topRight: Radius.circular(Constant.buttonRadius),topLeft: Radius.circular(Constant.buttonRadius)),
+              // borderRadius: BorderRadius.only(topRight: Radius.circular(Constant.buttonRadius),topLeft: Radius.circular(Constant.buttonRadius)),
               child: Container(
                 width: double.infinity,
-                color: ColorStyle.colorF5F5F5,
+                color: ColorStyle.white,
                 child: SelectAccountView(onSelect: onSelect,),
               ),
             ),

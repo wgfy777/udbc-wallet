@@ -163,7 +163,7 @@ class _SmartTextFieldState extends State<SmartTextField> {
                         contentPadding: EdgeInsets.only(top: 0,bottom: 0),
                         border: InputBorder.none,
                         hintText: widget.hintText ?? "",
-                        hintStyle: widget.hintStyle ?? TextStyle(color: ColorStyle.hintTextColor),
+                        hintStyle: widget.hintStyle ?? TextStyle(color: ColorStyle.hintTextColor,fontFamily: Global.fontFamily,fontWeight: FontWeight.w100),
                         counterStyle: TextStyle(color: ColorStyle.subTextColor,fontFamily: Global.fontFamily)
                     ),
                   )

@@ -34,8 +34,8 @@ android {
         targetSdk 34
 //        versionCode flutterVersionCode.toInteger()
 //        versionName flutterVersionName
-        versionCode 3
-        versionName '1.0.2'
+        versionCode 6
+        versionName '1.0.5'
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
 
         manifestPlaceholders = [

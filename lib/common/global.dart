@@ -240,7 +240,11 @@ class Global {
   }
 
   static userAgreementURL(){
-    return "${Global.baseURL}/user_agreement_zh-CN.html";
+    if(Global.profile.locale == 'zh-CN'){
+      return "${Global.baseURL}/user_agreement_zh-CN.html";
+    }else{
+      return "${Global.baseURL}/user_agreement_en-US.html";
+    }
   }
 
   static userTermsURL(){

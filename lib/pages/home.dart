@@ -52,8 +52,8 @@ class _HomeScreenState extends State with RouteAware, WidgetsBindingObserver  {
     // InformationScreen(),
     // CmyIndex(),
     ChatScreen(),
-    // DAPPsScreen(),
-    DAPPs2Screen(),
+    DAPPsScreen(),
+    // DAPPs2Screen(),
     SettingsScreen(),
   ];
 
@@ -128,11 +128,11 @@ class _HomeScreenState extends State with RouteAware, WidgetsBindingObserver  {
       // print("-->${user?.user}");
       return AnnotatedRegion(
           value: SystemUiOverlayStyle(
-            systemNavigationBarColor: ColorHolder.card
+            systemNavigationBarColor: Colors.white
           ),
           child: Scaffold(
             resizeToAvoidBottomInset: false,
-            backgroundColor: ColorHolder.card,
+            backgroundColor: Colors.white,
             key: _scaffoldKey,
             // resizeToAvoidBottomInset: false,
             body: GestureDetector(
@@ -157,102 +157,105 @@ class _HomeScreenState extends State with RouteAware, WidgetsBindingObserver  {
                     ),
                     Align(
                       alignment: Alignment.bottomCenter,
-                      child: ClipRRect(
-                        child: Container(
-                          color: ColorHolder.card,
-                          child: BottomNavigationBar(
-                            key: _bottomKey,
-                            type: BottomNavigationBarType.fixed,
-                            selectedItemColor: ColorHolder.tbRed,
-                            unselectedItemColor: ColorHolder.hint,
-                            unselectedFontSize: 14,
-                            showUnselectedLabels: true,
-                            currentIndex: currentPage,
-                            enableFeedback: false,
-                            mouseCursor: MouseCursor.defer,
-                            backgroundColor: ColorHolder.card,
-                            items: [
-                              BottomNavigationBarItem(icon: currentPage == 0 ? Image.asset("images/icon_wallet.png" ,color: ColorHolder.tbRed) : Image.asset("images/icon_wallet_normal.png",color: ColorHolder.subText,), label: LanguageLocalizations.of(context!)!.wallet,tooltip: ""),
+                      child: Material(
+                        elevation: 8.0,
+                        child: ClipRRect(
+                          child: Container(
+                            color: Colors.white,
+                            child: BottomNavigationBar(
+                              key: _bottomKey,
+                              type: BottomNavigationBarType.fixed,
+                              selectedItemColor: ColorHolder.tbRed,
+                              unselectedItemColor: ColorHolder.hint,
+                              unselectedFontSize: 14,
+                              showUnselectedLabels: true,
+                              currentIndex: currentPage,
+                              enableFeedback: false,
+                              mouseCursor: MouseCursor.defer,
+                              backgroundColor: Colors.white,
+                              items: [
+                                BottomNavigationBarItem(icon: currentPage == 0 ? Image.asset("images/icon_wallet.png") : Image.asset("images/icon_wallet_normal.png",color: ColorHolder.subText,), label: LanguageLocalizations.of(context!)!.wallet,tooltip: ""),
 
-                              // BottomNavigationBarItem(icon: currentPage == 0 ? Image.asset("images/icon_home.png",color: ColorHolder.text,) : Image.asset("images/icon_home_normal.png",color: ColorHolder.subText), label: LanguageLocalizations.of(context)!.home,tooltip: ""),
+                                // BottomNavigationBarItem(icon: currentPage == 0 ? Image.asset("images/icon_home.png",color: ColorHolder.text,) : Image.asset("images/icon_home_normal.png",color: ColorHolder.subText), label: LanguageLocalizations.of(context)!.home,tooltip: ""),
 
-                              BottomNavigationBarItem(icon: Stack(
-                                children: [
-                                  Align(
-                                    alignment: Alignment.center,
-                                    child: currentPage == 1 ? Image.asset("images/icon_chat.png",color: ColorHolder.tbRed,) :
-                                    Image.asset("images/icon_chat_normal.png",color: ColorHolder.subText),
-                                  ),
-                                  Positioned(
-                                    top: 0,
-                                    right: 20,
-                                    child: Row(
-                                      mainAxisSize: MainAxisSize.min,
-                                      children: [
-                                        if(user!.account != null && user.account!.unreadCount != null && user.account!.unreadCount! > 0)Container(
-                                          child: Text("${user.account?.unreadCount}",style: TextStyle(color: ColorStyle.white,fontSize: 7),),
-                                          constraints: BoxConstraints(minHeight: 10, minWidth: 10),
-                                          padding: EdgeInsets.all(3),
-                                          decoration: BoxDecoration(
-                                            color: ColorStyle.red,
-                                            borderRadius: BorderRadius.circular(50),
-                                          ),
-                                          alignment: Alignment.center,
-                                        )
-                                      ],
+                                BottomNavigationBarItem(icon: Stack(
+                                  children: [
+                                    Align(
+                                      alignment: Alignment.center,
+                                      child: currentPage == 1 ? Image.asset("images/icon_chat.png") :
+                                      Image.asset("images/icon_chat_normal.png",color: ColorHolder.subText),
                                     ),
-                                  )
-                                ],
-                              )  , label: LanguageLocalizations.of(context)!.message,tooltip: ""),
-                              BottomNavigationBarItem(icon: currentPage == 2 ? Image.asset("images/icon_dapps.png",color: ColorHolder.tbRed) : Image.asset("images/icon_dapps_normal.png",color: ColorHolder.subText,), label: LanguageLocalizations.of(context)!.find,tooltip: ""),
-                              // BottomNavigationBarItem(icon: currentPage == 3 ? Image.asset("images/icon_menu.png",color: ColorHolder.text) : Image.asset("images/icon_menu_normal.png",color: ColorHolder.subText,), label: LanguageLocalizations.of(context)!.manage,tooltip: ""),
-                              BottomNavigationBarItem(icon: Stack(
-                                children: [
-                                  Align(
-                                    alignment: Alignment.center,
-                                    child: currentPage == 3 ? Image.asset("images/icon_menu.png",color: ColorHolder.tbRed,) :
-                                    Image.asset("images/icon_menu_normal.png",color: ColorHolder.subText),
-                                  ),
-                                  Positioned(
-                                    top: 0,
-                                    right: 20,
-                                    child: Row(
-                                      mainAxisSize: MainAxisSize.min,
-                                      children: [
-                                        if(appNeedUpdate) Container(
-                                          // child: Text("${user.account?.unreadCount}",style: TextStyle(color: ColorStyle.white,fontSize: 7),),
-                                          constraints: BoxConstraints(minHeight: 10, minWidth: 10),
-                                          padding: EdgeInsets.all(3),
-                                          decoration: BoxDecoration(
-                                            color: ColorStyle.red,
-                                            borderRadius: BorderRadius.circular(50),
-                                          ),
-                                          alignment: Alignment.center,
-                                        )
-                                      ],
+                                    Positioned(
+                                      top: 0,
+                                      right: 20,
+                                      child: Row(
+                                        mainAxisSize: MainAxisSize.min,
+                                        children: [
+                                          if(user!.account != null && user.account!.unreadCount != null && user.account!.unreadCount! > 0)Container(
+                                            // child: Text("${user.account?.unreadCount}",style: TextStyle(color: ColorStyle.white,fontSize: 7),),
+                                            constraints: BoxConstraints(minHeight: 10, minWidth: 10),
+                                            padding: EdgeInsets.all(3),
+                                            decoration: BoxDecoration(
+                                              color: ColorStyle.red,
+                                              borderRadius: BorderRadius.circular(50),
+                                            ),
+                                            alignment: Alignment.center,
+                                          )
+                                        ],
+                                      ),
+                                    )
+                                  ],
+                                )  , label: LanguageLocalizations.of(context)!.message,tooltip: ""),
+                                BottomNavigationBarItem(icon: currentPage == 2 ? Image.asset("images/icon_dapps.png") : Image.asset("images/icon_dapps_normal.png",color: ColorHolder.subText,), label: LanguageLocalizations.of(context)!.find,tooltip: ""),
+                                // BottomNavigationBarItem(icon: currentPage == 3 ? Image.asset("images/icon_menu.png",color: ColorHolder.text) : Image.asset("images/icon_menu_normal.png",color: ColorHolder.subText,), label: LanguageLocalizations.of(context)!.manage,tooltip: ""),
+                                BottomNavigationBarItem(icon: Stack(
+                                  children: [
+                                    Align(
+                                      alignment: Alignment.center,
+                                      child: currentPage == 3 ? Image.asset("images/icon_menu.png") :
+                                      Image.asset("images/icon_menu_normal.png",color: ColorHolder.subText),
                                     ),
-                                  )
-                                ],
-                              )  , label: LanguageLocalizations.of(context)!.manage,tooltip: ""),
-                            ],
-                            onTap: (index) {
-                              Vibration.vibrate(pattern: [15,15]);
-                              setState(() {
-                                FocusScope.of(context).requestFocus(_blankNode);
-                                currentPage = index;
-                                if (currentPage == 0) {
-                                  var walletScreen = pageList[currentPage] as WalletScreen;
-                                  walletScreen.refresh();
-                                }
-                                // var screen = pageList[2] as DAPPs2Screen;
-                                // screen.refresh();
-                                // _pageController?.animateToPage(currentPage, duration: const Duration(milliseconds: 250), curve: Curves.ease);
-                                _pageController?.jumpToPage(currentPage);
-                              });
-                            },
+                                    Positioned(
+                                      top: 0,
+                                      right: 20,
+                                      child: Row(
+                                        mainAxisSize: MainAxisSize.min,
+                                        children: [
+                                          if(appNeedUpdate) Container(
+                                            // child: Text("${user.account?.unreadCount}",style: TextStyle(color: ColorStyle.white,fontSize: 7),),
+                                            constraints: BoxConstraints(minHeight: 10, minWidth: 10),
+                                            padding: EdgeInsets.all(3),
+                                            decoration: BoxDecoration(
+                                              color: ColorStyle.red,
+                                              borderRadius: BorderRadius.circular(50),
+                                            ),
+                                            alignment: Alignment.center,
+                                          )
+                                        ],
+                                      ),
+                                    )
+                                  ],
+                                )  , label: LanguageLocalizations.of(context)!.manage,tooltip: ""),
+                              ],
+                              onTap: (index) {
+                                Vibration.vibrate(pattern: [15,15]);
+                                setState(() {
+                                  FocusScope.of(context).requestFocus(_blankNode);
+                                  currentPage = index;
+                                  if (currentPage == 0) {
+                                    var walletScreen = pageList[currentPage] as WalletScreen;
+                                    walletScreen.refresh();
+                                  }
+                                  var screen = pageList[2] as DAPPsScreen;
+                                  screen.refresh();
+                                  // _pageController?.animateToPage(currentPage, duration: const Duration(milliseconds: 250), curve: Curves.ease);
+                                  _pageController?.jumpToPage(currentPage);
+                                });
+                              },
+                            ),
                           ),
                         ),
-                      ),
+                      )
                     ),
                   ],
                 ),

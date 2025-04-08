@@ -5,6 +5,7 @@ import 'dart:math';
 import 'dart:ui';
 import 'package:FlutterProject/common/func.dart';
 import 'package:FlutterProject/common/global.dart';
+import 'package:FlutterProject/common/style/style_holder.dart';
 import 'package:FlutterProject/i10n/localization_intl.dart';
 import 'package:FlutterProject/widgets/refresh_list_view.dart';
 import 'package:FlutterProject/widgets/smart_button.dart';
@@ -23,9 +24,12 @@ import 'package:sprintf/sprintf.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
 import '../common/api.dart';
+import '../common/bottom_sheet.dart';
 import '../common/dapp_service.dart';
+import '../common/db_manager.dart';
 import '../common/style/common_style.dart';
 import '../common/text.dart';
+import '../common/websocket_manager.dart';
 import '../common/widget.dart';
 import '../models/dapp.dart';
 import '../states/profile_change_notifier.dart';
@@ -63,13 +67,21 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
   PopupMenu? menu;
   GlobalKey menuKey = GlobalKey();
   GlobalKey flexibleSpaceKey = GlobalKey();
-  double flexibleSpaceHeight = 394;
+  double flexibleSpaceHeight = 334;
+  List<dynamic> nodeList = [];
+
+
+  List<DApp?>? _DApps = Global.profile.latestDApps;
 
   @override
   void initState() {
     super.initState();
     _collectDApps = Global.profile.collectDApps;
     _latestDApps = Global.profile.latestDApps;
+    getNodeList();
+    if(_DApps != null && _DApps!.length > 0){
+      _DApps?.sort((a, b) => b!.visitedTime!.compareTo(a!.visitedTime!));
+    }
     if(Platform.isAndroid || Platform.isIOS){
       // if(_collectDApps == null){
       //   Global.profile.collectDApps = [];
@@ -103,13 +115,14 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
     return Consumer<UserModel>(
         builder: (BuildContext? context, UserModel? user, Widget? child) {
           return Scaffold(
-            backgroundColor: ColorStyle.pageBackgroundColor,
+            backgroundColor: ColorStyle.white,
             body: GestureDetector(
               onTap: (){
                 FocusScope.of(context!).requestFocus(_blankNode);
               },
               child: Stack(
                 children: [
+
                   Container(
                       width: double.infinity,
                       height: double.infinity,
@@ -119,141 +132,269 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
                             SliverAppBar(
                               pinned: true,
                               floating: true,
-                              expandedHeight: flexibleSpaceHeight,
-                              backgroundColor: ColorStyle.themeDarkColor,
+                              expandedHeight: (MediaQuery.of(context).size.width - 30) / 3.4 + 100 + MediaQuery.of(context).padding.top + 50,
+                              backgroundColor: ColorStyle.white,
                               elevation: 0,
-                              flexibleSpace: FlexibleSpaceBar(
-                                collapseMode: CollapseMode.pin,
-                                background: Container(
-                                  child: Column(
-                                    key: flexibleSpaceKey,
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      Container(height: 32,),
-                                      Container(
-                                        margin: EdgeInsets.all(Constant.pagePadding),
-                                        child: GestureDetector(
-                                          child: Container(
-                                            child: Row(
-                                              children: [
-                                                Expanded(
-                                                  child: SmartTextField(
-                                                    hintText: LanguageLocalizations.of(context).search_dapp_or_url,
-                                                    hideLine: true,
-                                                    enabled: false,
-                                                    controller: _searchTextEditingController,
-                                                    textInputType: TextInputType.streetAddress,
-                                                    textInputAction: TextInputAction.newline,
-                                                    onSubmitted: (value) async {
-                                                      if(value != null && value.isNotEmpty){
-                                                        if(searchText?.startsWith("http") != true){
-                                                          searchText = "https://${searchText}";
+                              flexibleSpace: Material(
+                                color: ColorStyle.white,
+                                child: FlexibleSpaceBar(
+                                  collapseMode: CollapseMode.pin,
+                                  background: Container(
+                                    // color: Colors.red,
+                                    child: Column(
+                                      key: flexibleSpaceKey,
+                                      mainAxisSize: MainAxisSize.min,
+                                      children: [
+                                        Container(height: MediaQuery.of(context).padding.top,),
+                                        Container(
+                                          margin: EdgeInsets.all(Constant.pagePadding),
+                                          child: Column(
+                                            children: [
+                                              Row(
+                                                children: [
+                                                  Container(
+                                                    child: Text("DApp",style: TextStyle(fontSize: 16,fontWeight: FontWeight.bold),),
+                                                  ),
+                                                  Expanded(child: Container()),
+
+                                                  // Container(width: 10,),
+
+                                                  // GestureDetector(
+                                                  //   child: Image.asset("images/icon_me.png",color: ColorStyle.white),
+                                                  //   onTap: (){
+                                                  //     Navigator.of(context!).pushNamed("settings");
+                                                  //   },
+                                                  // ),
+                                                  // 切换链
+                                                  GestureDetector(
+                                                    child: Container(
+                                                      padding: EdgeInsets.all(5),
+                                                      decoration: BoxDecoration(
+                                                        color: ColorStyle.pageBackgroundColor,
+                                                        borderRadius: BorderRadius.circular(50),
+                                                        border: Border.all(color: ColorHolder.line,width: 0.75),
+                                                      ),
+                                                      child: Row(
+                                                        children: [
+                                                          NetworkIcon(user?.network,width: 24,height: 24),
+                                                          Container(width: 6,),
+                                                          GestureDetector(
+                                                            child: Row(
+                                                              children: [
+                                                                Container(
+                                                                  width: 10,
+                                                                  height: 10,
+                                                                  decoration: BoxDecoration(
+                                                                      color: getNodeSpeedColor(user?.network?.currentNode!= null ? user?.network?.currentNode["status"] - 1 : 3),
+                                                                      borderRadius: BorderRadius.circular(10),
+                                                                      border: Border.all(width: 1,color: ColorStyle.white)
+                                                                  ),
+                                                                ),
+                                                                // Text(user?.network?.name ?? "",style: TextStyle(fontSize: 12),),
+                                                                Image.asset("icon_arrow_down.png".getAsset()),
+                                                              ],
+                                                            ),
+                                                          )
+                                                        ],
+                                                      ),
+                                                    ),
+                                                    onTap: (){
+                                                      selectNetworkAndNode();
+                                                    },
+                                                  ),
+                                                  // Container(width: 10,),
+                                                  // // 节点
+                                                  // GestureDetector(
+                                                  //   child: Container(
+                                                  //     padding: EdgeInsets.all(8),
+                                                  //     decoration: BoxDecoration(
+                                                  //       color: ColorStyle.pageBackgroundColor,
+                                                  //       borderRadius: BorderRadius.circular(50),
+                                                  //       border: Border.all(color: ColorHolder.line,width: 0.75),
+                                                  //     ),
+                                                  //     child: Row(
+                                                  //       mainAxisSize: MainAxisSize.min,
+                                                  //       children: [
+                                                  //         Container(
+                                                  //           child: Container(
+                                                  //             width: 10,
+                                                  //             height: 10,
+                                                  //             decoration: BoxDecoration(
+                                                  //                 color: getNodeSpeedColor(user?.network?.currentNode!= null ? user?.network?.currentNode["status"] - 1 : 3),
+                                                  //                 borderRadius: BorderRadius.circular(10),
+                                                  //                 border: Border.all(width: 1,color: ColorStyle.white)
+                                                  //             ),
+                                                  //           ),
+                                                  //         ),
+                                                  //         SizedBox(width: 5,),
+                                                  //         if(Global.profile.currentNetwork != null && Global.profile.currentNetwork!.currentNode != null) Text(Global.profile.currentNetwork!.currentNode['delayTime'].toString() + ' ms',style: TextStyle(fontSize: 12),),
+                                                  //         if(Global.profile.currentNetwork == null || Global.profile.currentNetwork!.currentNode == null) Text('-- ms',style: TextStyle(fontSize: 12),),
+                                                  //       ],
+                                                  //     ),
+                                                  //   ),
+                                                  //   onTap: () async {
+                                                  //     showSelectNode(context,nodeList,onSelect: (value){
+                                                  //       setState(() {
+                                                  //         user?.network?.currentNode = value;
+                                                  //         Global.profile.currentNetwork?.rpcUrl = value["rpcUrl"];
+                                                  //         Global.profile.currentNetwork?.currentNode = value;
+                                                  //       });
+                                                  //       getCoinsBalance();
+                                                  //       Global.saveProfile();
+                                                  //     });
+                                                  //
+                                                  //     // await Navigator.of(context!).pushNamed("select_node",arguments: {"network":currentNetwork});
+                                                  //     // setState(() {
+                                                  //     //   currentNetwork = Global.profile.currentNetwork;
+                                                  //     // });
+                                                  //     // checkNetwork();
+                                                  //   },
+                                                  // ),
+                                                ],
+                                              ),
+                                            ],
+                                          ),
+                                        ),
+                                        Container(
+                                          margin: EdgeInsets.only(left: Constant.pagePadding,right: Constant.pagePadding,bottom: Constant.pagePadding),
+                                          child: GestureDetector(
+                                            child: Container(
+                                              child: Row(
+                                                children: [
+                                                  GestureDetector(
+                                                    child: Image.asset("images/icon_search.png",color: ColorStyle.black,),
+                                                    onTap: () async {
+                                                    },
+                                                  ),
+                                                  Container(width: 10,),
+                                                  Expanded(
+                                                    child: SmartTextField(
+                                                      hintText: LanguageLocalizations.of(context).search_dapp_or_url,
+                                                      hideLine: true,
+                                                      enabled: false,
+                                                      controller: _searchTextEditingController,
+                                                      textInputType: TextInputType.streetAddress,
+                                                      textInputAction: TextInputAction.newline,
+                                                      onSubmitted: (value) async {
+                                                        if(value != null && value.isNotEmpty){
+                                                          if(searchText?.startsWith("http") != true){
+                                                            searchText = "https://${searchText}";
+                                                          }
+                                                          await Navigator.of(context!).pushNamed("dapp_browser",arguments: {"url":searchText});
+                                                          refreshPage();
                                                         }
-                                                        await Navigator.of(context!).pushNamed("dapp_browser",arguments: {"url":searchText});
+                                                      },
+                                                      onChanged: (value){
+                                                        searchText = value;
+                                                      },
+                                                    ),
+                                                  ),
+                                                  Container(width: 20,),
+                                                  GestureDetector(
+                                                    child: Image.asset("images/icon_scan.png",color: ColorStyle.black,),
+                                                    onTap: () async {
+                                                      var result = await Navigator.of(context!).pushNamed("scan");
+                                                      if(result != null){
+                                                        setState(() async {
+
+                                                          await Navigator.of(context).pushNamed("dapp_browser",arguments: {"url":result});
+                                                          _DApps = Global.profile.latestDApps;
+                                                          if(_DApps != null && _DApps!.length > 0){
+                                                            _DApps?.sort((a, b) => b!.visitedTime!.compareTo(a!.visitedTime!));
+                                                          }
+                                                          setState(() {});
+                                                          // searchText = result.toString();
+                                                          // _searchTextEditingController.text = searchText!;
+                                                        });
+                                                      }
+                                                    },
+                                                  )
+                                                ],
+                                              ),
+                                              decoration: BoxDecoration(
+                                                  color: ColorStyle.pageBackgroundColor,
+                                                  borderRadius: BorderRadius.circular(50),
+                                                  border: Border.all(width: 1,color: Color(0x26000000))
+                                              ),
+                                              padding: EdgeInsets.only(left: 15,right: 15),
+                                            ),
+                                            onTap: () async{
+                                              await Navigator.of(context!).pushNamed("dapp_history",arguments: {});
+                                              refreshPage();
+                                            },
+                                          ),
+                                        ),
+                                        if(_bannerList.length > 0) Container(
+                                          width: MediaQuery.of(context).size.width - 30,
+                                          height: (MediaQuery.of(context).size.width - 30) / 3.4,
+                                          margin: EdgeInsets.only(top: 0,bottom: 0,left: 15,right: 15),
+                                          decoration: BoxDecoration(
+                                              borderRadius: BorderRadius.circular(15),
+                                              color: ColorStyle.gray
+                                          ),
+                                          child: ClipRRect(
+                                            borderRadius: BorderRadius.circular(15),
+                                            child: Swiper(
+                                              itemBuilder: (BuildContext context,int index){
+                                                var item = _bannerList[index];
+                                                return Container(
+                                                  child: GestureDetector(
+                                                    child: CachedNetworkImage(
+                                                      fit: BoxFit.cover,
+                                                      width: double.infinity,
+                                                      height: double.infinity,
+                                                      imageUrl: item["image"],
+                                                      placeholder: (context, url) => Container(color: ColorStyle.themeDarkColor,),
+                                                      errorWidget: (context, url, error) => Container(color: ColorStyle.themeDarkColor,),
+                                                    ),
+                                                    onTap: () async {
+                                                      if(!TextUtils.isEmpty(item["url"])){
+                                                        await Navigator.of(context).pushNamed("dapp_browser",arguments: {"url":item["url"],"title":item["name"],"image":item["image"]});
                                                         refreshPage();
                                                       }
                                                     },
-                                                    onChanged: (value){
-                                                      searchText = value;
-                                                    },
                                                   ),
-                                                ),
-                                                Container(width: 20,),
-                                                GestureDetector(
-                                                  child: Image.asset("images/icon_scan.png"),
-                                                  onTap: () async {
-                                                    var result = await Navigator.of(context!).pushNamed("scan");
-                                                    if(result != null){
-                                                      setState(() {
-                                                        searchText = result.toString();
-                                                        _searchTextEditingController.text = searchText!;
-                                                      });
-                                                    }
-                                                  },
-                                                )
-                                              ],
-                                            ),
-                                            decoration: BoxDecoration(
-                                                color: ColorStyle.pageBackgroundColor,
-                                                borderRadius: BorderRadius.circular(50)
-                                            ),
-                                            padding: EdgeInsets.only(left: 15,right: 15),
-                                          ),
-                                          onTap: () async{
-                                            await Navigator.of(context!).pushNamed("dapp_history",arguments: {});
-                                            refreshPage();
-                                          },
-                                        ),
-                                      ),
-                                      if(_bannerList.length > 0) Container(
-                                        width: MediaQuery.of(context).size.width - 30,
-                                        height: (MediaQuery.of(context).size.width - 30) / 3.4,
-                                        margin: EdgeInsets.only(top: 0,bottom: 10,left: 15,right: 15),
-                                        decoration: BoxDecoration(
-                                            borderRadius: BorderRadius.circular(15),
-                                            color: ColorStyle.gray
-                                        ),
-                                        child: ClipRRect(
-                                          borderRadius: BorderRadius.circular(15),
-                                          child: Swiper(
-                                            itemBuilder: (BuildContext context,int index){
-                                              var item = _bannerList[index];
-                                              return Container(
-                                                child: GestureDetector(
-                                                  child: CachedNetworkImage(
-                                                    fit: BoxFit.cover,
-                                                    width: double.infinity,
-                                                    height: double.infinity,
-                                                    imageUrl: item["image"],
-                                                    placeholder: (context, url) => Container(color: ColorStyle.themeDarkColor,),
-                                                    errorWidget: (context, url, error) => Container(color: ColorStyle.themeDarkColor,),
-                                                  ),
-                                                  onTap: () async {
-                                                    if(!TextUtils.isEmpty(item["url"])){
-                                                      await Navigator.of(context).pushNamed("dapp_browser",arguments: {"url":item["url"],"title":item["name"],"image":item["image"]});
-                                                    }
-                                                  },
-                                                ),
-                                              );
-                                            },
-                                            itemCount: _bannerList.length,
-                                            autoplay: _bannerList.length > 1,
-                                            pagination: SwiperPagination(
-                                                builder: DotSwiperPaginationBuilder(
-                                                  color: ColorStyle.hintTextColor.withAlpha(100),
-                                                  activeColor: ColorStyle.themeLightColor,
-                                                )
-                                            ),
-                                            onIndexChanged: (value){
-
-                                            },
-                                          ),
-                                        ),
-                                      ),
-                                      Container(height: 10,),
-                                      if(Platform.isAndroid || Platform.isIOS) Row(
-                                        children: [
-                                          Container(width: 15,),
-                                          Text(LanguageLocalizations.of(context).collect,style: TextStyle(fontSize: 16,fontWeight: FontWeight.bold),),
-                                          Expanded(child: Container()),
-                                          GestureDetector(
-                                            onTap: ()async {
-                                              await Navigator.of(context!).pushNamed("dapp_list",arguments: {"list":_collectDApps});
-                                              refreshPage();
-                                            },
-                                            child: Container(
-                                              padding: EdgeInsets.fromLTRB(15, 0, 15, 0),
-                                              child: Row(
-                                                children: [
-                                                  Text(LanguageLocalizations.of(context).view_all,style: TextStyle(color: ColorStyle.themeColor),),
-                                                ],
+                                                );
+                                              },
+                                              itemCount: _bannerList.length,
+                                              autoplay: _bannerList.length > 1,
+                                              pagination: SwiperPagination(
+                                                  builder: DotSwiperPaginationBuilder(
+                                                    color: ColorStyle.hintTextColor.withAlpha(100),
+                                                    activeColor: ColorStyle.themeLightColor,
+                                                  )
                                               ),
+                                              onIndexChanged: (value){
+
+                                              },
                                             ),
-                                          )
-                                        ],
-                                      ),
-                                      if(Platform.isAndroid || Platform.isIOS) _createDAppsView(_collectDApps,LanguageLocalizations.of(context).not_collected),
-                                    ],
+                                          ),
+                                        ),
+                                        // Container(height: 10,),
+                                        // if(Platform.isAndroid || Platform.isIOS) Row(
+                                        //   children: [
+                                        //     Container(width: 15,),
+                                        //     Text(LanguageLocalizations.of(context).collect,style: TextStyle(fontSize: 16,fontWeight: FontWeight.bold),),
+                                        //     Expanded(child: Container()),
+                                        //     GestureDetector(
+                                        //       onTap: ()async {
+                                        //         await Navigator.of(context!).pushNamed("dapp_list",arguments: {"list":_collectDApps});
+                                        //         refreshPage();
+                                        //       },
+                                        //       child: Container(
+                                        //         padding: EdgeInsets.fromLTRB(15, 0, 15, 0),
+                                        //         child: Row(
+                                        //           children: [
+                                        //             Text(LanguageLocalizations.of(context).view_all,style: TextStyle(color: ColorStyle.themeColor),),
+                                        //           ],
+                                        //         ),
+                                        //       ),
+                                        //     )
+                                        //   ],
+                                        // ),
+                                        // if(Platform.isAndroid || Platform.isIOS) _createDAppsView(_collectDApps,LanguageLocalizations.of(context).not_collected),
+                                      ],
+                                    ),
                                   ),
                                 ),
                               ),
@@ -262,12 +403,14 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
                                 child: Container(
                                   padding: EdgeInsets.only(left: 15,right: 15),
                                   decoration: BoxDecoration(
-                                      color: ColorStyle.pageBackgroundColor,
-                                      borderRadius: BorderRadius.only(topLeft: Radius.circular(10),topRight: Radius.circular(10))
+                                    color: ColorStyle.pageBackgroundColor,
+                                      border: Border(bottom: BorderSide(color: ColorStyle.lineColor,width: 1))
+                                    // borderRadius: BorderRadius.only(topLeft: Radius.circular(10),topRight: Radius.circular(10))
                                   ),
                                   child: Row(
                                     children: _categoryList.map((e){
-                                      return Expanded(
+                                      return Container(
+                                        padding: EdgeInsets.only(right: 18),
                                           child: GestureDetector(
                                             child: Container(
                                               padding: EdgeInsets.fromLTRB(0, 8, 0, 0),
@@ -278,63 +421,65 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
                                               child: Column(
                                                 mainAxisSize: MainAxisSize.min,
                                                 children: [
-                                                  if(_categoryList.indexOf(e)  == 0) DropdownButtonHideUnderline(
-                                                    child: DropdownButton2<String>(
-                                                      isExpanded: false,
-                                                      dropdownStyleData: DropdownStyleData(
-                                                        width: 200,
-                                                        decoration: BoxDecoration(
-                                                          borderRadius: BorderRadius.circular(10),
-                                                          color: ColorStyle.cardBackgroundColor
-                                                        ),
-                                                      ),
-                                                      style: TextStyle(color: ColorStyle.white),
-                                                      iconStyleData: IconStyleData(
-                                                        iconEnabledColor: ColorStyle.themeColor,
-                                                      ),
-                                                      customButton: Container(
-                                                        child: Row(
-                                                          crossAxisAlignment: CrossAxisAlignment.center,
-                                                          mainAxisAlignment: MainAxisAlignment.center,
-                                                          children: [
-                                                            Text(chainName ?? "",maxLines: 1,style: TextStyle(fontSize: 16,color: ColorStyle.white,fontWeight: _categoryList.indexOf(e) == categoryIndex ? FontWeight.bold : FontWeight.normal),),
-                                                            Icon(Icons.arrow_drop_down,),
-                                                          ],
-                                                        ),
-                                                      ),
-                                                      items: _chainList.map((e) {
-                                                        return DropdownMenuItem<String>(
-                                                          value: e["shortName"],
-                                                          child: Text(e["shortName"],style: TextStyle(fontSize: 15),),
-                                                        );
-                                                      }).toList(),
-                                                      onChanged: (String? value) {
-                                                        setState(() {
-                                                          chainName = value;
-                                                          categoryIndex = 0;
-                                                          _pageSwiperController.move(categoryIndex);
-                                                          _chainList.forEach((element) {
-                                                            if(element["shortName"] == value){
-                                                              _categoryList[0] = element;
-                                                            }
-                                                          });
-                                                          setCategoryData();
-                                                        });
-                                                      },
-                                                      value: chainName,
-                                                      buttonStyleData: const ButtonStyleData(
-                                                        padding: EdgeInsets.fromLTRB(10, 0, 10, 0),
-                                                        height: 40,
-                                                        width: 200,
-                                                      ),
-                                                      menuItemStyleData: const MenuItemStyleData(
-                                                        height: 40,
-                                                      ),
-                                                    ),
-                                                  ),
-                                                  if(_categoryList.indexOf(e)  != 0)Text(e["name"],style: TextStyle(fontSize: 16,fontWeight: _categoryList.indexOf(e) == categoryIndex ? FontWeight.bold : FontWeight.normal)),
+                                                  // if(_categoryList.indexOf(e)  == 0) DropdownButtonHideUnderline(
+                                                  //   child: DropdownButton2<String>(
+                                                  //     isExpanded: false,
+                                                  //     dropdownStyleData: DropdownStyleData(
+                                                  //       width: 200,
+                                                  //       decoration: BoxDecoration(
+                                                  //         borderRadius: BorderRadius.circular(10),
+                                                  //         color: ColorStyle.cardBackgroundColor
+                                                  //       ),
+                                                  //     ),
+                                                  //     style: TextStyle(color: ColorStyle.black),
+                                                  //     iconStyleData: IconStyleData(
+                                                  //       iconEnabledColor: ColorStyle.themeColor,
+                                                  //     ),
+                                                  //     customButton: Container(
+                                                  //       child: Row(
+                                                  //         crossAxisAlignment: CrossAxisAlignment.center,
+                                                  //         mainAxisAlignment: MainAxisAlignment.center,
+                                                  //         children: [
+                                                  //           Text(chainName ?? "",maxLines: 1,style: TextStyle(fontSize: 16,color: ColorStyle.white,fontWeight: _categoryList.indexOf(e) == categoryIndex ? FontWeight.bold : FontWeight.normal),),
+                                                  //           Icon(Icons.arrow_drop_down,),
+                                                  //         ],
+                                                  //       ),
+                                                  //     ),
+                                                  //     items: _chainList.map((e) {
+                                                  //       return DropdownMenuItem<String>(
+                                                  //         value: e["shortName"],
+                                                  //         child: Text(e["shortName"],style: TextStyle(fontSize: 15),),
+                                                  //       );
+                                                  //     }).toList(),
+                                                  //     onChanged: (String? value) {
+                                                  //       setState(() {
+                                                  //         chainName = value;
+                                                  //         categoryIndex = 0;
+                                                  //         _pageSwiperController.move(categoryIndex);
+                                                  //         _chainList.forEach((element) {
+                                                  //           if(element["shortName"] == value){
+                                                  //             _categoryList[0] = element;
+                                                  //           }
+                                                  //         });
+                                                  //         setCategoryData();
+                                                  //       });
+                                                  //     },
+                                                  //     value: chainName,
+                                                  //     buttonStyleData: const ButtonStyleData(
+                                                  //       padding: EdgeInsets.fromLTRB(10, 0, 10, 0),
+                                                  //       height: 40,
+                                                  //       width: 200,
+                                                  //     ),
+                                                  //     menuItemStyleData: const MenuItemStyleData(
+                                                  //       height: 40,
+                                                  //     ),
+                                                  //   ),
+                                                  // ),
+                                                  // if(_categoryList.indexOf(e)  != 0) Text(e["name"],style: TextStyle(fontSize: 16,fontWeight: _categoryList.indexOf(e) == categoryIndex ? FontWeight.bold : FontWeight.normal)),
+                                                  if(_categoryList.indexOf(e)  == 0) Text(LanguageLocalizations.of(context).all,style: TextStyle(fontSize: 16,color: _categoryList.indexOf(e) == categoryIndex ? Colors.black : ColorStyle.subLightTextColor)),
+                                                  if(_categoryList.indexOf(e)  != 0) Text(e["name"],style: TextStyle(fontSize: 16,color: _categoryList.indexOf(e) == categoryIndex ? Colors.black : ColorStyle.subLightTextColor)),
                                                   Container(height: 10,),
-                                                  Container(width: double.infinity,height: 3,color: _categoryList.indexOf(e) == categoryIndex ? ColorStyle.white : ColorStyle.pageBackgroundColor,)
+                                                  Container(width: 34,height: 2,color: _categoryList.indexOf(e) == categoryIndex ? ColorStyle.black : ColorStyle.pageBackgroundColor,)
                                                 ],
                                               ),
                                             ),
@@ -358,7 +503,6 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
                         },
                         body: Column(
                           children: [
-
                             if(_categoryList.length > 0) Expanded(
                                 child: Swiper(
                                   controller: _pageSwiperController,
@@ -380,63 +524,79 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
                                         itemBuilder: (context,index){
                                           var item = list[index];
                                           return SmartButton(
-                                            height: 70,
+                                            height: 60,
                                             child: Container(
-                                              height: 70,
+                                              height: 60,
                                               width: double.infinity,
                                               padding: EdgeInsets.fromLTRB(15, 0, 15, 0),
                                               decoration: BoxDecoration(
-                                                  border: Border(bottom: BorderSide(color: ColorStyle.lineColor,width: 1))
+                                                  // border: Border(bottom: BorderSide(color: ColorStyle.lineColor,width: 1))
                                               ),
-                                              child: Row(
-                                                mainAxisSize: MainAxisSize.max,
+                                              child: Column(
+                                                mainAxisAlignment: MainAxisAlignment.center,
                                                 children: [
-                                                  ClipRRect(
-                                                    child: CachedNetworkImage(
-                                                      fit: BoxFit.cover,
-                                                      width: 40,
-                                                      height: 40,
-                                                      imageUrl: item["image"],
-                                                      placeholder: (context, url) => Container(color: ColorStyle.gray,),
-                                                      errorWidget: (context, url, error) => Container(color: ColorStyle.gray,),
-                                                    ),
-                                                    borderRadius: BorderRadius.circular(5),
+                                                  Row(
+                                                    mainAxisSize: MainAxisSize.max,
+                                                    children: [
+                                                      ClipRRect(
+                                                        child: CachedNetworkImage(
+                                                          fit: BoxFit.cover,
+                                                          width: 35,
+                                                          height: 35,
+                                                          imageUrl: item["image"],
+                                                          placeholder: (context, url) => Container(color: ColorStyle.gray,),
+                                                          errorWidget: (context, url, error) => Container(color: ColorStyle.gray,),
+                                                        ),
+                                                        borderRadius: BorderRadius.circular(5),
+                                                      ),
+
+                                                      Container(width: 15,),
+
+                                                      Expanded(
+                                                        child: Column(
+                                                          children: [
+                                                            Row(
+                                                              children: [
+                                                                Text(item["name"],style: TextStyle(fontSize: 15),),
+                                                                // SizedBox(width: 4,),
+                                                                // if(item["chainImages"] != null) Stack(
+                                                                //   children: (item["chainImages"] as List).map((e) {
+                                                                //     return Align(
+                                                                //       alignment: Alignment.centerRight,
+                                                                //       child: Container(
+                                                                //         margin: EdgeInsets.only(left: (item["chainImages"] as List).indexOf(e) * 15),
+                                                                //         child: CachedNetworkImage(
+                                                                //             width: 20,
+                                                                //             height: 20,
+                                                                //             imageUrl: e
+                                                                //         ),
+                                                                //       ),
+                                                                //     );
+                                                                //   }).toList(),
+                                                                // )
+                                                              ],
+                                                            ),
+                                                            SizedBox(height: 4,),
+                                                            Row(
+                                                              children: [
+                                                                Text(item["remark"],style: Constant.subText,maxLines: 1,overflow: TextOverflow.ellipsis,textAlign: TextAlign.left,),
+                                                              ],
+                                                            )
+                                                          ],
+                                                          mainAxisAlignment: MainAxisAlignment.center,
+                                                          crossAxisAlignment: CrossAxisAlignment.start,
+                                                        )
+                                                      ),
+
+                                                      Container(width: 15,),
+
+
+
+
+                                                    ],
                                                   ),
-
-                                                  Container(width: 10,),
-
-                                                  Expanded(
-                                                      child: Column(
-                                                        children: [
-                                                          Text(item["name"],style: TextStyle(fontWeight: FontWeight.bold,fontSize: 17),),
-                                                          Text(item["remark"],style: Constant.subText,maxLines: 1,overflow: TextOverflow.ellipsis,),
-                                                        ],
-                                                        mainAxisAlignment: MainAxisAlignment.center,
-                                                        crossAxisAlignment: CrossAxisAlignment.start,
-                                                      )
-                                                  ),
-
-                                                  Container(width: 15,),
-
-                                                  // if(item["chainImages"] != null) Stack(
-                                                  //   children: (item["chainImages"] as List).map((e) {
-                                                  //     return Align(
-                                                  //       alignment: Alignment.centerRight,
-                                                  //       child: Container(
-                                                  //         margin: EdgeInsets.only(left: (item["chainImages"] as List).indexOf(e) * 15),
-                                                  //         child: CachedNetworkImage(
-                                                  //             width: 26,
-                                                  //             height: 26,
-                                                  //             imageUrl: e
-                                                  //         ),
-                                                  //       ),
-                                                  //     );
-                                                  //   }).toList(),
-                                                  // )
-
-
                                                 ],
-                                              ),
+                                              )
                                             ),
                                             onPressed: () async {
                                               toBrowser(DApp.fromJson(item));
@@ -457,7 +617,17 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
                     child: Container(color: ColorStyle.white.withAlpha(100),),
                   ),
                   if(user?.account?.type == "1"|| user?.network?.isSupportDApp() == false) Align(
-                    child: Text(LanguageLocalizations.of(context).cannot_access),
+                    child: Align(
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        crossAxisAlignment: CrossAxisAlignment.center,
+                        children: [
+                          Image.asset("images/img_cant.png",width: 50,height: 50,),
+                          SizedBox(height: 20,),
+                          Text(LanguageLocalizations.of(context).observe_cant_use_dapp)
+                        ],
+                      ),
+                    ),
                   )
                 ],
               ),
@@ -468,9 +638,28 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
 
   }
 
+  void selectNetworkAndNode(){
+    showSelectNetworkAndNode(context,nodeList, onSelect: (value) async {
+      Provider.of<UserModel>(context, listen: false).network = value;
+      Global.saveProfile();
+      await getNodeList();
+      getPageData();
+      DappService.reload();
+
+    }, onSelectNode: (value) async {
+      setState(() {
+        Provider.of<UserModel>(context, listen: false).network?.currentNode = value;
+        Global.profile.currentNetwork?.rpcUrl = value["rpcUrl"];
+        Global.profile.currentNetwork?.currentNode = value;
+      });
+      Global.saveProfile();
+    });
+  }
+
 
   void toBrowser(DApp? dapp) async {
     await Navigator.of(context).pushNamed("dapp_browser",arguments: {"url":dapp?.url,"title":dapp?.name,"dapp":dapp});
+    refreshPage();
     setState(() {
       _collectDApps = Global.profile.collectDApps;
     });
@@ -535,6 +724,7 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
 
       setState(() {
         if(result["bannerList"] != null){
+          _bannerList.clear();
           (result["bannerList"] as List).forEach((element) {
             _bannerList.add(element);
           });
@@ -547,7 +737,7 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
           }
         });
         _categoryList.insert(0, _chainList[chainIndex]);
-        categoryIndex = 0;
+        // categoryIndex = 0;
         chainName = _chainList[chainIndex]["shortName"];
         setCategoryData();
       });
@@ -557,20 +747,21 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
   }
 
   void refreshPage() async {
-    setState(() {
-      _collectDApps = Global.profile.collectDApps;
-    });
-    if(_chainList.length > 0){
-      _chainList.forEach((element) {
-        if(element["chainNum"] == Global.profile.currentNetwork?.chainNum){
-          chainIndex = _chainList.indexOf(element);
-        }
-      });
-      _categoryList[0] = _chainList[chainIndex];
-      categoryIndex = 0;
-      chainName = _chainList[chainIndex]["shortName"];
-      setCategoryData();
-    }
+    getPageData();
+    // setState(() {
+    //   _collectDApps = Global.profile.collectDApps;
+    // });
+    // if(_chainList.length > 0){
+    //   _chainList.forEach((element) {
+    //     if(element["chainNum"] == Global.profile.currentNetwork?.chainNum){
+    //       chainIndex = _chainList.indexOf(element);
+    //     }
+    //   });
+    //   _categoryList[0] = _chainList[chainIndex];
+    //   categoryIndex = 0;
+    //   chainName = _chainList[chainIndex]["shortName"];
+    //   // setCategoryData();
+    // }
   }
 
   void setCategoryData(){
@@ -589,11 +780,62 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
         }
       });
     });
-    print(_categoryList[1]);
-    print(_categoryList[2]);
+    // print(_categoryList[1]);
+    // print(_categoryList[2]);
     setState(() {
 
     });
+  }
+
+
+  void selectAccount(){
+    showSelectAccount( context, onSelect: (value) async {
+      // print("selectAccount:"+ value!.getAddress()!);
+      await DBManager.saveAccount(value);
+      Provider.of<UserModel>(context, listen: false).account = value;
+      WebSocketManager.login(context);
+      DappService.reload();
+      // await getCoins();
+    });
+  }
+
+  void selectNetwork(){
+    showSelectNetwork(context, onSelect: (value) async {
+      Provider.of<UserModel>(context, listen: false).network = value;
+      Global.saveProfile();
+      await getNodeList();
+      // refreshPage();
+      getPageData();
+      DappService.reload();
+    });
+  }
+
+  Future<void> getNodeList() async {
+    try{
+      var result = await Api().chainNodeList(Global.profile.currentNetwork?.chainNum);
+      setState(() {
+        try{
+          if(Global.profile.currentNetwork?.currentNode == null){
+            Global.profile.currentNetwork?.rpcUrl = result[0]["rpcUrl"];
+            Global.profile.currentNetwork?.currentNode = result[0];
+            Provider.of<UserModel>(context, listen: false).network = Global.profile.currentNetwork;
+          }else{
+            (result as List).forEach((element) {
+              if(Global.profile.currentNetwork?.currentNode["id"] == element["id"]){
+                Global.profile.currentNetwork?.rpcUrl = element["rpcUrl"];
+                Global.profile.currentNetwork?.currentNode = element;
+                Provider.of<UserModel>(context, listen: false).network = Global.profile.currentNetwork;
+              }
+            });
+          }
+        }catch(e){
+          print(e);
+        }
+        nodeList = result;
+      });
+    }catch(e){
+      print(e);
+    }
   }
 
   @override

@@ -167,7 +167,7 @@ class _SettingsScreenState extends State with RouteAware, WidgetsBindingObserver
                                             borderColor: ColorHolder.line,
                                             child: Row(
                                               children: [
-                                                Image.asset("icon_account_setting.png".getAsset()),
+                                                Image.asset("icon_account_setting.png".getAsset(),color: ColorStyle.purple,),
                                                 Container(width: 4,),
                                                 Text(LanguageLocalizations.of(context).update_account_info,style: TextStyle(fontSize: 12),),
                                               ],
@@ -184,7 +184,7 @@ class _SettingsScreenState extends State with RouteAware, WidgetsBindingObserver
                                             borderColor: ColorHolder.line,
                                             child: Row(
                                               children: [
-                                                Image.asset("icon_warn_circle.png".getAsset()),
+                                                Image.asset("icon_warn_circle.png".getAsset(),color: ColorStyle.purple,),
                                                 Container(width: 4,),
                                                 Text(LanguageLocalizations.of(context).no_back_up,style: TextStyle(fontSize: 12),),
                                               ],
@@ -205,13 +205,13 @@ class _SettingsScreenState extends State with RouteAware, WidgetsBindingObserver
 
                       Line(height: 8),
 
-                      TabItem(title: LanguageLocalizations.of(context).wallet_manage,icon: Image.asset("images/icon_setting_wallet.png",color: ColorHolder.icon), onTap: (){
+                      TabItem(title: LanguageLocalizations.of(context).wallet_manage,icon: Image.asset("images/icon_setting_wallet.png",), onTap: (){
                         Navigator.of(context!).pushNamed("wallet_manage");
                       }),
 
                       Line(height: 8),
 
-                      TabItem(title: LanguageLocalizations.of(context).safe_setting,icon: Image.asset("images/icon_setting_safe.png",color: ColorHolder.icon), onTap: (){
+                      TabItem(title: LanguageLocalizations.of(context).safe_setting,icon: Image.asset("images/icon_setting_safe.png",), onTap: (){
                         Navigator.of(context!).pushNamed("use_setting");
                       }),
 
@@ -220,14 +220,14 @@ class _SettingsScreenState extends State with RouteAware, WidgetsBindingObserver
                       //   Navigator.of(context!).pushNamed("address_book");
                       // }),
 
-                      TabItem(title: LanguageLocalizations.of(context).language,icon: Image.asset("images/icon_setting_language.png",color: ColorHolder.icon), onTap: (){
+                      TabItem(title: LanguageLocalizations.of(context).language,icon: Image.asset("images/icon_setting_language.png",), onTap: (){
                         showSelectLanguage(context, LanguageLocalizations.of(context).select_language, Global.languages, (value){
                           Provider.of<LocaleModel>(context!, listen: false).locale = value;
                           setState(() {});
                         });
                       }),
 
-                      TabItem(title: LanguageLocalizations.of(context).invite_friend,icon: Image.asset("images/icon_setting_gift.png",color: ColorHolder.icon), onTap: (){
+                      TabItem(title: LanguageLocalizations.of(context).invite_friend,icon: Image.asset("images/icon_setting_gift.png",), onTap: (){
                         Navigator.of(context!).pushNamed("promotion_poster");
                       }),
 
@@ -235,13 +235,13 @@ class _SettingsScreenState extends State with RouteAware, WidgetsBindingObserver
                         Navigator.of(context!).pushNamed("about_us");
                       }),
 
-                      TabItem(title: LanguageLocalizations.of(context).feed_back,icon: Image.asset("images/icon_feed_back.png",color: ColorHolder.icon), onTap: (){
+                      TabItem(title: LanguageLocalizations.of(context).feed_back,icon: Image.asset("images/icon_feed_back.png"), onTap: (){
                         Navigator.of(context!).pushNamed("feedback");
                       }),
                       TabItem(
                         title: LanguageLocalizations.of(context).check_update,
                         showRedDot: appInfo != null && appInfo["versionNum"] > num.parse(Global.packageInfo!.buildNumber),
-                        icon: Image.asset("images/icon_setting_upgrade.png",color: ColorHolder.icon),
+                        icon: Image.asset("images/icon_setting_upgrade.png"),
                         onTap: (){
                           getAppVersion(click: true);
                         }

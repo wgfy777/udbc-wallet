@@ -317,10 +317,9 @@ class _ChatLeftViewState extends State<ChatLeftView> {
                           mainAxisSize: MainAxisSize.max,
                           children: [
 
-                            Text(substringText(FileUtils.getName(message.path),length: 12) ?? "",maxLines: 1,overflow: TextOverflow.ellipsis,style: TextStyle(fontWeight: FontWeight.bold),),
+                            Text(substringText(FileUtils.getName(message.path),length: 12) ?? "",maxLines: 1,overflow: TextOverflow.ellipsis,style: TextStyle(color: Colors.black),),
                             Container(height: 10,),
                             Text(message.length == null ? getSizeString(bytes: 0) : getSizeString(bytes: message.length!),style: Constant.subText,),
-
                           ],
                         )
                     ),

@@ -68,10 +68,11 @@ class _EnterNumberViewState extends State<SelectNetworkView> {
   @override
   Widget build(BuildContext context) {
     return Container(
-      color: ColorStyle.cardBackgroundColor,
-      height: MediaQuery.of(context).size.height * 0.7,
+      color: ColorStyle.white,
+      height: MediaQuery.of(context).size.height,
       child: Column(
         children: [
+          Container(height: 35),
 
           Container(
             padding: EdgeInsets.all(15),
@@ -89,7 +90,7 @@ class _EnterNumberViewState extends State<SelectNetworkView> {
                       Navigator.of(context).pop();
                     },
                   ),
-                  alignment: Alignment.centerRight,
+                  alignment: Alignment.centerLeft,
                 ),
 
               ],
@@ -98,6 +99,15 @@ class _EnterNumberViewState extends State<SelectNetworkView> {
 
 
 
+          Container(
+            margin: EdgeInsets.all(15),
+            alignment: Alignment.centerLeft,
+            child: Text(
+              LanguageLocalizations.of(context)
+                  .evm_network,
+              style: Constant.boldText,
+            ),
+          ),
           Expanded(
               child: ListView.builder(
                 itemCount: networks?.length,

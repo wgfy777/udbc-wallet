@@ -467,7 +467,12 @@ class _ImportWalletPrivateKeyFirstScreenState extends State<ImportWalletPrivateK
     Global.saveProfile();
     Navigator.of(context).pop();
     Navigator.of(context).pop(true);
-    Navigator.of(context).pushNamed("create_wallet_success");
+    // Navigator.of(context).pushNamed("create_wallet_success");
+    Global.profile.isFirst = true;
+    Global.profile.firstCreateType = '1';
+    Global.saveProfile();
+    Navigator.of(context).pushNamedAndRemoveUntil("home", ModalRoute.withName('/'));
+
   }
 
   void checkSupport() async {

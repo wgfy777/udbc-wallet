@@ -270,18 +270,18 @@ class _TransferAccountDetailScreenState extends State<TransferAccountListScreen>
                                               Stack(
                                                 children: [
                                                   Container(
-                                                    child: Image.asset(item?.type == "in" ?  "images/icon_transfer_in.png" : "images/icon_transfer_out.png",color: ColorHolder.icon,),
-                                                    padding: EdgeInsets.all(6),
+                                                    child: Image.asset(item?.type == "in" ?  "images/icon_transfer_in.png" : "images/icon_transfer_out.png"),
+                                                    // padding: EdgeInsets.all(6),
                                                     decoration: BoxDecoration(
                                                         border: Border.all(color: ColorHolder.line,width: Constant.lineHeight),
                                                         borderRadius: BorderRadius.circular(50)
                                                     ),
                                                   ),
-                                                  Positioned(
-                                                    right: 0,
-                                                    bottom: 0,
-                                                    child: CoinIcon(coin,width: 14,height: 14),
-                                                  ),
+                                                  // Positioned(
+                                                  //   right: 0,
+                                                  //   bottom: 0,
+                                                  //   child: CoinIcon(coin,width: 14,height: 14),
+                                                  // ),
                                                 ],
                                               ),
                                               Container(width: 10,),
@@ -294,7 +294,7 @@ class _TransferAccountDetailScreenState extends State<TransferAccountListScreen>
                                                             child: Row(
                                                               children: [
                                                                 // Text("${item?.type == "in" ?  LanguageLocalizations.of(context).transfer_in : LanguageLocalizations.of(context).transfer_out} " ,style: TextStyle(fontWeight: FontWeight.normal,fontSize: 16,color: item?.type == "in" ? ColorStyle.upBlue : Colors.red),),
-                                                                Text("${TextUtils.simplifyAddress(item?.fromAddress,decimal : 8)}",style: TextStyle(fontSize: 14,color: ColorStyle.black.withOpacity(0.7)),),
+                                                                Text("${TextUtils.simplifyAddress3(item?.fromAddress)}",style: TextStyle(fontSize: 14,color: ColorStyle.black.withOpacity(0.7)),),
                                                                 GestureDetector(
                                                                   child: Container(
                                                                     color: Colors.transparent,
@@ -309,7 +309,7 @@ class _TransferAccountDetailScreenState extends State<TransferAccountListScreen>
                                                               ],
                                                             )
                                                           ),
-                                                          Text("${item?.type == "in" ? "+" : "-"} ${simplifyTokenAmount(item!.amount.toString())?? 0} ${coin?.coin}",style: TextStyle(fontWeight: FontWeight.normal,color: item.type == "in" ? ColorStyle.upBlue : Colors.red,fontSize: 16),),
+                                                          Text("${item?.type == "in" ? "+" : "-"} ${simplifyTokenAmount(item!.amount.toString())?? 0} ${coin?.coin}",style: TextStyle(fontWeight: FontWeight.normal,color: item.type == "in" ? ColorStyle.green : Colors.red,fontSize: 16),),
                                                         ],
                                                       ),
                                                       Row(

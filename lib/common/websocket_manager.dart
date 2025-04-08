@@ -126,7 +126,7 @@ class WebSocketManager{
         unawaited(
             Future(() => MessageManager.getServiceSessionList(_context)).then((_) {
               Global.chatLoading = false;
-            }).catchError((e) => debugPrint('ERROR: $e'))
+            }).catchError((e) => Global.chatLoading = false)
         );
         getCurrentUserInfo(_context);
       }
@@ -284,6 +284,8 @@ class WebSocketManager{
         // if(msg.extras["appToken"] == Global.pushToken && data["data"]["from"] == Global.profile.currentAccount!.address!){
         //   return null;
         // }
+        // print(data["data"]["from"]);
+        // print(Global.profile.currentAccount!.address!);
         if(data["data"]["from"] == Global.profile.currentAccount!.address!){
           return null;
         }

@@ -121,7 +121,7 @@ class _SessionInfoScreenState extends State<SessionInfoScreen> with WidgetsBindi
                                   style: TextStyle(fontSize: 16,color: ColorStyle.hintTextColor),
                                   children: [
                                     TextSpan(
-                                      style: TextStyle(fontWeight: FontWeight.bold,color: Colors.black),
+                                      style: TextStyle(color: Colors.black),
                                       text: session?.contact?.substring(0,6)
                                     ),
                                     TextSpan(
@@ -131,14 +131,14 @@ class _SessionInfoScreenState extends State<SessionInfoScreen> with WidgetsBindi
                                         text: '\n'
                                     ),
                                     TextSpan(
-                                        style: TextStyle(fontWeight: FontWeight.bold,color: Colors.black),
+                                        style: TextStyle(color: Colors.black),
                                         text: session?.contact?.substring(18,24)
                                     ),
                                     TextSpan(
                                         text: session?.contact?.substring(24,session!.contact!.length!-6)
                                     ),
                                     TextSpan(
-                                        style: TextStyle(fontWeight: FontWeight.bold,color: Colors.black),
+                                        style: TextStyle(color: Colors.black),
                                         text: session?.contact?.substring(session!.contact!.length!-6,session!.contact!.length)
                                     ),
                                   ]

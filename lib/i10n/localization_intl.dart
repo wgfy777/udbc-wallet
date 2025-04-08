@@ -56,8 +56,8 @@ class LanguageLocalizations {
   String get advanced_chart {return Intl.message('Advanced chart with\nreal-time data', name: 'advanced_chart',desc: '');}
   String get track_crypto {return Intl.message('Track your crypto positions and\nget access to analysis tools.', name: 'track_crypto',desc: '');}
   String get import_wallet {return Intl.message('导入钱包', name: 'import_wallet',desc: '');}
-  String get wallet_import_success {return Intl.message('钱包导入成功', name: 'wallet_import_success',desc: '');}
-  String get wallet_create_success {return Intl.message('钱包创建成功', name: 'wallet_create_success',desc: '');}
+  String get wallet_import_success {return Intl.message('钱包导入成功！', name: 'wallet_import_success',desc: '');}
+  String get wallet_create_success {return Intl.message('钱包创建成功！', name: 'wallet_create_success',desc: '');}
   String get new_create_wallet {return Intl.message('新建钱包', name: 'new_create_wallet',desc: '');}
   String get create_wallet {return Intl.message('创建钱包', name: 'create_wallet',desc: '');}
   String get mnemonic_import {return Intl.message('助记词导入', name: 'mnemonic_import',desc: '');}
@@ -1241,7 +1241,30 @@ class LanguageLocalizations {
   String get enter_problem_description {return Intl.message('请输入问题详细描述', name: 'enter_problem_description',desc: '');}
   String get upload_pictures {return Intl.message('上传图片', name: 'upload_pictures',desc: '');}
   String get limit_1_20 {return Intl.message('标题限制1-20个字符', name: 'limit_1_20',desc: '');}
+
   String get feedback_record {return Intl.message('反馈记录', name: 'feedback_record',desc: '');}
+  String get evm_network {return Intl.message('EVM网络', name: 'evm_network',desc: '');}
+  String get bill {return Intl.message('账单', name: 'bill',desc: '');}
+  String get mainnet {return Intl.message('主网', name: 'mainnet',desc: '');}
+  String get node {return Intl.message('节点', name: 'node',desc: '');}
+  String get no_chain_assets {return Intl.message('没有查询到您的链上资产', name: 'no_chain_assets',desc: '');}
+  String get sort_rank {return Intl.message('筛选和排序', name: 'sort_rank',desc: '');}
+  String get hide_min_coin {return Intl.message('隐藏小额代币', name: 'hide_min_coin',desc: '');}
+  String get sort {return Intl.message('排序', name: 'sort',desc: '');}
+  String get price_high_low {return Intl.message('价值：高到低', name: 'price_high_low',desc: '');}
+  String get sort_time {return Intl.message('按添加时间', name: 'sort_time',desc: '');}
+  String get one_web3_app {return Intl.message('Web3，一个应用就够了', name: 'one_web3_app',desc: '');}
+  String get can_query_web3 {return Intl.message('您可以探索区块链加密钱包了', name: 'can_query_web3',desc: '');}
+  String get query_web3 {return Intl.message('开始探索', name: 'query_web3',desc: '');}
+  String get invite_you_down {return Intl.message('邀请您下载', name: 'invite_you_down',desc: '');}
+  String get scan_up_code {return Intl.message('扫描以上二维码', name: 'scan_up_code',desc: '');}
+  String get trans_for_me {return Intl.message('转账给我', name: 'trans_for_me',desc: '');}
+  String get now_network_no_coin {return Intl.message('当前在该网络没有添加代币', name: 'now_network_no_coin',desc: '');}
+  String get please_select_coin {return Intl.message('选择代币', name: 'please_select_coin',desc: '');}
+  String get chat_group_meet {return Intl.message('发起会议', name: 'chat_group_meet',desc: '');}
+  String get soon {return Intl.message('内测中，敬请期待', name: 'soon',desc: '');}
+  String get observe_cant_use_chat {return Intl.message('观察钱包无法访问社交程序', name: 'observe_cant_use_chat',desc: '');}
+  String get observe_cant_use_dapp {return Intl.message('观察钱包无法访问DApp', name: 'observe_cant_use_dapp',desc: '');}
 
 
 

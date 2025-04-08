@@ -59,20 +59,26 @@ class MessageManager{
       });
       Global.sessions = sessionList;
       var result;
-      result = await Api().chatSessionListAll(Global.profile.currentAccount?.address);
+      try{
+        result = await Api().chatSessionListAll(Global.profile.currentAccount?.address);
+
+      }catch(e){
+        print('222222222222222222');
+        print(e.toString());
+      }
       // if(sessionList.isEmpty){
       //   result = await Api().chatSessionListAll(Global.profile.currentAccount?.address);
       // }else{
       //   result = await Api().chatSessionListV1(Global.profile.currentAccount?.address);
       // }
       // logPrint(jsonEncode(result));
-      print(result);
+      // print(result);
       int count = 0;
       unreadCountMap.forEach((key, value) {
         count = count + (value ?? 0);
       });
       Global.profile.currentAccount?.unreadCount = count;
-      print("未读数量1 ${count}");
+      print("未读数量==================== ${count}");
       Provider.of<UserModel>(context!, listen: false).account = Global.profile.currentAccount;
       var list = (result as List);
       // for(int i = sessionList.length - 1;i > 0;i--){ //删除已解散的会话
@@ -130,6 +136,9 @@ class MessageManager{
         }
         if(element["notReadCount"] > 0){
           session = await getUnreadMessages(session);
+          // if(session == null){
+          //   continue;
+          // }
         }
         await DBManager.saveSessionObject(session!);
         WebSocketManager.sendSessionNotification(session);
@@ -148,11 +157,22 @@ class MessageManager{
       // if(msgList != null && msgList.length > 0){
       //   msgListString = jsonEncode(msgList);
       // }
+      print('chatUnreadListV1=start=${DateTime.now().millisecondsSinceEpoch}');
       var list = await Api().chatUnreadListV1(Global.profile.currentAccount!.address!,chatId: session?.chatId);
+      print('chatUnreadListV1=end=${DateTime.now().millisecondsSinceEpoch}');
+
+      // return null;
+
       var dataList = list as List;
       String ids = "";
-      for(var element in dataList){
-
+      // for(var element in dataList){
+      for(int i = 0 ; i < dataList.length ; i++){
+        var element = dataList[i];
+        // 非本人地址
+        if(element['extras']['toUser'].toString().toLowerCase() != Global.profile.currentAccount!.address!.toLowerCase()){
+          print("非本人地址${element['extras']['toUser'].toString().toLowerCase()}====${Global.profile.currentAccount!.address!.toLowerCase()}");
+          return null;
+        }
         var data = {};
         data["command"] = 11;
         data["data"] = element;
@@ -173,6 +193,7 @@ class MessageManager{
       return session;
     }catch(e){
       print(e);
+      print("ttttt");
     }
   }
 

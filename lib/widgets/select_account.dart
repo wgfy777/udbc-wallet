@@ -59,13 +59,14 @@ class _SelectAccountViewState extends State<SelectAccountView> {
   @override
   Widget build(BuildContext context) {
     return Container(
-      color: ColorStyle.cardBackgroundColor,
-      height: MediaQuery.of(context).size.height * 0.7,
+      color: ColorStyle.white,
+      height: MediaQuery.of(context).size.height,
       child: Column(
         children: [
 
           Container(
             padding: EdgeInsets.all(15),
+            margin: EdgeInsets.only(top: 35),
             child: Stack(
               children: [
 
@@ -81,7 +82,7 @@ class _SelectAccountViewState extends State<SelectAccountView> {
                       Navigator.of(context).pop();
                     },
                   ),
-                  alignment: Alignment.centerRight,
+                  alignment: Alignment.centerLeft,
                 ),
 
               ],
@@ -101,6 +102,11 @@ class _SelectAccountViewState extends State<SelectAccountView> {
                     return Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
+                        if(index-1 == -1)Container(
+                          margin: EdgeInsets.all(15),
+                          alignment: Alignment.centerLeft,
+                          child: Text(LanguageLocalizations.of(context).evm_network,style: Constant.boldText,),
+                        ),
                         if(!TextUtils.isEmpty(keys[index]))Container(
                           margin: EdgeInsets.all(15),
                           alignment: Alignment.centerLeft,
@@ -115,14 +121,14 @@ class _SelectAccountViewState extends State<SelectAccountView> {
                             Account item = as![index];
                             return GestureDetector(
                               child: Container(
-                                height: 70,
+                                height: 80,
                                 margin: EdgeInsets.only(top: 5,bottom: 5,left: 15,right: 15),
                                 decoration: BoxDecoration(
-                                  gradient: LinearGradient(
-                                    colors:  [ColorStyle.cardBackgroundColor, ColorStyle.cardBackgroundColor], // 渐变颜色
-                                    begin: Alignment.centerLeft, // 渐变起始位置
-                                    end: Alignment.centerRight, // 渐变结束位置
-                                  ),
+                                  // gradient: LinearGradient(
+                                  //   colors:  [ColorStyle.white, ColorStyle.white], // 渐变颜色
+                                  //   begin: Alignment.centerLeft, // 渐变起始位置
+                                  //   end: Alignment.centerRight, // 渐变结束位置
+                                  // ),
                                   border: Border.all(color: Global.profile.currentAccount?.address == item.address ? ColorHolder.tbRed : ColorHolder.line,width: 1),
                                   borderRadius: BorderRadius.circular(10)
                                 ),
@@ -133,7 +139,7 @@ class _SelectAccountViewState extends State<SelectAccountView> {
                                         child: Stack(
                                           children: [
                                             Align(
-                                              child: Image.asset("icon_top_right_triangle.png".getAsset(),width: 24,color: ColorHolder.tbRed,),
+                                              child: Image.asset("icon_top_right_triangle.png".getAsset(),width: 24),
                                               alignment: Alignment.topRight,
                                             ),
                                             Align(

@@ -98,8 +98,15 @@ class _ImportWalletMnemonicScreenState extends State<ImportWalletMnemonicScreen>
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+                Container(height: 10),
+                Container(height: 10,color: ColorStyle.lineColor,),
                 Container(
-                  margin: EdgeInsets.all(Constant.pagePadding),
+                  // margin: EdgeInsets.all(Constant.pagePadding),
+                  decoration: BoxDecoration(
+                      color: Colors.white,
+                      borderRadius: BorderRadius.circular(10),
+                      border: Border.all(color: ColorStyle.transparent)
+                  ),
                   child: Column(
                     children: [
                       TextField(
@@ -111,10 +118,10 @@ class _ImportWalletMnemonicScreenState extends State<ImportWalletMnemonicScreen>
                         maxLines: 3,
                         controller: wordsController,
                         decoration: InputDecoration(
-                            contentPadding: EdgeInsets.all(15),
-                            border: InputBorder.none,
-                            hintText: LanguageLocalizations.of(context).enter_mnemonic_or_scan,
-                            hintStyle: Constant.hintText
+                          contentPadding: EdgeInsets.all(15),
+                          border: InputBorder.none,
+                          hintText: LanguageLocalizations.of(context).enter_mnemonic_or_scan,
+                          hintStyle: Constant.hintText
                         ),
                         style: TextStyle(
                           fontSize: 14,
@@ -133,10 +140,10 @@ class _ImportWalletMnemonicScreenState extends State<ImportWalletMnemonicScreen>
                                   GestureDetector(
                                     child: Container(
                                       decoration: BoxDecoration(
-                                          color: ColorHolder.buttonWhite,
+                                          color: ColorHolder.card,
                                           borderRadius: BorderRadius.circular(50)
                                       ),
-                                      padding: EdgeInsets.fromLTRB(10, 5, 10, 5),
+                                      padding: EdgeInsets.fromLTRB(10, 8, 10, 8),
                                       child: Row(
                                         children: [
                                           Image.asset("images/icon_scan.png",color: ColorHolder.icon,width: 12,),
@@ -159,10 +166,10 @@ class _ImportWalletMnemonicScreenState extends State<ImportWalletMnemonicScreen>
                                   GestureDetector(
                                     child: Container(
                                       decoration: BoxDecoration(
-                                          color: ColorHolder.buttonWhite,
+                                          color: ColorHolder.card,
                                           borderRadius: BorderRadius.circular(50)
                                       ),
-                                      padding: EdgeInsets.fromLTRB(10, 5, 10, 5),
+                                      padding: EdgeInsets.fromLTRB(10, 8, 10, 8),
                                       child: Row(
                                         children: [
                                           Image.asset("images/icon_copy3.png",color: ColorHolder.icon,width: 12,),
@@ -191,11 +198,6 @@ class _ImportWalletMnemonicScreenState extends State<ImportWalletMnemonicScreen>
                       ),
 
                     ],
-                  ),
-                  decoration: BoxDecoration(
-                      color: ColorHolder.card,
-                      borderRadius: BorderRadius.circular(10),
-                      border: Border.all(color: ColorStyle.transparent)
                   ),
                 ),
 
@@ -246,7 +248,7 @@ class _ImportWalletMnemonicScreenState extends State<ImportWalletMnemonicScreen>
                                   TextSpan(text: "《",style: TextStyle(color: ColorHolder.subText)),
                                   TextSpan(
                                       text: LanguageLocalizations.of(context).user_agreement,
-                                      style: TextStyle(color: ColorHolder.text),
+                                      style: TextStyle(color: ColorHolder.blue),
                                       recognizer: TapGestureRecognizer()..onTap = (){
                                         Global.toUserAgreement(context);
                                       }

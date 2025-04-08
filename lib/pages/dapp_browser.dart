@@ -61,6 +61,8 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
   String? init;
   List<dynamic> nodeList = [];
 
+  String nowUrl = '';
+
   @override
   void initState() {
     super.initState();
@@ -70,6 +72,7 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
     if(widget.arguments?["url"].toString().contains("http") == false){
       widget.arguments?["url"] = "https://"+widget.arguments?["url"];
     }
+    nowUrl = Uri.parse(widget.arguments?["url"]).host;
     if(_dapp == null){
       _dapp = DApp();
       _dapp?.name = _title;
@@ -209,7 +212,7 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
     _webViewController = WebViewController()
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setBackgroundColor(ColorStyle.white)
-      // ..clearCache()
+      ..clearCache()
       ..setNavigationDelegate(
         NavigationDelegate(
           onProgress: (int p) {
@@ -360,6 +363,7 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
       {"name":LanguageLocalizations.of(context).copy_url,"icon":"images/icon_link.png"},
       {"name":LanguageLocalizations.of(context).clear_cache,"icon":"images/icon_clear.png"},
     ];
+    nowUrl = Uri.parse(await _webViewController?.currentUrl() ?? '').host;
     showModalBottomSheet(
         backgroundColor: ColorStyle.transparent,
         isScrollControlled: true,
@@ -416,30 +420,114 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
                                 },
                               ),
                               Expanded(child: Container()),
+                              // GestureDetector(
+                              //   child: Container(
+                              //     padding: EdgeInsets.all(5),
+                              //     decoration: BoxDecoration(
+                              //         color: ColorStyle.pageBackgroundColor,
+                              //         borderRadius: BorderRadius.circular(50),
+                              //         border: Border.all(width: 0.75,color: ColorStyle.lineColor)
+                              //         // boxShadow: [
+                              //         //   BoxShadow(
+                              //         //     color: ColorStyle.black.withAlpha(30),
+                              //         //     offset: Offset(0, 0),
+                              //         //     blurRadius: 5,
+                              //         //     spreadRadius: 1,
+                              //         //   ),
+                              //         // ]
+                              //     ),
+                              //     child: Row(
+                              //       children: [
+                              //         NetworkIcon(Global.profile.currentNetwork,width: 24,height: 24),
+                              //         Container(width: 5,),
+                              //         GestureDetector(
+                              //           child: Row(
+                              //             children: [
+                              //               // Text(Global.profile.currentNetwork?.name ?? "",style: TextStyle(fontSize: 11),),
+                              //               Image.asset("icon_arrow_down.png".getAsset()),
+                              //             ],
+                              //           ),
+                              //         )
+                              //       ],
+                              //     ),
+                              //   ),
+                              //   onTap: (){
+                              //     selectNetwork();
+                              //   },
+                              // ),
+                              // SizedBox(width: 5,),
+                              // GestureDetector(
+                              //   child: Container(
+                              //     padding: EdgeInsets.all(8),
+                              //     decoration: BoxDecoration(
+                              //       color: ColorStyle.pageBackgroundColor,
+                              //       borderRadius: BorderRadius.circular(50),
+                              //       border: Border.all(color: ColorHolder.line,width: 0.75),
+                              //     ),
+                              //     child: Row(
+                              //       mainAxisSize: MainAxisSize.min,
+                              //       children: [
+                              //         Container(
+                              //           child: Container(
+                              //             width: 10,
+                              //             height: 10,
+                              //             decoration: BoxDecoration(
+                              //                 color: getNodeSpeedColor(Global.profile.currentNetwork?.currentNode!= null ? Global.profile.currentNetwork?.currentNode["status"] - 1 : 3),
+                              //                 borderRadius: BorderRadius.circular(10),
+                              //                 border: Border.all(width: 1,color: ColorStyle.white)
+                              //             ),
+                              //           ),
+                              //         ),
+                              //         SizedBox(width: 5,),
+                              //         if(Global.profile.currentNetwork!.currentNode != null) Text(Global.profile.currentNetwork!.currentNode['delayTime'].toString() + ' ms',style: TextStyle(fontSize: 12),),
+                              //         if(Global.profile.currentNetwork!.currentNode == null) Text('-- ms',style: TextStyle(fontSize: 12),),
+                              //       ],
+                              //     ),
+                              //   ),
+                              //   onTap: () async {
+                              //     showSelectNode(context,nodeList,onSelect: (value){
+                              //       setState(() {
+                              //         Global.profile.currentNetwork?.currentNode = value;
+                              //         Global.profile.currentNetwork?.rpcUrl = value["rpcUrl"];
+                              //         Global.profile.currentNetwork?.currentNode = value;
+                              //       });
+                              //       Global.saveProfile();
+                              //     });
+                              //
+                              //     // await Navigator.of(context!).pushNamed("select_node",arguments: {"network":currentNetwork});
+                              //     // setState(() {
+                              //     //   currentNetwork = Global.profile.currentNetwork;
+                              //     // });
+                              //     // checkNetwork();
+                              //   },
+                              // ),
+
+
                               GestureDetector(
                                 child: Container(
                                   padding: EdgeInsets.all(5),
                                   decoration: BoxDecoration(
-                                      color: ColorStyle.pageBackgroundColor,
-                                      borderRadius: BorderRadius.circular(50),
-                                      border: Border.all(width: 0.75,color: ColorStyle.lineColor)
-                                      // boxShadow: [
-                                      //   BoxShadow(
-                                      //     color: ColorStyle.black.withAlpha(30),
-                                      //     offset: Offset(0, 0),
-                                      //     blurRadius: 5,
-                                      //     spreadRadius: 1,
-                                      //   ),
-                                      // ]
+                                    color: ColorStyle.pageBackgroundColor,
+                                    borderRadius: BorderRadius.circular(50),
+                                    border: Border.all(color: ColorHolder.line,width: 0.75),
                                   ),
                                   child: Row(
                                     children: [
                                       NetworkIcon(Global.profile.currentNetwork,width: 24,height: 24),
-                                      Container(width: 5,),
+                                      Container(width: 6,),
                                       GestureDetector(
                                         child: Row(
                                           children: [
-                                            // Text(Global.profile.currentNetwork?.name ?? "",style: TextStyle(fontSize: 11),),
+                                            Container(
+                                              width: 10,
+                                              height: 10,
+                                              decoration: BoxDecoration(
+                                                  color: getNodeSpeedColor(Global.profile.currentNetwork?.currentNode!= null ? Global.profile.currentNetwork?.currentNode["status"] - 1 : 3),
+                                                  borderRadius: BorderRadius.circular(10),
+                                                  border: Border.all(width: 1,color: ColorStyle.white)
+                                              ),
+                                            ),
+                                            // Text(user?.network?.name ?? "",style: TextStyle(fontSize: 12),),
                                             Image.asset("icon_arrow_down.png".getAsset()),
                                           ],
                                         ),
@@ -448,54 +536,7 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
                                   ),
                                 ),
                                 onTap: (){
-                                  selectNetwork();
-                                },
-                              ),
-                              SizedBox(width: 5,),
-
-                              GestureDetector(
-                                child: Container(
-                                  padding: EdgeInsets.all(8),
-                                  decoration: BoxDecoration(
-                                    color: ColorStyle.pageBackgroundColor,
-                                    borderRadius: BorderRadius.circular(50),
-                                    border: Border.all(color: ColorHolder.line,width: 0.75),
-                                  ),
-                                  child: Row(
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      Container(
-                                        child: Container(
-                                          width: 10,
-                                          height: 10,
-                                          decoration: BoxDecoration(
-                                              color: getNodeSpeedColor(Global.profile.currentNetwork?.currentNode!= null ? Global.profile.currentNetwork?.currentNode["status"] - 1 : 3),
-                                              borderRadius: BorderRadius.circular(10),
-                                              border: Border.all(width: 1,color: ColorStyle.white)
-                                          ),
-                                        ),
-                                      ),
-                                      SizedBox(width: 5,),
-                                      if(Global.profile.currentNetwork!.currentNode != null) Text(Global.profile.currentNetwork!.currentNode['delayTime'].toString() + ' ms',style: TextStyle(fontSize: 12),),
-                                      if(Global.profile.currentNetwork!.currentNode == null) Text('-- ms',style: TextStyle(fontSize: 12),),
-                                    ],
-                                  ),
-                                ),
-                                onTap: () async {
-                                  showSelectNode(context,nodeList,onSelect: (value){
-                                    setState(() {
-                                      Global.profile.currentNetwork?.currentNode = value;
-                                      Global.profile.currentNetwork?.rpcUrl = value["rpcUrl"];
-                                      Global.profile.currentNetwork?.currentNode = value;
-                                    });
-                                    Global.saveProfile();
-                                  });
-
-                                  // await Navigator.of(context!).pushNamed("select_node",arguments: {"network":currentNetwork});
-                                  // setState(() {
-                                  //   currentNetwork = Global.profile.currentNetwork;
-                                  // });
-                                  // checkNetwork();
+                                  selectNetworkAndNode();
                                 },
                               ),
                             ],
@@ -529,13 +570,13 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
                                     mainAxisSize: MainAxisSize.min,
                                     children: [
                                       Container(height: 15,),
-                                      Image.asset(index == 0 && _collected ? item["icon_selected"].toString():item["icon"].toString(),color: ColorHolder.icon,),
+                                      Image.asset(index == 0 && _collected ? item["icon_selected"].toString():item["icon"].toString(),color: ColorHolder.icon,width: 20,height: 20,),
                                       Container(height: 6,),
                                       Text(index == 0 && _collected ? item["name2"].toString() : item["name"].toString(),style: TextStyle(fontSize: 12,color: ColorStyle.subTextColor),),
                                     ],
                                   ),
                                 ),
-                                onTap: (){
+                                onTap: () async {
                                   switch(index){
                                     case 0:
                                       var list = Global.profile.collectDApps;
@@ -567,7 +608,7 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
                                       Navigator.of(context).pop();
                                       break;
                                     case 2:
-                                      copyText(context, widget.arguments?["url"]);
+                                      copyText(context,await _webViewController?.currentUrl());
                                       Navigator.of(context).pop();
                                       break;
                                     case 3:
@@ -607,7 +648,7 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
                         SizedBox(height: 5,),
                         Container(
                           alignment: Alignment.center,
-                          child: Text(sprintf(LanguageLocalizations.of(context).dapp_service,[Uri.parse(widget.arguments?["url"]).host]),style: Constant.subText,),
+                          child: Text(sprintf(LanguageLocalizations.of(context).dapp_service,[nowUrl]),style: Constant.subText,),
                         ),
 
                         Container(
@@ -667,21 +708,70 @@ class _DAppBrowserScreenState extends State<DAppBrowserScreen> with RouteAware, 
 
 
 
+  // Future<void> getNodeList() async {
+  //   try{
+  //     var result = await Api().chainNodeList(Global.profile.currentNetwork?.chainNum);
+  //     try{
+  //       if(Global.profile.currentNetwork?.currentNode == null){
+  //         Global.profile.currentNetwork?.currentNode = result[0];
+  //         Global.profile.currentNetwork?.rpcUrl = result[0]["rpcUrl"];
+  //         Provider.of<UserModel>(context, listen: false).network = Global.profile.currentNetwork;
+  //       }
+  //     }catch(e){
+  //       print(e);
+  //     }
+  //   }catch(e){
+  //     print(e);
+  //   }
+  // }
+
   Future<void> getNodeList() async {
     try{
       var result = await Api().chainNodeList(Global.profile.currentNetwork?.chainNum);
-      try{
-        if(Global.profile.currentNetwork?.currentNode == null){
-          Global.profile.currentNetwork?.currentNode = result[0];
-          Global.profile.currentNetwork?.rpcUrl = result[0]["rpcUrl"];
-          Provider.of<UserModel>(context, listen: false).network = Global.profile.currentNetwork;
+      setState(() {
+        try{
+          if(Global.profile.currentNetwork?.currentNode == null){
+            Global.profile.currentNetwork?.rpcUrl = result[0]["rpcUrl"];
+            Global.profile.currentNetwork?.currentNode = result[0];
+            Provider.of<UserModel>(context, listen: false).network = Global.profile.currentNetwork;
+          }else{
+            (result as List).forEach((element) {
+              if(Global.profile.currentNetwork?.currentNode["id"] == element["id"]){
+                Global.profile.currentNetwork?.rpcUrl = element["rpcUrl"];
+                Global.profile.currentNetwork?.currentNode = element;
+                Provider.of<UserModel>(context, listen: false).network = Global.profile.currentNetwork;
+              }
+            });
+          }
+        }catch(e){
+          print(e);
         }
-      }catch(e){
-        print(e);
-      }
+        nodeList = result;
+      });
     }catch(e){
       print(e);
     }
+  }
+
+
+  void selectNetworkAndNode(){
+    showSelectNetworkAndNode(context,nodeList, onSelect: (value) async {
+      Provider.of<UserModel>(context, listen: false).network = value;
+      await getNodeList();
+      DappService.initDappConfig();
+      DappService.emitChainChanged("ethereum", num.parse("${value!.chainNum}"));
+      // DappService.reload();
+      Navigator.of(context).pop();
+
+
+    }, onSelectNode: (value) async {
+      setState(() {
+        Global.profile.currentNetwork?.currentNode = value;
+        Global.profile.currentNetwork?.rpcUrl = value["rpcUrl"];
+        Global.profile.currentNetwork?.currentNode = value;
+      });
+      Global.saveProfile();
+    });
   }
 
   @override

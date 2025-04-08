@@ -58,6 +58,9 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
   double? usdtPrice;
   String? searchText;
   String? searchMyText;
+  String? img;
+
+  bool loadingCoins = false;
 
   @override
   void initState() {
@@ -172,8 +175,15 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
                 ),
 
                 Container(width: double.infinity,height: 1,color: ColorStyle.lineColor,),
-
-                if (currentPage == 0 ) Container(
+                if(loadingCoins) Container(
+                  padding: EdgeInsets.only(top: 100),
+                  width: double.infinity,
+                  child: Center(child: CircularProgressIndicator(
+                    valueColor: AlwaysStoppedAnimation<Color>(Colors.black),
+                    strokeWidth: 3,
+                  ),)
+                ),
+                if (currentPage == 0 && !loadingCoins) Container(
                   child: SmartTextField(
                     onChanged: (value){
                       setState(() {
@@ -191,7 +201,7 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
                   padding: EdgeInsets.only(left: 15,right: 15),
                 ),
 
-                if (currentPage == -1 ) Container(
+                if (currentPage == -1 && !loadingCoins) Container(
                   child: SmartTextField(
                     onChanged: (value){
                       setState(() {
@@ -208,11 +218,11 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
                   margin: EdgeInsets.all(15),
                   padding: EdgeInsets.only(left: 15,right: 15),
                 ),
-                if(currentPage == -1 ) myToken(),
+                if(currentPage == -1 && !loadingCoins) myToken(),
 
-                if(currentPage == 0 ) hotToken(),
+                if(currentPage == 0 && !loadingCoins) hotToken(),
 
-                if(currentPage == 1 ) customToken(),
+                if(currentPage == 1 && !loadingCoins) customToken(),
 
               ],
             ),
@@ -291,6 +301,7 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
                     child: Image.asset("images/icon_add_network.png",color: ColorHolder.icon),
                     onTap: (){
                       List<Coin?>? list = Global.profile.getCoins();
+                      item.addTokenTime = DateTime.now().millisecondsSinceEpoch;
                       if(list != null){
                         list.add(item);
                       }else{
@@ -317,6 +328,20 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
 
 
   Widget myToken(){
+    if(myCoins.length == 0){
+      return Container(
+        width: double.infinity,
+          padding: EdgeInsets.only(top: 50),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              Image.asset('images/img_no_data.png',width: 100,height: 100,),
+              SizedBox(height: 30,),
+              Text(LanguageLocalizations.of(context).no_chain_assets,style: TextStyle(color: ColorStyle.subTextColor),)
+            ],
+          ),
+        );
+    }
     return Expanded(
         child: ListView.builder(
           itemBuilder: (context,index){
@@ -407,6 +432,8 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
 
                       coin.color = color.value;
                       List<Coin?>? list = Global.profile.coinMap?[Global.profile.currentNetwork?.chainNum.toString()];
+
+                      coin.addTokenTime = DateTime.now().millisecondsSinceEpoch;
                       if(list != null){
                         list.add(coin);
                       }else{
@@ -509,7 +536,7 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
                       coin.coin = symbol;
                       coin.usdtPrice = usdtPrice;
                       coin.decimalNum = decimal != null && decimal!.isNotEmpty ? int.parse(decimal!) : 18;
-
+                      coin.img = img;
                       Color color = Color.fromARGB(
                         255,
                         Random.secure().nextInt(200),
@@ -521,6 +548,8 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
 
 
                       List<Coin?>? list = Global.profile.coinMap?[Global.profile.currentNetwork?.chainNum.toString()];
+
+                      coin.addTokenTime = DateTime.now().millisecondsSinceEpoch;
                       if(list != null){
                         list.add(coin);
                       }else{
@@ -558,7 +587,7 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
 
   Future<void> getHotCoins() async {
     try{
-      showLoading(context);
+      // showLoading(context);
       var result = await Api(context).coinHotList(Global.profile.currentNetwork?.chainNum);
       if(result != null){
         result.forEach((element) {
@@ -568,9 +597,9 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
         });
         setState(() {});
       }
-      Navigator.of(context).pop();
+      // Navigator.of(context).pop();
     }catch(e){
-      Navigator.of(context).pop();
+      // Navigator.of(context).pop();
       // showError(context, e.toString());
     }
   }
@@ -582,6 +611,7 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
         symbol = result["symbol"];
         usdtPrice = result["usdtPrice"];
         decimal = result["decimals"].toString();
+        img = result["img"];
         symbolController.text = result["symbol"];
         decimalController.text = result["decimals"].toString();
       });
@@ -592,7 +622,10 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
 
   Future<void> getMyCoins() async {
     try{
-      showLoading(context);
+      setState(() {
+        loadingCoins = true;
+      });
+
       var result = await Api(context).coinMyList(Global.profile.currentAccount?.address,Global.profile.currentNetwork?.chainNum);
       myCoins.clear();
       myCoins.addAll(result);
@@ -614,10 +647,14 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
       });
       setState(() {
         myCoins = myCoins;
+        loadingCoins = false;
       });
-      Navigator.of(context).pop();
+      // Navigator.of(context).pop();
     }catch(e){
-      Navigator.of(context).pop();
+      setState(() {
+        loadingCoins = false;
+      });
+      // Navigator.of(context).pop();
       // showError(context, e.toString());
     }
   }

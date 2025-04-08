@@ -77,14 +77,9 @@ class _EnvelopeSendScreenState extends State<EnvelopeSendScreen> with WidgetsBin
         }
       }
     });
-    list?.forEach((element) {
-      if(element?.coinType != 1 && element?.coin == "AET"){
-        coin = element;
-      }
-    });
-    if (coin == null) {
-      coin = Global.profile.currentAccount?.getMainCoin();
-    }
+    // if (coin == null) {
+    //   coin = Global.profile.currentAccount?.getMainCoin();
+    // }
     super.initState();
   }
 
@@ -118,7 +113,7 @@ class _EnvelopeSendScreenState extends State<EnvelopeSendScreen> with WidgetsBin
                 GestureDetector(
                   child: Row(
                     children: [
-                      Text(envelopeType == 2 ? LanguageLocalizations.of(context).fortune_envelope : LanguageLocalizations.of(context).general_envelope,style: TextStyle(fontSize: 16,color: ColorStyle.orange,fontWeight: FontWeight.bold),),
+                      Text(envelopeType == 2 ? LanguageLocalizations.of(context).fortune_envelope : LanguageLocalizations.of(context).general_envelope,style: TextStyle(fontSize: 16,color: ColorStyle.orange,),),
                       Icon(Icons.keyboard_arrow_down,color: ColorStyle.orange,)
                     ],
                   ),
@@ -167,15 +162,17 @@ class _EnvelopeSendScreenState extends State<EnvelopeSendScreen> with WidgetsBin
                       Container(height: 15,),
                       Row(
                         children: [
-                          CoinIcon(coin),
+                          if(coin != null) CoinIcon(coin),
+                          if(coin == null) Icon(Icons.help_outline_rounded,color: ColorHolder.subText,size: 40,),
                           Container(width: 10,),
                           Column(
                             children: [
                               GestureDetector(
                                 child: Row(
                                   children: [
-                                    Text(coin?.coin ?? "",style: TextStyle(fontWeight: FontWeight.bold),),
-                                    Icon(Icons.keyboard_arrow_down)
+                                    if(coin != null) Text(coin?.coin ?? "",style: TextStyle(),),
+                                    if(coin == null) Text(LanguageLocalizations.of(context).please_select_coin,style: TextStyle(color: ColorHolder.subText),),
+                                    Icon(Icons.keyboard_arrow_down,color: ColorHolder.subText)
                                   ],
                                 ),
                                 onTap: () async {
@@ -187,6 +184,8 @@ class _EnvelopeSendScreenState extends State<EnvelopeSendScreen> with WidgetsBin
                                     setState(() {
                                       coin = result;
                                     });
+                                  }else{
+                                    coin = null;
                                   }
                                 },
                               ),
@@ -227,7 +226,7 @@ class _EnvelopeSendScreenState extends State<EnvelopeSendScreen> with WidgetsBin
                         children: [
                           Image.asset("images/icon_envelope.png"),
                           Container(width: 10,),
-                          Text(LanguageLocalizations.of(context).envelope_number,style: TextStyle(fontWeight: FontWeight.bold),),
+                          Text(LanguageLocalizations.of(context).envelope_number,style: TextStyle(),),
                           Expanded(
                               child: SmartTextField(
                                 hideLine: true,
@@ -258,7 +257,7 @@ class _EnvelopeSendScreenState extends State<EnvelopeSendScreen> with WidgetsBin
                     children: [
                       Row(
                         children: [
-                          Text(LanguageLocalizations.of(context).individual_amount,style: TextStyle(fontWeight: FontWeight.bold),),
+                          Text(LanguageLocalizations.of(context).individual_amount,style: TextStyle(),),
                           Expanded(
                               child: Container(),
                           ),
@@ -290,7 +289,7 @@ class _EnvelopeSendScreenState extends State<EnvelopeSendScreen> with WidgetsBin
 
                 Container(height: 15,),
                 Container(
-                  child: Text("\$${(num.parse(TextUtils.isEmpty(total) ? "0" : total!) * (coin?.usdtPrice ?? 0)).toStringAsFixed(2)}",style: TextStyle(fontWeight: FontWeight.bold,fontSize: 30),),
+                  child: Text("\$${(num.parse(TextUtils.isEmpty(total) ? "0" : total!) * (coin?.usdtPrice ?? 0)).toStringAsFixed(2)}",style: TextStyle(fontSize: 30),),
                   alignment: Alignment.center,
                 ),
                 Container(height: 15,),

@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math';
 import 'package:FlutterProject/common/dapp_service.dart';
 import 'package:FlutterProject/common/encrypt_utils.dart';
 import 'package:FlutterProject/common/func.dart';
@@ -36,6 +37,7 @@ import '../models/account.dart';
 import '../models/transfer_record.dart';
 import '../states/profile_change_notifier.dart';
 import '../widgets/push/firebase_push.dart';
+import '../widgets/switch_tab_item.dart';
 
 
 class WalletScreen extends StatefulWidget {
@@ -64,6 +66,10 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
   var nftReverse = false;
   var transferPageNum = 1;
   PopupMenu? menu;
+  bool? hideMinCoin = Global.profile.hideMinCoin;
+  bool? coinSortPrice = Global.profile.coinSortPrice;
+
+  bool isShowCreateSuccess = false;
 
 
   Map<String,List<TransferRecord>> maps = {};
@@ -98,6 +104,15 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
     });
 
 
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+
+      if(Global.profile.isFirst == true && !isShowCreateSuccess){
+        showFirstCreate();
+        Global.profile.isFirst = false;
+        Global.saveProfile();
+        isShowCreateSuccess = true;
+      }
+    });
   }
 
   @override
@@ -106,12 +121,12 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
     if(tabList.isEmpty){
       tabList.add(LanguageLocalizations.of(context).balance);
       // tabList.add("NFT");
-      tabList.add(LanguageLocalizations.of(context).turnover);
+      // tabList.add(LanguageLocalizations.of(context).turnover);
     }
     if(views.isEmpty){
       views.add(tokenView());
       // views.add(nftView());
-      views.add(turnoverView());
+      // views.add(turnoverView());
     }
     return Consumer<UserModel>(
         builder: (BuildContext? context, UserModel? user, Widget? child) {
@@ -194,10 +209,19 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                             child: Row(
                               children: [
                                 NetworkIcon(user?.network,width: 24,height: 24),
-                                // Container(width: 6,),
+                                Container(width: 6,),
                                 GestureDetector(
                                   child: Row(
                                     children: [
+                                      Container(
+                                        width: 10,
+                                        height: 10,
+                                        decoration: BoxDecoration(
+                                            color: getNodeSpeedColor(user?.network?.currentNode!= null ? user?.network?.currentNode["status"] - 1 : 3),
+                                            borderRadius: BorderRadius.circular(10),
+                                            border: Border.all(width: 1,color: ColorStyle.white)
+                                        ),
+                                      ),
                                       // Text(user?.network?.name ?? "",style: TextStyle(fontSize: 12),),
                                       Image.asset("icon_arrow_down.png".getAsset()),
                                     ],
@@ -207,57 +231,58 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                             ),
                           ),
                           onTap: (){
-                            selectNetwork();
+                            // selectNetwork();
+                            selectNetworkAndNode();
                           },
                         ),
-                        Container(width: 10,),
-                        // 节点
-                        GestureDetector(
-                          child: Container(
-                            padding: EdgeInsets.all(8),
-                            decoration: BoxDecoration(
-                              color: ColorStyle.pageBackgroundColor,
-                              borderRadius: BorderRadius.circular(50),
-                              border: Border.all(color: ColorHolder.line,width: 0.75),
-                            ),
-                            child: Row(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Container(
-                                  child: Container(
-                                    width: 10,
-                                    height: 10,
-                                    decoration: BoxDecoration(
-                                        color: getNodeSpeedColor(user?.network?.currentNode!= null ? user?.network?.currentNode["status"] - 1 : 3),
-                                        borderRadius: BorderRadius.circular(10),
-                                        border: Border.all(width: 1,color: ColorStyle.white)
-                                    ),
-                                  ),
-                                ),
-                                SizedBox(width: 5,),
-                                if(Global.profile.currentNetwork != null && Global.profile.currentNetwork!.currentNode != null) Text(Global.profile.currentNetwork!.currentNode['delayTime'].toString() + ' ms',style: TextStyle(fontSize: 12),),
-                                if(Global.profile.currentNetwork == null || Global.profile.currentNetwork!.currentNode == null) Text('-- ms',style: TextStyle(fontSize: 12),),
-                              ],
-                            ),
-                          ),
-                          onTap: () async {
-                            showSelectNode(context,nodeList,onSelect: (value){
-                              setState(() {
-                                user?.network?.currentNode = value;
-                                Global.profile.currentNetwork?.rpcUrl = value["rpcUrl"];
-                                Global.profile.currentNetwork?.currentNode = value;
-                              });
-                              getCoinsBalance();
-                              Global.saveProfile();
-                            });
-
-                            // await Navigator.of(context!).pushNamed("select_node",arguments: {"network":currentNetwork});
-                            // setState(() {
-                            //   currentNetwork = Global.profile.currentNetwork;
-                            // });
-                            // checkNetwork();
-                          },
-                        ),
+                        // Container(width: 10,),
+                        // // 节点
+                        // GestureDetector(
+                        //   child: Container(
+                        //     padding: EdgeInsets.all(8),
+                        //     decoration: BoxDecoration(
+                        //       color: ColorStyle.pageBackgroundColor,
+                        //       borderRadius: BorderRadius.circular(50),
+                        //       border: Border.all(color: ColorHolder.line,width: 0.75),
+                        //     ),
+                        //     child: Row(
+                        //       mainAxisSize: MainAxisSize.min,
+                        //       children: [
+                        //         Container(
+                        //           child: Container(
+                        //             width: 10,
+                        //             height: 10,
+                        //             decoration: BoxDecoration(
+                        //                 color: getNodeSpeedColor(user?.network?.currentNode!= null ? user?.network?.currentNode["status"] - 1 : 3),
+                        //                 borderRadius: BorderRadius.circular(10),
+                        //                 border: Border.all(width: 1,color: ColorStyle.white)
+                        //             ),
+                        //           ),
+                        //         ),
+                        //         SizedBox(width: 5,),
+                        //         if(Global.profile.currentNetwork != null && Global.profile.currentNetwork!.currentNode != null) Text(Global.profile.currentNetwork!.currentNode['delayTime'].toString() + ' ms',style: TextStyle(fontSize: 12),),
+                        //         if(Global.profile.currentNetwork == null || Global.profile.currentNetwork!.currentNode == null) Text('-- ms',style: TextStyle(fontSize: 12),),
+                        //       ],
+                        //     ),
+                        //   ),
+                        //   onTap: () async {
+                        //     showSelectNode(context,nodeList,onSelect: (value){
+                        //       setState(() {
+                        //         user?.network?.currentNode = value;
+                        //         Global.profile.currentNetwork?.rpcUrl = value["rpcUrl"];
+                        //         Global.profile.currentNetwork?.currentNode = value;
+                        //       });
+                        //       getCoinsBalance();
+                        //       Global.saveProfile();
+                        //     });
+                        //
+                        //     // await Navigator.of(context!).pushNamed("select_node",arguments: {"network":currentNetwork});
+                        //     // setState(() {
+                        //     //   currentNetwork = Global.profile.currentNetwork;
+                        //     // });
+                        //     // checkNetwork();
+                        //   },
+                        // ),
                         Container(width: 15,),
                         GestureDetector(
                           child: Image.asset("icon_scan.png".getAsset(),color: ColorHolder.icon,),
@@ -295,7 +320,7 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                                         children: [
                                           Row(
                                             children: [
-                                              Text('EVM: '+ TextUtils.simplifyAddress2(user?.account?.getAddress()),style: TextStyle(color: ColorStyle.subTextColor),),
+                                              Text(TextUtils.simplifyAddress2(user?.account?.getAddress()),style: TextStyle(color: ColorStyle.subTextColor),),
                                               Container(width: 5,),
                                               GestureDetector(
                                                 child: Image.asset("images/icon_copy.png",color: ColorHolder.subText),
@@ -325,9 +350,9 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                                       borderColor: ColorHolder.line,
                                       child: Row(
                                         children: [
-                                          Image.asset("icon_warn_circle.png".getAsset()),
+                                          Image.asset("icon_warn_circle.png".getAsset(),color: Color(0xff26A17B),),
                                           Container(width: 4,),
-                                          Text(LanguageLocalizations.of(context).wallet_manage),
+                                          Text(LanguageLocalizations.of(context).manage),
                                         ],
                                       ),
                                       onTap: (){
@@ -351,14 +376,14 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                                   topTabItem("images/icon_transfer_in.png", LanguageLocalizations.of(context).receive, () {
                                     Navigator.of(context!).pushNamed("collection_address");
                                   },color: ColorStyle.themeColor),
-                                  topTabItem("images/icon_token_quick.png", LanguageLocalizations.of(context).cross_chain, () async {
-                                    await Navigator.of(context!).pushNamed("dapp_browser",arguments: {"url":'https://dealer.orbiter.finance/'});
+                                  topTabItem("images/icon_transfer_history.png", LanguageLocalizations.of(context).bill, () async {
+                                    await Navigator.of(context!).pushNamed("transfer_account");
                                   }),
-                                  topTabItem("images/icon_token_safe.png", LanguageLocalizations.of(context).auth_check, () async {
-                                    await Navigator.of(context!).pushNamed("dapp_browser",arguments: {"url":'https://revoke.cash/'});
+                                  topTabItem("images/icon_token_quick.png", 'Haoswap', () async {
+                                    await Navigator.of(context!).pushNamed("dapp_browser",arguments: {"url":'https://haoswap.com/'});
                                   }),
-                                  topTabItem("images/icon_dapp_more.png", LanguageLocalizations.of(context).more, () async {
-                                    await Navigator.of(context!).pushNamed("dapp_browser",arguments: {"url":'https://dappso.com/'});
+                                  topTabItem("images/icon_dapp_more.png", LanguageLocalizations.of(context).node, () async {
+                                    await Navigator.of(context!).pushNamed("dapp_browser",arguments: {"url":'https://node.tokenbuff.com'});
                                   }),
 
                                 ],
@@ -428,7 +453,7 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
 
                         // if(user?.account?.showBackupMnemonic == true && user?.account?.backedUp != true)  Container(height: 1,color: ColorStyle.lineColor,),
 
-                        Container(height: 15,),
+                        // Container(height: 15,),
 
                         Row(
                           children: [
@@ -467,9 +492,9 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                                       // mainAxisSize: MainAxisSize.min,
                                       // crossAxisAlignment: CrossAxisAlignment.start,
                                       children: [
-                                        Text(e,style: TextStyle(fontSize: 16,fontWeight: tabList.indexOf(e) == tabIndex ? FontWeight.bold : FontWeight.normal,color: tabList.indexOf(e) == tabIndex ? ColorStyle.black : ColorStyle.subTextColor,),textAlign: TextAlign.left,softWrap: false),
+                                        Text(e,style: TextStyle(fontSize: 16,color: tabList.indexOf(e) == tabIndex ? ColorStyle.tbRed : ColorStyle.subTextColor,),textAlign: TextAlign.left,softWrap: false),
                                         Container(height: 10,),
-                                        Container(width: 24,height: 2,color: tabList.indexOf(e) == tabIndex ? ColorStyle.black : ColorStyle.white,)
+                                        Container(width: 24,height: 1.5,color: tabList.indexOf(e) == tabIndex ? ColorStyle.tbRed : ColorStyle.white,)
                                       ],
                                     ),
                                   ),
@@ -486,6 +511,18 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
 
                             Expanded(child: Container()),
 
+                            GestureDetector(
+                              child: Container(
+                                width: 30,
+                                height: 30,
+                                margin: EdgeInsets.only(left: 15,right: 0),
+                                alignment: Alignment.center,
+                                child: Image.asset("images/icon_sort.png",color: ColorHolder.icon,),
+                              ),
+                              onTap: () async {
+                                showCoinSort();
+                              },
+                            ),
                             GestureDetector(
                               child: Container(
                                 width: 30,
@@ -552,11 +589,17 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                 Coin? coin = coinList?[index];
                 coin?.key = GlobalKey();
                 if(coin == null) return Container();
+                if(double.parse(coin.getUSDTTotal()) < 1 && hideMinCoin == true && coin.coinType != 1){
+                  return Container();
+                }
                 return SmartButton(
                   onPressed: (){
                     Navigator.of(context).pushNamed("transfer_account_list",arguments: {"coin":coin});
                   },
                   onLongPress: (){
+                    if(coin.coinType == 1){
+                      return;
+                    }
                     showCoinMenu(coin);
                   },
                   height: 76,
@@ -572,7 +615,7 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text("${coin?.coin}",style: TextStyle(fontSize: 16,fontWeight: FontWeight.w400),),
-                            coin!.usdtPrice != null ? Text("\$${ (double.parse(coin!.usdtPrice.toString()) > 0 ? double.parse(coin!.usdtPrice.toString()).toStringAsFixed(2) : coin?.usdtPrice) ?? 0}",style: TextStyle(fontSize: 14,color: ColorStyle.subTextColor),) :
+                            coin!.usdtPrice != null ? Text("\$${ (double.parse(coin!.usdtPrice.toString()) > 0 ? formatPrice(double.parse(coin!.usdtPrice.toString())) : coin?.usdtPrice) ?? 0}",style: TextStyle(fontSize: 14,color: ColorStyle.subTextColor),) :
                             Text("\$0.00",style: TextStyle(fontSize: 14,color: ColorStyle.subTextColor),),
                           ],
                           mainAxisSize: MainAxisSize.max,
@@ -811,18 +854,18 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                               Stack(
                                 children: [
                                   Container(
-                                    child: Image.asset(item?.type == "in" ?  "images/icon_transfer_in.png" : "images/icon_transfer_out.png",color: ColorHolder.icon,),
-                                    padding: EdgeInsets.all(6),
+                                    child: Image.asset(item?.type == "in" ?  "images/icon_transfer_in.png" : "images/icon_transfer_out.png",),
+                                    // padding: EdgeInsets.all(6),
                                     decoration: BoxDecoration(
                                         border: Border.all(color: ColorHolder.line,width: Constant.lineHeight),
                                         borderRadius: BorderRadius.circular(50)
                                     ),
                                   ),
-                                  Positioned(
-                                    right: 0,
-                                    bottom: 0,
-                                    child: CoinIcon(item?.coinObj,width: 14,height: 14,coinName: item!.coin.toString()),
-                                  ),
+                                  // Positioned(
+                                  //   right: 0,
+                                  //   bottom: 0,
+                                  //   child: CoinIcon(item?.coinObj,width: 14,height: 14,coinName: item!.coin.toString()),
+                                  // ),
                                 ],
                               ),
                               Container(width: 10,),
@@ -888,13 +931,13 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Container(
-                padding: EdgeInsets.all(15),
+                // padding: EdgeInsets.all(15),
                 decoration: BoxDecoration(
-                    border: Border.all(width: 1,color: ColorStyle.lineColor),
-                    color: Colors.transparent,
-                    borderRadius: BorderRadius.circular(50)
+                  border: Border.all(width: 1,color: ColorStyle.lineColor),
+                  color: Colors.transparent,
+                  borderRadius: BorderRadius.circular(50)
                 ),
-                child: Image.asset(image,color: ColorHolder.icon,),
+                child: Image.asset(image),
               ),
               Container(height: 6,),
               Text(title,style: TextStyle(fontSize: 12),),
@@ -927,6 +970,25 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
       transferPageNum = 1;
       getTransactionList();
       await getCoins();
+    });
+  }
+
+  void selectNetworkAndNode(){
+    showSelectNetworkAndNode(context,nodeList, onSelect: (value) async {
+      Provider.of<UserModel>(context, listen: false).network = value;
+      Global.saveProfile();
+      await getNodeList();
+      DappService.reload();
+      getTransactionList();
+      await getCoins();
+    }, onSelectNode: (value) async {
+      setState(() {
+        Provider.of<UserModel>(context, listen: false).network?.currentNode = value;
+        Global.profile.currentNetwork?.rpcUrl = value["rpcUrl"];
+        Global.profile.currentNetwork?.currentNode = value;
+      });
+      getCoinsBalance();
+      Global.saveProfile();
     });
   }
 
@@ -1026,6 +1088,38 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
         // });
         // Global.profile.coinMap?[Global.profile.currentNetwork!.chainNum!.toString()] = newList;
         // Global.saveProfile();
+
+        // arb自动加BUFF
+        if(Global.profile.currentNetwork?.chainNum.toString() == '42161'){
+          bool have = false;
+          String buffAddress = '0x404853ac2976cbe92bd0d3d73d2e9c703d09f623';
+          list.forEach((element) {
+            if(element?.contractAddress?.toLowerCase() == buffAddress.toLowerCase()){
+              have = true;
+            }
+          });
+          if(!have){
+            Coin coin = Coin();
+            coin.contractAddress = buffAddress;
+            coin.coin = 'BUFF';
+            coin.usdtPrice = 0;
+            coin.decimalNum = 18;
+            coin.img = 'https://app.tokenbuff.com/images/tf1.png';
+            Color color = Color.fromARGB(
+              255,
+              Random.secure().nextInt(200),
+              Random.secure().nextInt(200),
+              Random.secure().nextInt(200),
+            );
+            // https://app.tokenbuff.com/images/tf2.png
+            coin.color = color.value;
+
+            list.add(coin);
+            Global.profile.coinMap?[Global.profile.currentNetwork!.chainNum!.toString()] = list;
+          }
+        }
+
+
         setState(() {
           coinList = list;
           views[0] = tokenView();
@@ -1044,16 +1138,34 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
     var tempBalance = 0.0;
     var tempCount = 0;
     tokenReverse = false;
-    try{
-      coinList?.sort((a, b) {
-        if(a?.coinType == 1){
-          return -1;
-        }
-        return (b!.getUsdtPrice()*double.parse(b.balance.toString())).compareTo(a!.getUsdtPrice()*double.parse(a.balance.toString()));
-      });
-    }catch(e){
-      print(e);
+
+    // 默认按价值排序
+
+    if(coinSortPrice == true){
+      try{
+        coinList?.sort((a, b) {
+          if(a?.coinType == 1){
+            return -1;
+          }
+          return (b!.getUsdtPrice()*double.parse(b.balance.toString())).compareTo(a!.getUsdtPrice()*double.parse(a.balance.toString()));
+        });
+      }catch(e){
+        print(e);
+      }
+    }else{
+      // 按添加时间排序
+      try{
+        coinList?.sort((a, b) {
+          if(a?.coinType == 1){
+            return -1;
+          }
+          return (a?.addTokenTime ?? 0).compareTo(b?.addTokenTime ?? 0);
+        });
+      }catch(e){
+        print(e);
+      }
     }
+
     if(coinList == null || coinList?.length == 0){
       Global.profile.currentAccount?.balance = Decimal.parse(tempBalance.toString()).toString();
       if (mounted) {
@@ -1325,6 +1437,253 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
     menu?.show(widgetKey: coin?.key);
   }
 
+  void showCoinSort(){
+    showModalBottomSheet(
+        backgroundColor: ColorStyle.pageBackgroundColor,
+        isScrollControlled: true,
+        builder: (BuildContext context) {
+          return StatefulBuilder(builder: (context,state){
+            return AnimatedPadding(
+              padding: MediaQuery.of(context).viewInsets,
+              duration: const Duration(milliseconds: 80),
+              child: ClipRRect(
+                borderRadius: BorderRadius.only(topRight: Radius.circular(Constant.buttonRadius),topLeft: Radius.circular(Constant.buttonRadius)),
+                child: Container(
+                  width: double.infinity,
+                  color: ColorStyle.pageBackgroundColor,
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Container(
+                        width: double.infinity,
+                        padding: EdgeInsets.all(15),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(LanguageLocalizations.of(context).sort_rank,style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),),
+                            SizedBox(height: 15,),
+                            Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                              children: [
+                                Text(LanguageLocalizations.of(context).hide_min_coin,style: TextStyle(fontSize: 16),),
+                                Transform.scale(
+                                  scale: 0.8,
+                                  child: Switch(
+                                    inactiveTrackColor: Colors.white,
+                                    activeColor: ColorStyle.tbRed,
+                                    inactiveThumbColor: ColorStyle.black,
+                                    value: hideMinCoin ?? false,
+                                    onChanged: (value){
+                                      state(() {
+                                        hideMinCoin = value;
+
+                                        views[0] = tokenView();
+                                      });
+                                      Global.profile.hideMinCoin = value;
+                                      Global.saveProfile();
+                                      Navigator.of(context).pop();
+                                    }
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ],
+                        ),
+                      ),
+                      Container(height: 1,color: ColorStyle.lineColor,),
+                      Container(
+                        width: double.infinity,
+                        padding: EdgeInsets.all(15),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(LanguageLocalizations.of(context).sort,style: TextStyle(fontSize: 14,color: ColorHolder.subText),),
+                            SizedBox(height: 10,),
+                            GestureDetector(
+                              child: Container(
+                                color: Colors.transparent,
+                                padding: EdgeInsets.only(top: 10,bottom: 10),
+                                child: Column(
+                                  children: [
+                                    Row(
+                                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                      children: [
+                                        Text(LanguageLocalizations.of(context).price_high_low),
+                                        if(coinSortPrice == true) Container(
+                                          child: Icon(Icons.done_rounded,color: ColorStyle.tbRed,size: 18,),
+                                        )
+                                      ],
+                                    )
+                                  ],
+                                ),
+                              ),
+                              onTap: (){
+                                state((){
+                                  coinSortPrice = true;
+                                });
+                                Global.profile.coinSortPrice = true;
+                                Global.saveProfile();
+
+                                getCoins();
+                                Navigator.of(context).pop();
+                              },
+                            ),
+                            GestureDetector(
+                              child: Container(
+                                color: Colors.transparent,
+                                padding: EdgeInsets.only(top: 10,bottom: 10),
+                                child: Column(
+                                  children: [
+                                    Row(
+                                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                      children: [
+                                        Text(LanguageLocalizations.of(context).sort_time),
+                                        if(coinSortPrice == false) Container(
+                                          child: Icon(Icons.done_rounded,color: ColorStyle.tbRed,size: 18,),
+                                        )
+                                      ],
+                                    )
+                                  ],
+                                ),
+                              ),
+                              onTap: (){
+
+                                state((){
+                                  coinSortPrice = false;
+                                });
+                                Global.profile.coinSortPrice = false;
+                                Global.saveProfile();
+
+                                getCoins();
+                                Navigator.of(context).pop();
+                              },
+                            ),
+                          ],
+                        ),
+                      ),
+                      SizedBox(height: 35,)
+                      // Container(height: 1,color: ColorStyle.lineColor,),
+                      // GestureDetector(
+                      //   child: Container(
+                      //     width: double.infinity,
+                      //     padding: EdgeInsets.only(bottom: 35,top: 15),
+                      //     child: Text("关闭",style: TextStyle(fontSize: 16,fontWeight: FontWeight.bold),textAlign: TextAlign.center,),
+                      //   ),
+                      //   onTap: (){
+                      //     Navigator.of(context).pop();
+                      //   },
+                      // ),
+                    ],
+                  )
+                ),
+              ),
+            );
+          });
+        }, context: context!);
+  }
+
+  String formatPrice(double? price) {
+    // 处理null值
+    if (price == null) {
+      return '0';
+    }
+
+    // 处理非数字值（如double.infinity, double.nan）
+    if (price.isNaN || price.isInfinite) {
+      return '0';
+    }
+
+    // 处理负数（按绝对值处理，然后添加负号）
+    bool isNegative = price < 0;
+    price = price.abs();
+
+    String formatted;
+    if (price >= 10) {
+      formatted = price.toStringAsFixed(2); // 大于10保留两位
+    } else if (price >= 1) {
+      formatted = price.toStringAsFixed(2); // 1-10保留两位
+    } else if (price >= 0.1) {
+      formatted = price.toStringAsFixed(3); // 0.1-1保留三位
+    } else if (price >= 0.01) {
+      formatted = price.toStringAsFixed(4); // 0.01-0.1保留四位
+    } else if (price >= 0.001) {
+      formatted = price.toStringAsFixed(5); // 0.001-0.01保留五位
+    } else {
+      formatted = price.toStringAsFixed(6); // 小于0.001保留六位
+    }
+
+    // 去除小数点后多余的0
+    formatted = formatted.replaceAll(RegExp(r'0+$'), '');
+    formatted = formatted.replaceAll(RegExp(r'\.$'), '');
+
+    // 恢复负号
+    if (isNegative) {
+      formatted = '-$formatted';
+    }
+
+    return formatted.isEmpty ? '0' : formatted;
+  }
+
+
+  void showFirstCreate(){
+    showModalBottomSheet(
+        context: context,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.vertical(
+            top: Radius.circular(20), // 设置顶部圆角半径
+          ),
+        ),
+        isScrollControlled: true,
+        builder: (BuildContext context)
+        {
+          return Container(
+            // height: 200,
+            padding: EdgeInsets.all(15),
+            child: Wrap(
+              children: [
+                Column(
+                  children: [
+                    SizedBox(height: 20,),
+                    Container(
+                      child: Image.asset("images/create_success.png",width: 60,height: 60,),
+                    ),
+                    SizedBox(height: 20,),
+                    if(Global.profile.firstCreateType != '0') Text(LanguageLocalizations.of(context).wallet_import_success,style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold,color: Color(0xff1D2129)),),
+                    if(Global.profile.firstCreateType == '0') Text(LanguageLocalizations.of(context).wallet_create_success,style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold,color: Color(0xff1D2129)),),
+                    SizedBox(height: 4,),
+                    Text(LanguageLocalizations.of(context).can_query_web3,style: TextStyle(fontSize: 14,color: Color(0xff86909C))),
+                    SizedBox(height: 30,),
+                    Container(
+                      width: double.infinity,
+                      height: 60,
+                      decoration: BoxDecoration(
+                          gradient: LinearGradient(
+                            colors: ColorStyle.buttonBackgroundColors,
+                            begin: Alignment.topLeft,
+                            end: Alignment.bottomRight,
+                          ),
+                          borderRadius: BorderRadius.circular(50)
+                      ),
+                      child: OutlinedButton(
+                        onPressed: () {
+                          Navigator.pop(context);
+                        },
+                        style: ButtonStyle(
+                          padding: MaterialStateProperty.all(EdgeInsets.all(10)),
+                          side: MaterialStateProperty.all(const BorderSide(color: ColorStyle.transparent)),
+                          shape: MaterialStateProperty.all(RoundedRectangleBorder(borderRadius: BorderRadius.circular(100))),
+                        ),
+                        child: Text(LanguageLocalizations.of(context).query_web3,style: TextStyle(fontSize: 17,color: Color(0xffffffff),fontWeight: FontWeight.bold),),
+                      ),
+                    ),
+                    SizedBox(height: 30,),
+                  ],
+                )
+              ],
+            ),
+          );
+        });
+  }
 
 
   @override

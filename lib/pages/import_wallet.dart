@@ -161,7 +161,7 @@ class _ImportWalletScreenState extends State<ImportWalletScreen> with WidgetsBin
                                   child: Text(e ?? "",style: TextStyle(fontSize: 14),),
                                   shaderCallback: (Rect bounds) {
                                     return LinearGradient(
-                                      colors: tabList.indexOf(e) == tabIndex ? ColorStyle.buttonBackgroundColors : [ColorHolder.text,ColorHolder.text],
+                                      colors:  [ColorHolder.text,ColorHolder.text],
                                       begin: Alignment.centerLeft,
                                       end: Alignment.centerRight,
                                     ).createShader(bounds);

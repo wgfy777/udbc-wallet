@@ -472,7 +472,17 @@ class _ChatScreenState extends State with RouteAware, WidgetsBindingObserver,Aut
                   child: Container(color: ColorStyle.white.withAlpha(100),),
                 ),
                 if(user?.account?.type == "1"|| user?.network?.isSupportChat() == false) Align(
-                  child: Text(LanguageLocalizations.of(context).cannot_access),
+                  child: Align(
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      children: [
+                        Image.asset("images/img_cant.png",width: 50,height: 50,),
+                        SizedBox(height: 20,),
+                        Text(LanguageLocalizations.of(context).observe_cant_use_chat)
+                      ],
+                    ),
+                  ),
                 )
               ],
             ),

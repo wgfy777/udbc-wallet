@@ -840,8 +840,9 @@ void startTransaction (BuildContext context,Coin? coin,String? address,String? a
               Container(width: 15,),
               Row(
                 children: [
-                  Text("${simplifyTokenAmount(fee)} ${coin?.coin}",style: TextStyle(fontSize: 14),),
-                  Text(" ≈\$${coin?.toUSDT("${fee}")}",style: TextStyle(fontSize: 14,color: ColorHolder.subText),),
+                  Text("${simplifyTokenAmount(fee)} ${Global.profile.coinMap![Global.profile.currentNetwork!.chainNum!.toString()]![0]!.coin.toString()}",style: TextStyle(fontSize: 14),),
+                  // Text(" ≈\$${coin?.toUSDT("${fee}")}",style: TextStyle(fontSize: 14,color: ColorHolder.subText),),
+                  Text(" ≈\$${(Global.profile.coinMap![Global.profile.currentNetwork!.chainNum!.toString()]![0]!.usdtPrice! * double.parse(fee)).toStringAsFixed(2)}",style: TextStyle(fontSize: 14,color: ColorHolder.subText),),
                 ],
               )
             ],

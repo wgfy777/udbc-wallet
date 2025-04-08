@@ -43,6 +43,8 @@ class ColorStyle {
   static const Color textBlue = Color(0xff004182);
   static const Color tbRed = Color(0xffEF4368);
   static const Color upBlue = Color(0xff0F62FE);
+  static const Color purple = Color(0xffA55FEC);
+  static const Color networkChoose = Color(0xffF0F0F0);
   static Color mainTextColor = ColorHolder.text;
   static Color subTextColor = ColorHolder.subText;
   static const Color cardColor = Color(0xFF2F2349);
@@ -62,7 +64,7 @@ class ColorStyle {
   static Color themeDarkColor = ColorHolder.themeDark;
   static Color submitButtonColor = ColorHolder.buttonTheme;
   static Color submitButtonDisableColor = ColorHolder.themeLight;
-  static const List<Color> buttonBackgroundColors = [Color(0xffEF4368),Color(0xffEF4368)];
+  static const List<Color> buttonBackgroundColors = [Color(0xffF4478C),Color(0xff8337F5)];
   static const List<Color> cardBackgroundColors = [Color(0xffEF4368),Color(0xffEF4368)];
 
 

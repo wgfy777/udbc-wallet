@@ -101,9 +101,9 @@ class _LoginScreenState extends State<LoginScreen> with WidgetsBindingObserver {
 
                         Image.asset("images/image_guide.png"),
                         Container(height: 20,),
-                        Text(LanguageLocalizations.of(context).web3_only_enter,style: TextStyle(fontSize: 26,fontWeight: FontWeight.bold,fontFamily: "MiSansRegular"),textAlign: TextAlign.center,),
+                        Text('TOKENBUFF',style: TextStyle(fontSize: 26,fontWeight: FontWeight.w800,fontFamily: "MiSansRegular"),textAlign: TextAlign.center,),
                         Container(height: 4,),
-                        Text(LanguageLocalizations.of(context).wallet_transaction_nft,style: TextStyle(color: ColorHolder.subText,fontSize: 14),textAlign: TextAlign.center,),
+                        Text(LanguageLocalizations.of(context).one_web3_app,style: TextStyle(color: ColorHolder.subText,fontSize: 14),textAlign: TextAlign.center,),
                         Container(height: 10,),
 
                       ],

@@ -327,7 +327,7 @@ class _ChatRightViewState extends State<ChatRightView> {
 
                                   Text(substringText(FileUtils.getName(message.path),length: 12) ?? "",maxLines: 1,overflow: TextOverflow.ellipsis,style: TextStyle(fontWeight: FontWeight.bold,color: ColorHolder.textWhite),),
                                   Container(height: 10,),
-                                  Text(message.length == null ? getSizeString(bytes: 0) : getSizeString(bytes: message.length!),style: Constant.subText,),
+                                  Text(message.length == null ? getSizeString(bytes: 0) : getSizeString(bytes: message.length!),style: Constant.subWhiteText,),
 
                                 ],
                               )

@@ -229,7 +229,7 @@ class _CreateWalletScreenState extends State<CreateWalletScreen> with WidgetsBin
                                 TextSpan(text: "《",style: TextStyle(color: ColorHolder.subText)),
                                 TextSpan(
                                     text: LanguageLocalizations.of(context).user_agreement,
-                                    style: TextStyle(color: ColorHolder.text),
+                                    style: TextStyle(color: ColorHolder.blue),
                                     recognizer: TapGestureRecognizer()..onTap = (){
                                       Global.toUserAgreement(context);
                                     }

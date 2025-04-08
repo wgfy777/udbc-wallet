@@ -27,8 +27,10 @@ import 'package:provider/provider.dart';
 import 'package:sprintf/sprintf.dart';
 import 'package:uuid/uuid.dart';
 
+import '../common/dapp_service.dart';
 import '../common/db_manager.dart';
 import '../common/style/common_style.dart';
+import '../common/style/style_holder.dart';
 import '../common/websocket_manager.dart';
 import '../models/coin.dart';
 import '../models/message.dart';
@@ -59,6 +61,7 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
   List<Network?>? networkList = Global.profile.networkList;
   List<Coin?>? coinList = [];
   Network? selectedNetwork;
+  List<dynamic> nodeList = [];
 
   @override
   void initState() {
@@ -76,6 +79,7 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
         getMainCoin(element!);
       });
     }
+    getNodeList();
 
     super.initState();
   }
@@ -95,7 +99,44 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
         appBar: Appbar(
           title: LanguageLocalizations.of(context).select_currency,
           actions: [
-
+            GestureDetector(
+              child: Container(
+                padding: EdgeInsets.all(5),
+                height: 35,
+                decoration: BoxDecoration(
+                  color: ColorStyle.pageBackgroundColor,
+                  borderRadius: BorderRadius.circular(50),
+                  border: Border.all(color: ColorHolder.line,width: 0.75),
+                ),
+                child: Row(
+                  children: [
+                    NetworkIcon(Global.profile.currentNetwork,width: 24,height: 24),
+                    Container(width: 6,),
+                    GestureDetector(
+                      child: Row(
+                        children: [
+                          Container(
+                            width: 10,
+                            height: 10,
+                            decoration: BoxDecoration(
+                                color: getNodeSpeedColor(Global.profile.currentNetwork?.currentNode!= null ? Global.profile.currentNetwork?.currentNode["status"] - 1 : 3),
+                                borderRadius: BorderRadius.circular(10),
+                                border: Border.all(width: 1,color: ColorStyle.white)
+                            ),
+                          ),
+                          // Text(user?.network?.name ?? "",style: TextStyle(fontSize: 12),),
+                          Image.asset("icon_arrow_down.png".getAsset()),
+                        ],
+                      ),
+                    )
+                  ],
+                ),
+              ),
+              onTap: (){
+                selectNetworkAndNode();
+              },
+            ),
+            SizedBox(width: 15,),
           ]
         ).init(context),
         body: GestureDetector(
@@ -106,39 +147,39 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
           child: Container(
             child: Column(
               children: [
-                SingleChildScrollView(
-                  scrollDirection: Axis.horizontal,
-                  child: Row(
-                    children: networkList!.map((e) {
-                      return GestureDetector(
-                        onTap: (){
-                          setState(() {
-                            selectedNetwork = e;
-                            coinList = Global.profile.coinMap?[selectedNetwork?.chainNum?.toString()];
-                          });
-                        },
-                        child: Container(
-                          child: Row(
-                            children: [
-                              NetworkIcon(e,width: 20,height: 20),
-                              Container(width: 8,height: 1,),
-                              Text(e?.name ?? ""),
-                            ],
-                          ),
-                          padding: EdgeInsets.all(8),
-                          margin: EdgeInsets.only(left: networkList!.indexOf(e) == 0 ? 15 : 5,right: networkList!.indexOf(e) == networkList!.length - 1 ? 15 : 0),
-                          decoration: BoxDecoration(
-                              borderRadius: BorderRadius.circular(50),
-                              border: Border.all(color: selectedNetwork == e ? ColorStyle.themeLightColor : ColorStyle.lineColor,)
-                          ),
-                        ),
-                      );
-                    }).toList(),
-                  ),
-                ),
-                Container(height: 10,),
-                Container(width: double.infinity,height: 1,color: ColorStyle.lineColor,),
-                Expanded(child: ListView.builder(
+                // SingleChildScrollView(
+                //   scrollDirection: Axis.horizontal,
+                //   child: Row(
+                //     children: networkList!.map((e) {
+                //       return GestureDetector(
+                //         onTap: (){
+                //           setState(() {
+                //             selectedNetwork = e;
+                //             coinList = Global.profile.coinMap?[selectedNetwork?.chainNum?.toString()];
+                //           });
+                //         },
+                //         child: Container(
+                //           child: Row(
+                //             children: [
+                //               NetworkIcon(e,width: 20,height: 20),
+                //               Container(width: 8,height: 1,),
+                //               Text(e?.name ?? ""),
+                //             ],
+                //           ),
+                //           padding: EdgeInsets.all(8),
+                //           margin: EdgeInsets.only(left: networkList!.indexOf(e) == 0 ? 15 : 5,right: networkList!.indexOf(e) == networkList!.length - 1 ? 15 : 0),
+                //           decoration: BoxDecoration(
+                //               borderRadius: BorderRadius.circular(50),
+                //               border: Border.all(color: selectedNetwork == e ? ColorStyle.themeLightColor : ColorStyle.lineColor,)
+                //           ),
+                //         ),
+                //       );
+                //     }).toList(),
+                //   ),
+                // ),
+                // Container(height: 10,),
+                // Container(width: double.infinity,height: 1,color: ColorStyle.lineColor,),
+                if(coinList!.length > 0) Expanded(child: ListView.builder(
                     itemCount: coinList?.length ?? 0,
                     itemBuilder: (c,i){
                       Coin? coin = coinList?[i];
@@ -194,7 +235,7 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
                           padding: EdgeInsets.only(top: 15,bottom: 15,right: 15),
                           margin: EdgeInsets.only(left: 15),
                           decoration: BoxDecoration(
-                              border: Border(bottom: BorderSide(color: ColorStyle.lineColor,width: 1))
+                              // border: Border(bottom: BorderSide(color: ColorStyle.lineColor,width: 1))
                           ),
                           child: Row(
                             children: [
@@ -205,7 +246,9 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
                                     crossAxisAlignment: CrossAxisAlignment.start,
                                     children: [
                                       Text(coin?.coin ?? "",style: TextStyle(fontSize: 16,fontWeight: FontWeight.normal),),
-                                      Text(TextUtils.simplifyAddress(coin?.contractAddress ?? ""),style: TextStyle(color: ColorStyle.subTextColor),),
+                                      coin!.usdtPrice != null ? Text("\$${ (double.parse(coin!.usdtPrice.toString()) > 0 ? formatPrice(double.parse(coin!.usdtPrice.toString())) : coin?.usdtPrice) ?? 0}",style: TextStyle(fontSize: 14,color: ColorStyle.subTextColor),) :
+                                      Text("\$0.00",style: TextStyle(fontSize: 14,color: ColorStyle.subTextColor),),
+                                      // Text(TextUtils.simplifyAddress(coin?.contractAddress ?? ""),style: TextStyle(color: ColorStyle.subTextColor),),
                                     ],
                                   )
                               ),
@@ -222,7 +265,20 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
                         ),
                       );
                     }
-                ))
+                )),
+                if(coinList!.length == 1)Container(
+                    child: Column(
+                      children: [
+                        Container(
+                          padding: EdgeInsets.only(top: 0),
+                          child: Image.asset('images/img_no_data.png',width: 100,height: 100,),
+                        ),
+                        SizedBox(height: 30,),
+                        Text(LanguageLocalizations.of(context).now_network_no_coin,style: TextStyle(color: ColorStyle.subTextColor),)
+                      ],
+                  ),
+                ),
+                Expanded(child: Container(),)
               ],
             ),
           ),
@@ -265,6 +321,68 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
     }
   }
 
+  void selectNetworkAndNode(){
+    showSelectNetworkAndNode(context,nodeList, onSelect: (value) async {
+      Provider.of<UserModel>(context, listen: false).network = value;
+      Global.saveProfile();
+      await getNodeList();
+      DappService.reload();
+      setState(() {
+        selectedNetwork = Global.profile.currentNetwork;
+        coinList = Global.profile.coinMap?[Global.profile.currentNetwork!.chainNum!.toString()];
+      });
+
+    }, onSelectNode: (value) async {
+      setState(() {
+        Provider.of<UserModel>(context, listen: false).network?.currentNode = value;
+        Global.profile.currentNetwork?.rpcUrl = value["rpcUrl"];
+        Global.profile.currentNetwork?.currentNode = value;
+      });
+      Global.saveProfile();
+    });
+  }
+
+  String formatPrice(double? price) {
+    // 处理null值
+    if (price == null) {
+      return '0';
+    }
+
+    // 处理非数字值（如double.infinity, double.nan）
+    if (price.isNaN || price.isInfinite) {
+      return '0';
+    }
+
+    // 处理负数（按绝对值处理，然后添加负号）
+    bool isNegative = price < 0;
+    price = price.abs();
+
+    String formatted;
+    if (price >= 10) {
+      formatted = price.toStringAsFixed(2); // 大于10保留两位
+    } else if (price >= 1) {
+      formatted = price.toStringAsFixed(2); // 1-10保留两位
+    } else if (price >= 0.1) {
+      formatted = price.toStringAsFixed(3); // 0.1-1保留三位
+    } else if (price >= 0.01) {
+      formatted = price.toStringAsFixed(4); // 0.01-0.1保留四位
+    } else if (price >= 0.001) {
+      formatted = price.toStringAsFixed(5); // 0.001-0.01保留五位
+    } else {
+      formatted = price.toStringAsFixed(6); // 小于0.001保留六位
+    }
+
+    // 去除小数点后多余的0
+    formatted = formatted.replaceAll(RegExp(r'0+$'), '');
+    formatted = formatted.replaceAll(RegExp(r'\.$'), '');
+
+    // 恢复负号
+    if (isNegative) {
+      formatted = '-$formatted';
+    }
+
+    return formatted.isEmpty ? '0' : formatted;
+  }
 
   Future<void> getNodeList() async {
     try{
@@ -278,6 +396,7 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
       }catch(e){
         print(e);
       }
+      nodeList = result;
     }catch(e){
       print(e);
     }

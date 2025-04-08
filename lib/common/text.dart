@@ -31,6 +31,12 @@ class TextUtils{
     return "${address.substring(0,6)}...${address.substring(address.length - 6,address.length)}";
   }
 
+  static String simplifyAddress3(String? address) {
+    if(address == null)return "";
+    if(address.trim().isEmpty)return "";
+    return "${address.substring(0,4)}...${address.substring(address.length - 6,address.length)}";
+  }
+
   static List<int> hexStringToByteArray(String hexString) {
     // 去除可能包含的前缀 "0x"
     if (hexString.startsWith('0x')) {
@@ -50,6 +56,48 @@ class TextUtils{
     }
 
     return byteArray;
+  }
+
+  String formatPrice(double? price) {
+    // 处理null值
+    if (price == null) {
+      return '0';
+    }
+
+    // 处理非数字值（如double.infinity, double.nan）
+    if (price.isNaN || price.isInfinite) {
+      return '0';
+    }
+
+    // 处理负数（按绝对值处理，然后添加负号）
+    bool isNegative = price < 0;
+    price = price.abs();
+
+    String formatted;
+    if (price >= 10) {
+      formatted = price.toStringAsFixed(2); // 大于10保留两位
+    } else if (price >= 1) {
+      formatted = price.toStringAsFixed(2); // 1-10保留两位
+    } else if (price >= 0.1) {
+      formatted = price.toStringAsFixed(3); // 0.1-1保留三位
+    } else if (price >= 0.01) {
+      formatted = price.toStringAsFixed(4); // 0.01-0.1保留四位
+    } else if (price >= 0.001) {
+      formatted = price.toStringAsFixed(5); // 0.001-0.01保留五位
+    } else {
+      formatted = price.toStringAsFixed(6); // 小于0.001保留六位
+    }
+
+    // 去除小数点后多余的0
+    formatted = formatted.replaceAll(RegExp(r'0+$'), '');
+    formatted = formatted.replaceAll(RegExp(r'\.$'), '');
+
+    // 恢复负号
+    if (isNegative) {
+      formatted = '-$formatted';
+    }
+
+    return formatted.isEmpty ? '0' : formatted;
   }
 
   static List<int> hexToBytes(String hexString) {

@@ -215,6 +215,43 @@ class _CreateMnemonicScreenState extends State<CreateMnemonicScreen> with Widget
 
 
   void createAccount() async {
+    // showLoading(context);
+    // var privateKey = Web3Wallet.createPrivateKey(mnemonic);
+    // Account account = Account();
+    // var address =  Web3Wallet.createPublicAddress(privateKey,name: widget.arguments!["name"],avatar: account.getAvatar());
+    // if(address == null){
+    //   showError(context, LanguageLocalizations.of(context).private_key_illegal);
+    //   return;
+    // }
+    // try{
+    //   Api().addAddress(address,widget.arguments!["name"],account.getAvatar());
+    // }catch(e){
+    //
+    // }
+    // account.mnemonic = mnemonic;
+    // account.privateKey = privateKey;
+    // account.address = address;
+    // account.name = widget.arguments!["name"];
+    // if(!TextUtils.isEmpty(widget.arguments!["password"])){
+    //   Global.profile.password = widget.arguments!["password"];
+    //   account.password = Global.profile.password;
+    // }
+    // if(widget.arguments!["useBiometrics"] != null){
+    //   Global.profile.useBiometrics = widget.arguments!["useBiometrics"];
+    // }
+    // account.encodeInfo();
+    // if(Global.profile.currentAccount == null){
+    //   Global.profile.currentAccount = account;
+    // }
+    // // Global.saveProfile();
+    // Navigator.of(context).pop();
+    // // Navigator.of(context).pushNamed("create_wallet_success");
+    //
+    // Global.profile.isFirst = true;
+    // Global.profile.firstCreateType = '0';
+    // Global.saveProfile();
+    // Navigator.of(context).pushNamedAndRemoveUntil("home", ModalRoute.withName('/'));
+
     showLoading(context);
     var privateKey = Web3Wallet.createPrivateKey(mnemonic);
     Account account = Account();
@@ -243,9 +280,16 @@ class _CreateMnemonicScreenState extends State<CreateMnemonicScreen> with Widget
     if(Global.profile.currentAccount == null){
       Global.profile.currentAccount = account;
     }
-    Global.saveProfile();
+    // Global.saveProfile();
     Navigator.of(context).pop();
-    Navigator.of(context).pushNamed("create_wallet_success");
+    // Navigator.of(context).pushNamed("create_wallet_success");
+
+    Global.profile.isFirst = true;
+    Global.profile.firstCreateType = '0';
+    // Global.saveProfile();
+    Navigator.of(context).pushNamedAndRemoveUntil("home", ModalRoute.withName('/'));
+
+
   }
 
 }

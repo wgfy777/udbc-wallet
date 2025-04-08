@@ -86,7 +86,8 @@ Coin _$FromJson(Map<String, dynamic> json) {
     ..usdtPrice = json["usdtPrice"] as double?
     ..usable = json["usable"] as bool?
     ..color = json["color"] as int?
-    ..networkColor = json["networkColor"] as int?;
+    ..networkColor = json["networkColor"] as int?
+    ..addTokenTime = json["addTokenTime"] as int?;
 }
 
 Map<String, dynamic> _$ToJson(Coin instance) => <String, dynamic>{
@@ -104,6 +105,7 @@ Map<String, dynamic> _$ToJson(Coin instance) => <String, dynamic>{
   'color': instance.color,
   'networkColor': instance.networkColor,
   'maxLimit': instance.maxLimit,
+  'addTokenTime': instance.addTokenTime,
 };
 
 @JsonSerializable()
@@ -124,6 +126,7 @@ class Coin extends Object {
   bool? usable;
   int? color;
   int? networkColor;
+  int? addTokenTime = 0;
 
 
   GlobalKey key = GlobalKey();

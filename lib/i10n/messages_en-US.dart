@@ -703,8 +703,28 @@ class MessageLookup extends MessageLookupByLibrary {
     "enter_problem_description" : MessageLookupByLibrary.simpleMessage("Please enter a detailed problem description"),
     "upload_pictures" : MessageLookupByLibrary.simpleMessage("Upload pictures"),
     "limit_1_20" : MessageLookupByLibrary.simpleMessage("Title limit: 1-20 characters"),
-    "feedback_record" : MessageLookupByLibrary.simpleMessage("Feedback record")
-
-
+    "feedback_record" : MessageLookupByLibrary.simpleMessage("Feedback record"),
+    "evm_network" : MessageLookupByLibrary.simpleMessage("EVM"),
+    "bill" : MessageLookupByLibrary.simpleMessage("Bill"),
+    "mainnet" : MessageLookupByLibrary.simpleMessage("Network"),
+    "node" : MessageLookupByLibrary.simpleMessage("Node"),
+    "no_chain_assets" : MessageLookupByLibrary.simpleMessage("No on-chain assets found"),
+    "sort_rank" : MessageLookupByLibrary.simpleMessage("Filter and sort"),
+    "hide_min_coin" : MessageLookupByLibrary.simpleMessage("Hide small assets"),
+    "sort" : MessageLookupByLibrary.simpleMessage("Sort"),
+    "price_high_low" : MessageLookupByLibrary.simpleMessage("Value: High to low"),
+    "sort_time" : MessageLookupByLibrary.simpleMessage("By added time"),
+    "one_web3_app" : MessageLookupByLibrary.simpleMessage("Web3, one app is all you need"),
+    "can_query_web3" : MessageLookupByLibrary.simpleMessage("You can now explore blockchain crypto wallets"),
+    "query_web3" : MessageLookupByLibrary.simpleMessage("Start exploring"),
+    "invite_you_down" : MessageLookupByLibrary.simpleMessage("Invite you to download"),
+    "scan_up_code" : MessageLookupByLibrary.simpleMessage("Scan the QR code above"),
+    "trans_for_me" : MessageLookupByLibrary.simpleMessage("Transfer money to me"),
+    "now_network_no_coin" : MessageLookupByLibrary.simpleMessage("There are currently no tokens added to the network"),
+    "please_select_coin" : MessageLookupByLibrary.simpleMessage("Choose Token"),
+    "chat_group_meet" : MessageLookupByLibrary.simpleMessage("Start a meeting"),
+    "soon" : MessageLookupByLibrary.simpleMessage("In beta, please stay tuned"),
+    "observe_cant_use_chat" : MessageLookupByLibrary.simpleMessage("Observe that the wallet cannot access social programs"),
+    "observe_cant_use_dapp" : MessageLookupByLibrary.simpleMessage("Observe that the wallet cannot access the DApp"),
   };
 }

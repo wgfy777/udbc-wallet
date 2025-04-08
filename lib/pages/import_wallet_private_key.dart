@@ -101,8 +101,10 @@ class _ImportWalletPrivateKeyScreenState extends State<ImportWalletPrivateKeyScr
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+                Container(height: 10),
+                Container(height: 10,color: ColorStyle.lineColor,),
                 Container(
-                  margin: EdgeInsets.all(Constant.pagePadding),
+                  // margin: EdgeInsets.all(Constant.pagePadding),
                   child: Column(
                     children: [
                       TextField(
@@ -136,10 +138,10 @@ class _ImportWalletPrivateKeyScreenState extends State<ImportWalletPrivateKeyScr
                                   GestureDetector(
                                     child: Container(
                                       decoration: BoxDecoration(
-                                          color: ColorHolder.buttonWhite,
+                                          color: ColorHolder.card,
                                           borderRadius: BorderRadius.circular(50)
                                       ),
-                                      padding: EdgeInsets.fromLTRB(10, 5, 10, 5),
+                                      padding: EdgeInsets.fromLTRB(10, 8, 10, 8),
                                       child: Row(
                                         children: [
                                           Image.asset("images/icon_scan.png",color: ColorHolder.icon,width: 12,),
@@ -162,10 +164,10 @@ class _ImportWalletPrivateKeyScreenState extends State<ImportWalletPrivateKeyScr
                                   GestureDetector(
                                     child: Container(
                                       decoration: BoxDecoration(
-                                          color: ColorHolder.buttonWhite,
+                                          color: ColorHolder.card,
                                           borderRadius: BorderRadius.circular(50)
                                       ),
-                                      padding: EdgeInsets.fromLTRB(10, 5, 10, 5),
+                                      padding: EdgeInsets.fromLTRB(10, 8, 10, 8),
                                       child: Row(
                                         children: [
                                           Image.asset("images/icon_copy3.png",color: ColorHolder.icon,width: 12,),
@@ -198,7 +200,7 @@ class _ImportWalletPrivateKeyScreenState extends State<ImportWalletPrivateKeyScr
                     ],
                   ),
                   decoration: BoxDecoration(
-                      color: ColorHolder.card,
+                      color: Colors.white,
                       borderRadius: BorderRadius.circular(10),
                       border: Border.all(color: ColorStyle.transparent)
                   ),
@@ -261,7 +263,7 @@ class _ImportWalletPrivateKeyScreenState extends State<ImportWalletPrivateKeyScr
                                   TextSpan(text: "《",style: TextStyle(color: ColorHolder.subText)),
                                   TextSpan(
                                       text: LanguageLocalizations.of(context).user_agreement,
-                                      style: TextStyle(color: ColorHolder.text),
+                                      style: TextStyle(color: ColorHolder.blue),
                                       recognizer: TapGestureRecognizer()..onTap = (){
                                         Global.toUserAgreement(context);
                                       }
@@ -316,13 +318,22 @@ class _ImportWalletPrivateKeyScreenState extends State<ImportWalletPrivateKeyScr
 
     showLoading(context);
     var address;
-    if(network?.isTron() == true){
-      address = TronWallet.createPublicAddress(privateKey!,name: walletName);
-    }else if(network?.isBitcoin() == true){
-      address = BitcoinWallet.createPublicAddress(privateKey!,name: walletName);
-    }else{
-      address = Web3Wallet.createPublicAddress(privateKey!,name: walletName);
+
+    try{
+      if(network?.isTron() == true){
+        address = TronWallet.createPublicAddress(privateKey!,name: walletName);
+      }else if(network?.isBitcoin() == true){
+        address = BitcoinWallet.createPublicAddress(privateKey!,name: walletName);
+      }else{
+        address = Web3Wallet.createPublicAddress(privateKey!,name: walletName);
+      }
+    }catch(e){
+      Navigator.of(context).pop();
+      showError(context, LanguageLocalizations.of(context).private_key_illegal);
+      return;
     }
+    // 422 321 429
+
     if(address == null){
       showError(context, LanguageLocalizations.of(context).private_key_illegal);
       return;
