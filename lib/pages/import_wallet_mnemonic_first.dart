@@ -389,6 +389,7 @@ class _ImportWalletMnemonicFirstScreenState extends State<ImportWalletMnemonicFi
                         account?.getDecodePrivateKey();
                         account?.password = password;
                         account?.name = walletName;
+                        account.backedUp = true;
                         account?.encodeInfo();
                         DBManager.saveAccount(account);
                         Global.profile.currentAccount = account;

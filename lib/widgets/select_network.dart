@@ -118,11 +118,11 @@ class _EnterNumberViewState extends State<SelectNetworkView> {
                       height: 60,
                       padding: EdgeInsets.only(left: 15,right: 15),
                       decoration: BoxDecoration(
-                        gradient: LinearGradient(
-                          colors: widget.onlySelect == true ? [ColorStyle.cardBackgroundColor, ColorStyle.cardBackgroundColor] : Global.profile.currentNetwork?.rpcUrl == item?.rpcUrl ? ColorStyle.buttonBackgroundColors : [ColorStyle.cardBackgroundColor, ColorStyle.cardBackgroundColor], // 渐变颜色
-                          begin: Alignment.centerLeft, // 渐变起始位置
-                          end: Alignment.centerRight, // 渐变结束位置
-                        ),
+                        // gradient: LinearGradient(
+                        //   colors: widget.onlySelect == true ? [ColorStyle.cardBackgroundColor, ColorStyle.cardBackgroundColor] : Global.profile.currentNetwork?.rpcUrl == item?.rpcUrl ? ColorStyle.buttonBackgroundColors : [ColorStyle.cardBackgroundColor, ColorStyle.cardBackgroundColor], // 渐变颜色
+                        //   begin: Alignment.centerLeft, // 渐变起始位置
+                        //   end: Alignment.centerRight, // 渐变结束位置
+                        // ),
                       ),
                       child: Row(
                         children: [

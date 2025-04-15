@@ -726,5 +726,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "soon" : MessageLookupByLibrary.simpleMessage("内测中，敬请期待"),
     "observe_cant_use_chat" : MessageLookupByLibrary.simpleMessage("观察钱包无法访问社交程序"),
     "observe_cant_use_dapp" : MessageLookupByLibrary.simpleMessage("观察钱包无法访问DApp"),
+    "only_manage_options" : MessageLookupByLibrary.simpleMessage("仅管理员可修改"),
   };
 }

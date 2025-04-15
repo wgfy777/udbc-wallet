@@ -106,7 +106,7 @@ class _HomeScreenState extends State with RouteAware, WidgetsBindingObserver  {
         Global.engagelabNotificationMessage = null;
       }
       print(ADImgUrl);
-      getAdList();
+      // getAdList();
     });
   }
 

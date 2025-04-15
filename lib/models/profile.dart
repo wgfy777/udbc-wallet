@@ -40,6 +40,8 @@ Profile _$ProfileFromJson(Map<String, dynamic> json) {
     ..networkList = json['networkList'] == null ? null : NetworkList.fromJsonList(json['networkList']).list
     ..collectDApps = json['collectDApps'] == null ? null : DAppList.fromJsonList(json['collectDApps']).list
     ..latestDApps = json['latestDApps'] == null ? null : DAppList.fromJsonList(json['latestDApps']).list
+    ..dappBannerList = json['dappBannerList'] == null ? null : json["dappBannerList"] as List
+    ..dappCategoryList = json['dappCategoryList'] == null ? null : json["dappCategoryList"] as List
     ..isFirst = json['isFirst'] as bool?
     ..firstCreateType = json['firstCreateType'] as String?
     ..locale = json['locale'] as String?;
@@ -73,6 +75,8 @@ Map<String, dynamic> _$ProfileToJson(Profile instance) => <String, dynamic>{
   'firstCreateType': instance.firstCreateType,
   'offlineMsg': instance.offlineMsg,
   'balanceMap': instance.balanceMap,
+  'dappBannerList': instance.dappBannerList,
+  'dappCategoryList': instance.dappCategoryList,
   'changePasswordErrorTime': instance.changePasswordErrorTime,
 };
 
@@ -99,6 +103,8 @@ class Profile {
   List<Network?>? networkList;
   List<DApp?>? collectDApps;
   List<DApp?>? latestDApps;
+  List? dappBannerList;
+  List? dappCategoryList;
   Map<String,List<Coin?>?>? coinMap;
   Map<String,List<Nft?>?>? nftMap;
   dynamic balanceMap;

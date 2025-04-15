@@ -315,36 +315,38 @@ class _WalletManageScreenState extends State<WalletManageScreen>
   }
 
   void getAccountList() async {
-    accounts.clear();
-    accountMap = {};
-    List<Object?>? list = await DBManager.getConfig(DBManager.KEY_ACCOUNT);
-    list?.forEach((element) async {
-      if (element is String) {
-        // print("getAccountList $element");
-        Account account = Account.fromJson(jsonDecode(element));
-        if (!TextUtils.isEmpty(account.getAddress())) {
-          accounts.add(account);
+    try{
+      accounts.clear();
+      accountMap = {};
+      List<Object?>? list = await DBManager.getConfig(DBManager.KEY_ACCOUNT);
+      list?.forEach((element) async {
+        if (element is String) {
+          // print("getAccountList $element");
+          Account account = Account.fromJson(jsonDecode(element));
+          if (!TextUtils.isEmpty(account.getAddress())) {
+            accounts.add(account);
+          }
         }
-      }
-    });
+      });
 
-    accounts = accounts;
+      accounts = accounts;
 
-    accountMap[""] = [];
-    accounts.forEach((element) {
-      if (element.type == "1") {
-        if (accountMap[LanguageLocalizations.of(context).observer_wallet] ==
-            null) {
-          accountMap[LanguageLocalizations.of(context).observer_wallet] = [];
+      accountMap[""] = [];
+      accounts.forEach((element) {
+        if (element.type == "1") {
+          if (accountMap[LanguageLocalizations.of(context).observer_wallet] == null) {
+            accountMap[LanguageLocalizations.of(context).observer_wallet] = [];
+          }
+          accountMap[LanguageLocalizations.of(context).observer_wallet]?.add(element);
+        } else {
+          accountMap[""]?.add(element);
         }
-        accountMap[LanguageLocalizations.of(context).observer_wallet]
-            ?.add(element);
-      } else {
-        accountMap[""]?.add(element);
-      }
-    });
-    setState(() {
-      accountMap = accountMap;
-    });
+      });
+      setState(() {
+        accountMap = accountMap;
+      });
+    }catch(e){
+      print("222");
+    }
   }
 }

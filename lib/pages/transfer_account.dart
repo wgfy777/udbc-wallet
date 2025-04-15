@@ -48,6 +48,7 @@ class _TransferAccountScreenState extends State<TransferAccountScreen> with Widg
   List<TransferRecord?>? transferRecords = [];
   var transferPageNum = 1;
   List<Coin?>? coinList = [];
+  bool loading = false;
 
   @override
   void initState() {
@@ -204,7 +205,10 @@ class _TransferAccountScreenState extends State<TransferAccountScreen> with Widg
 
   Future<void> getTransactionList() async {
     try{
-      showLoading(context);
+      // showLoading(context);
+      setState(() {
+        loading = true;
+      });
       var result = await Api(context).transactionListV2(chainNum: Global.profile.currentNetwork?.chainNum,address: Global.profile.currentAccount?.address,contractAddress: "0x",type: null,pageNum: transferPageNum);
       result?.forEach((element) {
         coinList?.forEach((coin) {
@@ -231,9 +235,15 @@ class _TransferAccountScreenState extends State<TransferAccountScreen> with Widg
           });
         }
       });
-      Navigator.of(context).pop();
+      // Navigator.of(context).pop();
+      setState(() {
+        loading = false;
+      });
     }catch(e){
-      Navigator.of(context).pop();
+      setState(() {
+        loading = false;
+      });
+      // Navigator.of(context).pop();
       // showError(context, e.toString());
     }
   }

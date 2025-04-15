@@ -32,19 +32,7 @@ class _WebViewScreenState extends State<WebViewScreen> with WidgetsBindingObserv
 
     _webviewController = WebViewController()
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..setBackgroundColor(const Color(0xfff9f9f9))
-      ..runJavaScript('''
-        // 方法1：强制所有 <pre> 换行
-        var style = document.createElement('style');
-        style.innerHTML = 'pre { white-space: pre-wrap !important; overflow-x: auto !important; }';
-        document.head.appendChild(style);
-        
-        // 方法2：或者直接修改所有 <pre> 的样式
-        document.querySelectorAll('pre').forEach((pre) => {
-          pre.style.whiteSpace = 'pre-wrap';
-          pre.style.overflowX = 'auto';
-        });
-      ''')
+      ..setBackgroundColor(const Color(0x00000000))
       ..setNavigationDelegate(
         NavigationDelegate(
           onProgress: (int progress) {
@@ -53,11 +41,16 @@ class _WebViewScreenState extends State<WebViewScreen> with WidgetsBindingObserv
           onPageStarted: (String url) {
             print('Page started loading: $url');
           },
-          onPageFinished: (String url) {
+          onPageFinished: (String url) async {
             print('Page finished loading: $url');
             setState(() {
               _loading = false;
             });
+            await _webviewController?.runJavaScript("""
+              var style = document.createElement('style');
+              style.innerHTML = 'pre { white-space: pre-wrap; word-wrap: break-word; font-size: 14px; }';
+              document.head.appendChild(style);
+            """);
           },
           onWebResourceError: (WebResourceError error) {},
           onNavigationRequest: (NavigationRequest request) {

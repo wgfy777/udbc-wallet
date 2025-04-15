@@ -382,7 +382,7 @@ class _AddTokenScreenState extends State<AddTokenScreen> with WidgetsBindingObse
                         mainAxisSize: MainAxisSize.min,
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text("${item["coin"]}"),
+                          Text("${item["coin"]}",maxLines: 1,overflow: TextOverflow.ellipsis),
                           Text("${TextUtils.simplifyAddress(item["contractAddress"])}",style: Constant.subText,maxLines: 1,overflow: TextOverflow.ellipsis,),
                           Text("${LanguageLocalizations.of(context).balance2}: ${simplifyTokenAmount(item["amount"].toString())}",style: TextStyle(fontSize: 12),),
                         ],

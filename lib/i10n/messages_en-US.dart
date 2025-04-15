@@ -726,5 +726,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "soon" : MessageLookupByLibrary.simpleMessage("In beta, please stay tuned"),
     "observe_cant_use_chat" : MessageLookupByLibrary.simpleMessage("Observe that the wallet cannot access social programs"),
     "observe_cant_use_dapp" : MessageLookupByLibrary.simpleMessage("Observe that the wallet cannot access the DApp"),
+    "only_manage_options" : MessageLookupByLibrary.simpleMessage("Only administrators can edit"),
   };
 }

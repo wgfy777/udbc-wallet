@@ -1265,6 +1265,7 @@ class LanguageLocalizations {
   String get soon {return Intl.message('内测中，敬请期待', name: 'soon',desc: '');}
   String get observe_cant_use_chat {return Intl.message('观察钱包无法访问社交程序', name: 'observe_cant_use_chat',desc: '');}
   String get observe_cant_use_dapp {return Intl.message('观察钱包无法访问DApp', name: 'observe_cant_use_dapp',desc: '');}
+  String get only_manage_options {return Intl.message('仅管理员可修改', name: 'only_manage_options',desc: '');}
 
 
 

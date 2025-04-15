@@ -371,6 +371,7 @@ class _ImportWalletPrivateKeyScreenState extends State<ImportWalletPrivateKeyScr
       }
       account?.name = walletName;
       account?.password = Global.profile.password;
+      account?.backedUp = true;
       account?.encodeInfo();
       DBManager.saveAccount(account);
     }else{

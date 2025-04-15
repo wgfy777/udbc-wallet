@@ -130,6 +130,7 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
                         headerSliverBuilder: (BuildContext context, bool innerBoxIsScrolled) {
                           return [
                             SliverAppBar(
+                              automaticallyImplyLeading: false,
                               pinned: true,
                               floating: true,
                               expandedHeight: (MediaQuery.of(context).size.width - 30) / 3.4 + 100 + MediaQuery.of(context).padding.top + 50,
@@ -524,9 +525,9 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
                                         itemBuilder: (context,index){
                                           var item = list[index];
                                           return SmartButton(
-                                            height: 60,
+                                            height: 65,
                                             child: Container(
-                                              height: 60,
+                                              height: 65,
                                               width: double.infinity,
                                               padding: EdgeInsets.fromLTRB(15, 0, 15, 0),
                                               decoration: BoxDecoration(
@@ -541,8 +542,8 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
                                                       ClipRRect(
                                                         child: CachedNetworkImage(
                                                           fit: BoxFit.cover,
-                                                          width: 35,
-                                                          height: 35,
+                                                          width: 40,
+                                                          height: 40,
                                                           imageUrl: item["image"],
                                                           placeholder: (context, url) => Container(color: ColorStyle.gray,),
                                                           errorWidget: (context, url, error) => Container(color: ColorStyle.gray,),
@@ -719,7 +720,18 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
   }
 
   Future<void> getPageData() async {
+    if(Global.profile.dappCategoryList != null){
+      setState(() {
+        _categoryList = Global.profile.dappCategoryList!;
+      });
+    }
+
     try{
+      if(Global.profile.dappBannerList != null){
+        setState(() {
+          _bannerList = Global.profile.dappBannerList!;
+        });
+      }
       var result = await Api(context).dappInfo(Global.profile.currentAccount?.address);
 
       setState(() {
@@ -729,6 +741,7 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
             _bannerList.add(element);
           });
         }
+        Global.profile.dappBannerList = _bannerList;
         _chainList = result["chainList"];
         _categoryList = result["typeList"];
         _chainList.forEach((element) {
@@ -780,6 +793,7 @@ class _DAPPsScreenState extends State with RouteAware, WidgetsBindingObserver,Au
         }
       });
     });
+    Global.profile.dappCategoryList = _categoryList;
     // print(_categoryList[1]);
     // print(_categoryList[2]);
     setState(() {

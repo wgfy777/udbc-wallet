@@ -72,11 +72,13 @@ class _CollectionAddressScreenState extends State<CollectionAddressScreen> with 
   @override
   Widget build(BuildContext context) {
     return new Scaffold(
+        extendBodyBehindAppBar: true,
         appBar: Appbar(
           title: LanguageLocalizations.of(context).receive,
-          // textColor: ColorHolder.text,
-          // iconColor: ColorHolder.icon,
-          // backgroundColor: ColorStyle.transparent,
+          textColor: ColorStyle.white,
+          iconColor: ColorStyle.white,
+          backgroundColor: ColorStyle.transparent,
+          elevation: 0
         ).init(context),
         backgroundColor: ColorStyle.transparent,
         resizeToAvoidBottomInset: false,
@@ -87,6 +89,7 @@ class _CollectionAddressScreenState extends State<CollectionAddressScreen> with 
           },
           behavior: HitTestBehavior.translucent,
           child: Container(
+            padding: EdgeInsets.only(top: 56 + MediaQuery.of(context).padding.top),
             decoration: BoxDecoration(
               gradient: LinearGradient(
                 colors: ColorStyle.buttonBackgroundColors,
@@ -104,7 +107,7 @@ class _CollectionAddressScreenState extends State<CollectionAddressScreen> with 
                         child: Container(
                           decoration: BoxDecoration(
                             gradient: LinearGradient(
-                              colors: ColorStyle.buttonBackgroundColors,
+                              colors: isSaveImage == true ? ColorStyle.buttonBackgroundColors : [ColorStyle.transparent,ColorStyle.transparent],
                               begin: Alignment.topLeft,
                               end: Alignment.bottomRight,
                             ),
@@ -126,9 +129,9 @@ class _CollectionAddressScreenState extends State<CollectionAddressScreen> with 
                               Container(
                                 margin: EdgeInsets.fromLTRB(20, 10, 20, 20),
                                 child: ClipRRect(
-                                  borderRadius: BorderRadius.circular(30),
+                                  borderRadius: BorderRadius.circular(15),
                                   child: ClipRRect(
-                                    borderRadius: BorderRadius.circular(30),
+                                    borderRadius: BorderRadius.circular(15),
                                     child: Container(
                                       width: double.infinity,
                                       decoration: BoxDecoration(

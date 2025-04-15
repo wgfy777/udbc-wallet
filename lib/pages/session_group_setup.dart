@@ -27,6 +27,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:FlutterProject/common/style/common_style.dart';
+import 'package:fluttertoast/fluttertoast.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:random_avatar/random_avatar.dart';
 import 'package:uuid/uuid.dart';
@@ -212,7 +213,7 @@ class _SessionGroupSetupScreenState extends State<SessionGroupSetupScreen> with 
 
                             mainAxisSize: MainAxisSize.min,
                             children: [
-                              Container(height: 5,),
+                              Container(height: 4,),
 
                               if(!TextUtils.isEmpty(item["avatar"]) && item["avatar"].startsWith("http") == true) ClipRRect(
                                 child: CachedNetworkImage(
@@ -230,8 +231,8 @@ class _SessionGroupSetupScreenState extends State<SessionGroupSetupScreen> with 
                                 child: ClipRRect(
                                   child: Image.asset(
                                     "images/avatar/Number=${item["avatar"]}.png",
-                                    width: 50,
-                                    height: 50,
+                                    width: 48,
+                                    height: 48,
                                     fit: BoxFit.cover,
                                   ),
                                   borderRadius: BorderRadius.circular(50),
@@ -242,8 +243,8 @@ class _SessionGroupSetupScreenState extends State<SessionGroupSetupScreen> with 
                                 borderRadius: BorderRadius.circular(5),
                               ),
 
-                              Container(height: 5,),
-                              Expanded(child: Text(item["userRemark"] ?? item["nickName"],style: TextStyle(fontSize: 14),)),
+                              Container(height: 4,),
+                              Expanded(child: Text(item["userRemark"] ?? item["nickName"],style: TextStyle(fontSize: 13),maxLines: 1,overflow: TextOverflow.ellipsis,)),
 
 
 
@@ -315,6 +316,12 @@ class _SessionGroupSetupScreenState extends State<SessionGroupSetupScreen> with 
                 Container(
                   color: ColorStyle.white,
                   child: TabItem(title: LanguageLocalizations.of(context).group_image_head,rightSubWidget: SessionAvatar(session,width: 30,height: 30,radius: 4), onTap: () async {
+
+                    if(session?.groupMaster != Global.profile.currentAccount?.address){
+                      showError(context,LanguageLocalizations.of(context).only_manage_options);
+                      return;
+                    }
+
                     var image = await ImagePicker().pickImage(source: ImageSource.gallery);
                     if(image?.path != null){
                       File file = File(image!.path);

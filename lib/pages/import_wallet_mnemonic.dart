@@ -319,6 +319,7 @@ class _ImportWalletMnemonicScreenState extends State<ImportWalletMnemonicScreen>
                         account?.getDecodePrivateKey();
                         account?.password = Global.profile.password;
                         account?.name = walletName;
+                        account?.backedUp = true;
                         account?.encodeInfo();
                       }else{
                         Navigator.of(context).pop();
