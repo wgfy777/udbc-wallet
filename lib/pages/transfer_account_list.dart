@@ -294,7 +294,7 @@ class _TransferAccountDetailScreenState extends State<TransferAccountListScreen>
                                                             child: Row(
                                                               children: [
                                                                 // Text("${item?.type == "in" ?  LanguageLocalizations.of(context).transfer_in : LanguageLocalizations.of(context).transfer_out} " ,style: TextStyle(fontWeight: FontWeight.normal,fontSize: 16,color: item?.type == "in" ? ColorStyle.upBlue : Colors.red),),
-                                                                Text("${TextUtils.simplifyAddress3(item?.fromAddress)}",style: TextStyle(fontSize: 14,color: ColorStyle.black.withOpacity(0.7)),),
+                                                                Text("${TextUtils.simplifyAddress3(item?.toAddress)}",style: TextStyle(fontSize: 14,color: ColorStyle.black.withOpacity(0.7)),),
                                                                 GestureDetector(
                                                                   child: Container(
                                                                     color: Colors.transparent,
@@ -302,8 +302,8 @@ class _TransferAccountDetailScreenState extends State<TransferAccountListScreen>
                                                                     child: Image.asset('images/icon_copy3.png',color: ColorStyle.black,),
                                                                   ),
                                                                   onTap: (){
-                                                                    Clipboard.setData(ClipboardData(text:item!.fromAddress!));
-                                                                    showSuccessTop(context, LanguageLocalizations.of(context).copy_success,item!.fromAddress!);
+                                                                    Clipboard.setData(ClipboardData(text:item!.toAddress!));
+                                                                    showSuccessTop(context, LanguageLocalizations.of(context).copy_success,item!.toAddress!);
                                                                   },
                                                                 ),
                                                               ],

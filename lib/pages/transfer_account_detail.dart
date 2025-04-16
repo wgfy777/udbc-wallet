@@ -154,14 +154,14 @@ class _TransferAccountDetailScreenState extends State<TransferAccountDetailScree
                             Container(height: 10,),
                             Row(
                               children: [
-                                Expanded(child: Text(LanguageLocalizations.of(context).receiver,style: TextStyle(color: ColorStyle.black),)),
+                                Expanded(child: Text(transferRecord?.type != "in" ? LanguageLocalizations.of(context).receiver : LanguageLocalizations.of(context).payment_party,style: TextStyle(color: ColorStyle.black),)),
                                 Text("${TextUtils.simplifyAddress(transferRecord?.type != "in" ? transferRecord!.toAddress : transferRecord!.fromAddress)}",style: TextStyle(color: ColorStyle.subTextColor)),
                                 Container(width: 10,),
                                 GestureDetector(
                                   child: Image.asset("images/icon_copy.png",color: ColorStyle.subTextColor,),
                                   onTap: (){
                                     Clipboard.setData(ClipboardData(text:transferRecord?.type != "in" ? transferRecord!.toAddress! : transferRecord!.fromAddress!));
-                                    showSuccess(context, LanguageLocalizations.of(context).copy_success);
+                                    showSuccessTop(context, LanguageLocalizations.of(context).copy_success,transferRecord?.type != "in" ? transferRecord!.toAddress! : transferRecord!.fromAddress!);
                                   },
                                 )
                               ],
@@ -169,7 +169,7 @@ class _TransferAccountDetailScreenState extends State<TransferAccountDetailScree
                             Container(height: 10,),
                             Row(
                               children: [
-                                Expanded(child: Text(LanguageLocalizations.of(context).payment_party,style: TextStyle(color: ColorStyle.black),)),
+                                Expanded(child: Text(transferRecord?.type != "in" ? LanguageLocalizations.of(context).payment_party : LanguageLocalizations.of(context).receiver,style: TextStyle(color: ColorStyle.black),)),
                                 Text("${TextUtils.simplifyAddress(transferRecord?.type != "in" ? transferRecord!.fromAddress : transferRecord!.toAddress)}",style: TextStyle(color: ColorStyle.subTextColor)),
                                 Container(width: 10,),
                                 GestureDetector(

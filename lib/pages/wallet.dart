@@ -326,7 +326,7 @@ class _WalletScreenState extends State with RouteAware, WidgetsBindingObserver,A
                                                 child: Image.asset("images/icon_copy.png",color: ColorHolder.subText),
                                                 onTap: (){
                                                   Clipboard.setData(ClipboardData(text:user?.account?.getAddress() ?? ""));
-                                                  showSuccess(context, LanguageLocalizations.of(context).copy_success);
+                                                  showSuccessTop(context, LanguageLocalizations.of(context).copy_success,user?.account?.getAddress() ?? "");
                                                 },
                                               )
                                             ],
