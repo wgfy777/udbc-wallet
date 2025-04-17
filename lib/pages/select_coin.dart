@@ -183,10 +183,15 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
                     itemCount: coinList?.length ?? 0,
                     itemBuilder: (c,i){
                       Coin? coin = coinList?[i];
-                      if(coin?.coinType == 1)return Container();
+                      // if(coin?.coinType == 1)return Container();
                       return SmartButton(
                         height: 72,
                         onPressed: (){
+                          if(coin?.coinType == 1){
+                            showError(context,"当前不支持发送主币");
+                            return;
+                          }
+
                           if(selectedNetwork?.chainNum != Global.profile.currentNetwork?.chainNum){
                             showInfoConfirm(context, LanguageLocalizations.of(context).apply_info_sign,callback:(value) async {
                               if(value == true){
@@ -266,7 +271,7 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
                       );
                     }
                 )),
-                if(coinList!.length == 1)Container(
+                if(coinList!.length == 0)Container(
                     child: Column(
                       children: [
                         Container(
@@ -278,7 +283,7 @@ class _SelectCoinScreenState extends State<SelectCoinScreen> with WidgetsBinding
                       ],
                   ),
                 ),
-                Expanded(child: Container(),)
+                // Expanded(child: Container(),)
               ],
             ),
           ),
