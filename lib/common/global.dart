@@ -45,7 +45,11 @@ class Global {
 
   static bool isUpgrade = false;
 
-  static bool chatLoading = false;
+  static ValueNotifier<bool> chatLoadingNotifier = ValueNotifier(false);
+  static bool get chatLoading => chatLoadingNotifier.value;
+  static set chatLoading(bool value) {
+    chatLoadingNotifier.value = value;
+  }
 
   static bool isPhoneNumberRegister = true;
 

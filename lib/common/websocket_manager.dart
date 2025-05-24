@@ -122,12 +122,17 @@ class WebSocketManager{
         // MessageManager.getServiceSessionList(_context);
         // getCurrentUserInfo(_context);
 
-        Global.chatLoading = true;
-        unawaited(
-            Future(() => MessageManager.getServiceSessionList(_context)).then((_) {
-              Global.chatLoading = false;
-            }).catchError((e) => Global.chatLoading = false)
-        );
+        if(Global.chatLoading != true){
+          Global.chatLoading = true;
+          unawaited(
+              Future(() => MessageManager.getServiceSessionList(_context)).then((_) {
+                Global.chatLoading = false;
+
+              }).catchError((e) {
+                Global.chatLoading = false;
+              })
+          );
+        }
         getCurrentUserInfo(_context);
       }
     });
@@ -710,8 +715,9 @@ class WebSocketManager{
   }
 
   static void close(){
+    _timer?.cancel();
     _webSocket?.close();
-    _webSocketMessageListeners.clear();
+    // _webSocketMessageListeners.clear();
   }
 
   static void sendStringMessage(String? message){

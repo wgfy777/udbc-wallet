@@ -66,7 +66,8 @@ Session _$FromJson(Map<String, dynamic> json) {
     ..disableAddFriend = json["disableAddFriend"] as bool?
     ..join = json["join"] == null ? true : json["join"] as bool?
     ..otherAutoClearDays = json["otherAutoClearDays"] as int?
-    ..time = json["time"] as int?;
+    ..time = json["time"] as int?
+    ..lastHistoryId = json["lastHistoryId"] as String?;;
 }
 
 Map<String, dynamic> _$ToJson(Session instance) => <String, dynamic>{
@@ -100,6 +101,7 @@ Map<String, dynamic> _$ToJson(Session instance) => <String, dynamic>{
   'disableAddFriend': instance.disableAddFriend,
   'otherAutoClearDays': instance.otherAutoClearDays,
   'join': instance.join,
+  'lastHistoryId': instance.lastHistoryId,
 };
 
 @JsonSerializable()
@@ -137,6 +139,7 @@ class Session extends Object {
   int? lastLoginTime;
   dynamic notice;
   bool? join = true;
+  String? lastHistoryId;
 
   int event = 1; //1添加 2更新 3删除
 
@@ -191,7 +194,7 @@ class Session extends Object {
     }
     Message message = Message();
     message.msgType = element["msgType"];
-    message.content = element["lastMsgResume"];
+    message.content = element["lastMsgResume"] ?? '';
     setMessageType(message);
     messageNickname = element["userRemark"] ?? element["lastFromNick"];
     unreadCount = (unreadCount ?? 0) + int.parse(element["notReadCount"].toString());

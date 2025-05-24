@@ -131,6 +131,7 @@ class _ChatQuoteViewState extends State<ChatQuoteView> {
       var texts = text.split("_");
     }
 
+
     return Row(
       children: [
         Container(
@@ -138,15 +139,19 @@ class _ChatQuoteViewState extends State<ChatQuoteView> {
             children: [
               Container(
                 margin: EdgeInsets.only(bottom: 15,),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.start,
-                  crossAxisAlignment: CrossAxisAlignment.center,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(subString(message?.fromName, 10) ?? "" ,style: Constant.subText,),
-                    if(!TextUtils.isEmpty(message?.fromName))Text("：",style: Constant.subText,),
-                    if(!TextUtils.isEmpty(message?.fromName))Container(width: 5,),
+                    Container(
+                      child: Row(
+                        children: [
+                          Text(subString(message?.fromName, 10) ?? "" ,style: Constant.subText,),
+                          if(!TextUtils.isEmpty(message?.fromName))Text("：",style: Constant.subText,),
+                          if(!TextUtils.isEmpty(message?.fromName))Container(width: 5,),
+                        ],
+                      ),
+                    ),
                     createContent(message),
-
                   ],
                 ),
                 padding: EdgeInsets.all(10),

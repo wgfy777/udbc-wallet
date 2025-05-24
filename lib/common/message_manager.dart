@@ -58,13 +58,11 @@ class MessageManager{
         // }
       });
       Global.sessions = sessionList;
-      var result;
-      try{
-        result = await Api().chatSessionListAll(Global.profile.currentAccount?.address);
 
-      }catch(e){
-        print('222222222222222222');
-        print(e.toString());
+      var result = await Api().chatSessionListAllV2(Global.profile.currentAccount?.address);
+
+      if(result["address"].toString().toUpperCase() != Global.profile.currentAccount?.address.toString().toUpperCase()){
+        return;
       }
       // if(sessionList.isEmpty){
       //   result = await Api().chatSessionListAll(Global.profile.currentAccount?.address);
@@ -80,7 +78,7 @@ class MessageManager{
       Global.profile.currentAccount?.unreadCount = count;
       print("未读数量==================== ${count}");
       Provider.of<UserModel>(context!, listen: false).account = Global.profile.currentAccount;
-      var list = (result as List);
+      var list = (result["list"] as List);
       // for(int i = sessionList.length - 1;i > 0;i--){ //删除已解散的会话
       //   bool have = false;
       //   var s = sessionList[i];
@@ -119,6 +117,7 @@ class MessageManager{
             session?.des = result["des"];
             session?.chatId = result["chatId"];
             session?.name = result["name"];
+            session?.lastMessage = element["lastMsgResume"];
             session?.type = 1;
             // SessionManager.loadGroupInfo(session);
           }else if(element["chatType"] == 2){
@@ -134,21 +133,77 @@ class MessageManager{
           await session?.setUnreadMessage(element,context);
           // session?.id = await DBManager.saveSessionObject(session!);
         }
-        if(element["notReadCount"] > 0){
-          session = await getUnreadMessages(session);
-          // if(session == null){
-          //   continue;
-          // }
+        // if(element["notReadCount"] > 0){
+        //   session = await getUnreadMessages(session);
+        // }
+        if(session?.lastHistoryId == null){
+          var m = await DBManager.getMessages(Global.profile.currentAccount!.address!, session!.chatId!,size: 1);
+          if(m!= null && m.length >0){
+            Message messageLast = Message.fromJson(jsonDecode(m[0] as String));
+            session?.lastHistoryId = messageLast.msgId;
+          }
+        }
+        session = await getUnreadMessages(session);
+        if(session == null){
+          continue;
         }
         await DBManager.saveSessionObject(session!);
         WebSocketManager.sendSessionNotification(session);
       }
+      Global.sessions = sessionList;
     }catch(e){
       print(e);
     }
   }
 
 
+  // static Future<Session?> getUnreadMessages(Session? session) async {
+  //   try{
+  //     // List<Object?>? msgList = await DBManager.getMessages(Global.profile.currentAccount!.address!, session!.chatId!,size: 5);
+  //     //
+  //     // String? msgListString;
+  //     // if(msgList != null && msgList.length > 0){
+  //     //   msgListString = jsonEncode(msgList);
+  //     // }
+  //     print('chatUnreadListV1=start=${DateTime.now().millisecondsSinceEpoch}');
+  //     var list = await Api().chatUnreadListV1(Global.profile.currentAccount!.address!,chatId: session?.chatId);
+  //     print('chatUnreadListV1=end=${DateTime.now().millisecondsSinceEpoch}');
+  //
+  //     // return null;
+  //
+  //     var dataList = list as List;
+  //     String ids = "";
+  //     // for(var element in dataList){
+  //     for(int i = 0 ; i < dataList.length ; i++){
+  //       var element = dataList[i];
+  //       // 非本人地址
+  //       if(element['extras']['toUser'].toString().toLowerCase() != Global.profile.currentAccount!.address!.toLowerCase()){
+  //         print("非本人地址${element['extras']['toUser'].toString().toLowerCase()}====${Global.profile.currentAccount!.address!.toLowerCase()}");
+  //         return null;
+  //       }
+  //       var data = {};
+  //       data["command"] = 11;
+  //       data["data"] = element;
+  //       // if(msgListString == null || msgListString.contains(element["id"]) == false){
+  //       // }
+  //       var message = await WebSocketManager.handMessage(jsonEncode(data),notification: false);
+  //       if(message != null){
+  //         ids = ids + "${message.msgId},";
+  //       }
+  //     }
+  //     session = await DBManager.getSession(Global.profile.currentAccount!.address!,session!.chatId!);
+  //     if(ids.contains(",")){
+  //       ids = ids.substring(0,ids.length-1);
+  //     }
+  //     if(!TextUtils.isEmpty(ids)){
+  //       MessageManager.sendReceived(session?.chatId, ids);
+  //     }
+  //     return session;
+  //   }catch(e){
+  //     print(e);
+  //     print("ttttt");
+  //   }
+  // }
   static Future<Session?> getUnreadMessages(Session? session) async {
     try{
       // List<Object?>? msgList = await DBManager.getMessages(Global.profile.currentAccount!.address!, session!.chatId!,size: 5);
@@ -157,21 +212,56 @@ class MessageManager{
       // if(msgList != null && msgList.length > 0){
       //   msgListString = jsonEncode(msgList);
       // }
-      print('chatUnreadListV1=start=${DateTime.now().millisecondsSinceEpoch}');
-      var list = await Api().chatUnreadListV1(Global.profile.currentAccount!.address!,chatId: session?.chatId);
-      print('chatUnreadListV1=end=${DateTime.now().millisecondsSinceEpoch}');
 
-      // return null;
-
-      var dataList = list as List;
-      String ids = "";
+      // var list = await Api().chatNotreadListV3(Global.profile.currentAccount!.address!,chatId: session?.chatId,msg_uuid:"",pageSize: 30);
+      // var dataList = list as List;
+      // String ids = "";
+      // // 有下一页，做个标记，用于分页拉取历史
+      // if(dataList.length >= 30){
+      //   dataList[dataList.length-1]["extras"]["isMore"] = true;
+      // }
       // for(var element in dataList){
-      for(int i = 0 ; i < dataList.length ; i++){
-        var element = dataList[i];
-        // 非本人地址
-        if(element['extras']['toUser'].toString().toLowerCase() != Global.profile.currentAccount!.address!.toLowerCase()){
-          print("非本人地址${element['extras']['toUser'].toString().toLowerCase()}====${Global.profile.currentAccount!.address!.toLowerCase()}");
-          return null;
+      //   var data = {};
+      //   data["command"] = 11;
+      //   data["data"] = element;
+      //   // if(msgListString == null || msgListString.contains(element["id"]) == false){
+      //   // }
+      //   var message = await WebSocketManager.handMessage(jsonEncode(data),notification: false);
+      //   if(message != null){
+      //     ids = ids + "${message.msgId},";
+      //   }
+      // }
+      // session = await DBManager.getSession(Global.profile.currentAccount!.address!,session!.chatId!);
+      // if(ids.contains(",")){
+      //   ids = ids.substring(0,ids.length-1);
+      // }
+      // MessageManager.sendReceived(session?.chatId, ids);
+      // return session;
+
+
+      var list = await Api().chatMsgListV2(Global.profile.currentAccount!.address!,chatId: session?.chatId,msg_uuid: session?.lastHistoryId);
+      if(list["address"].toString().toUpperCase() != Global.profile.currentAccount?.address.toString().toUpperCase()){
+        return null;
+      }
+      list = list["list"];
+      var dataList = list as List;
+
+      final existingMessages;
+      if(session?.lastHistoryId == null){
+        existingMessages = <String>{};
+      }else{
+        existingMessages = await DBManager.getMessageIdsAfterTargetMessage(
+          userId: Global.profile.currentAccount!.address!,
+          chatId: session!.chatId!,
+          targetMsgId: session!.lastHistoryId!,
+        );
+      }
+
+
+      String ids = "";
+      for(var element in dataList){
+        if(existingMessages.contains(element["id"]) == true ){
+          continue;
         }
         var data = {};
         data["command"] = 11;
@@ -183,20 +273,25 @@ class MessageManager{
           ids = ids + "${message.msgId},";
         }
       }
+
       session = await DBManager.getSession(Global.profile.currentAccount!.address!,session!.chatId!);
+      if(dataList.length > 0){
+        session?.lastHistoryId = dataList[dataList.length-1]["id"];
+      }else{
+        return null;
+      }
+
       if(ids.contains(",")){
         ids = ids.substring(0,ids.length-1);
       }
-      if(!TextUtils.isEmpty(ids)){
-        MessageManager.sendReceived(session?.chatId, ids);
-      }
+      MessageManager.sendReceived(session?.chatId, ids);
       return session;
+
     }catch(e){
+      return null;
       print(e);
-      print("ttttt");
     }
   }
-
 
 
   // 上传文件并发送消息

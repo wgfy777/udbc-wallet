@@ -249,24 +249,29 @@ class _ChatScreenState extends State with RouteAware, WidgetsBindingObserver,Aut
                               selectAccount();
                             },
                           ),
-                          if(Global.chatLoading) Align(
-                            child: Row(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Text(LanguageLocalizations.of(context).loading,style: TextStyle(color: ColorHolder.text,fontSize: 16),),
-                                SizedBox(width: 5,),
-                                SizedBox(
-                                  width: 14,
-                                  height: 14,
-                                  child: CircularProgressIndicator(
-                                    color: ColorStyle.tbRed, // 进度条颜色
-                                    strokeWidth: 2, // 默认是4.0
-                                    backgroundColor: Colors.grey[200], // 背景圆环颜色
-                                  )
-                                )
-                              ],
-                            ),
-                            alignment: Alignment.center,
+                          ValueListenableBuilder<bool>(
+                            valueListenable: Global.chatLoadingNotifier,
+                            builder: (context, isLoading, child) {
+                              return isLoading ? Align(
+                                child: Row(
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    Text(LanguageLocalizations.of(context).loading,style: TextStyle(color: ColorHolder.text,fontSize: 16),),
+                                    SizedBox(width: 5,),
+                                    SizedBox(
+                                        width: 14,
+                                        height: 14,
+                                        child: CircularProgressIndicator(
+                                          color: ColorStyle.tbRed,
+                                          strokeWidth: 2,
+                                          backgroundColor: Colors.grey[200],
+                                        )
+                                    )
+                                  ],
+                                ),
+                                alignment: Alignment.center,
+                              ) : SizedBox.shrink();
+                            },
                           ),
                           Align(
                             child: GestureDetector(
@@ -396,7 +401,7 @@ class _ChatScreenState extends State with RouteAware, WidgetsBindingObserver,Aut
                                                       ),
                                                       Container(width: 50,),
                                                       if(session.unreadCount != null && session.unreadCount! > 0)Container(
-                                                        child: Text("${session.unreadCount ?? ""}",style: TextStyle(color: ColorStyle.white,fontSize: 10),),
+                                                        child: Text(session.unreadCount == null || session.unreadCount == 0  ? ""  : (session.unreadCount! > 99 ? "99+" : "${session.unreadCount}"),style: TextStyle(color: ColorStyle.white,fontSize: 10),),
                                                         constraints: BoxConstraints(minHeight: 20, minWidth: 20),
                                                         decoration: BoxDecoration(
                                                           color: ColorStyle.red,

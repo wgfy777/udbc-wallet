@@ -307,6 +307,14 @@ class Api {
     var data = await post("/chat/statis/list/all", {"address":address},true);
     return data?["data"];
   }
+  Future<dynamic> chatSessionListAllV2(String? address) async {
+    var data = await post("/chat/statis/list/all/v2", {"address":address},true);
+    return data?["data"];
+  }
+  Future<dynamic> chatMsgListV2(String? address, {int? chatId, String? msg_uuid, int? pageSize}) async {
+    var data = await post("/chat/msg/list/v2", {"address":address,"chatId":chatId,"msg_uuid":msg_uuid ?? "","pageSize":pageSize ?? ""},true);
+    return data?["data"];
+  }
 
 
   Future<dynamic> chatGroupCreate(String? address,List<String?>? addressList,{String? name,String? des,String? backImg,}) async {

@@ -702,7 +702,36 @@ class _ChatLeftViewState extends State<ChatLeftView> {
           },
         );
       default:
-        return Container();
+        return GestureDetector(
+          child: Container(
+            key: message.key,
+            padding: EdgeInsets.all(10),
+            child: RichTextView(
+              text: "请升级到最新版查看此条信息",
+              supportedTypes: [
+                UrlParser(onTap: (url) {
+                  Navigator.of(context).pushNamed("dapp_browser",arguments: {"url":url.value});
+                  // Navigator.of(context).pushNamed("webview", arguments: {
+                  //   'title': "",
+                  //   'url': url.value
+                  // });
+                }),
+              ],
+              style: TextStyle(color: ColorStyle.mainTextColor,fontSize: 16),
+              truncate: false,
+              selectable: false,
+              linkStyle: TextStyle(color: ColorStyle.themeColor),
+            ),
+            constraints: BoxConstraints(maxWidth: MediaQuery.of(context).size.width - 160),
+            decoration: BoxDecoration(
+                color: cardColor,
+                borderRadius: BorderRadius.circular(5)
+            ),
+          ),
+          onLongPress: (){
+
+          },
+        );
     }
     return Container();
   }
