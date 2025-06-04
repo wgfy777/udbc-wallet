@@ -161,7 +161,7 @@ class _BackupMnemonicScreenState extends State<BackupMnemonicScreen> with Widget
                     height: 50,
                     child: Opacity(
                       opacity: _checked1 && _checked2 && _checked3 ? 1 : 0.5,
-                      child: MainButton(LanguageLocalizations.of(context).import_wallet,onTap: _checked1 && _checked2 && _checked3 ? () async {
+                      child: MainButton(LanguageLocalizations.of(context).next,onTap: _checked1 && _checked2 && _checked3 ? () async {
                         var result = await Navigator.of(context).pushNamed("create_mnemonic",arguments: widget.arguments);
                         if(result == true){
                           Navigator.of(context).pop(true);

@@ -21,7 +21,7 @@ class AppStateObserver extends WidgetsBindingObserver {
       isInBackground = true;
       // 应用程序进入后台运行
       print("应用程序进入后台运行");
-      WebSocketManager.close();
+      // WebSocketManager.close();
       break;
       case AppLifecycleState.resumed:
       isInBackground = false;

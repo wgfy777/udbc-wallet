@@ -136,18 +136,24 @@ class MessageManager{
         // if(element["notReadCount"] > 0){
         //   session = await getUnreadMessages(session);
         // }
-        if(session?.lastHistoryId == null){
-          var m = await DBManager.getMessages(Global.profile.currentAccount!.address!, session!.chatId!,size: 1);
+        var m = await DBManager.getMessages(Global.profile.currentAccount!.address!, session!.chatId!,size: 1);
+        if(m == null || m.length <= 0){
+          session?.lastHistoryId = null;
+        }
+        if(session?.lastHistoryId == null && m != null){
           if(m!= null && m.length >0){
             Message messageLast = Message.fromJson(jsonDecode(m[0] as String));
             session?.lastHistoryId = messageLast.msgId;
           }
         }
-        session = await getUnreadMessages(session);
-        if(session == null){
-          continue;
+        if(element["notReadCount"] > 0){
+          session = await getUnreadMessages(session);
+          if(session == null){
+            continue;
+          }
         }
         await DBManager.saveSessionObject(session!);
+
         WebSocketManager.sendSessionNotification(session);
       }
       Global.sessions = sessionList;
@@ -259,24 +265,29 @@ class MessageManager{
 
 
       String ids = "";
-      for(var element in dataList){
-        if(existingMessages.contains(element["id"]) == true ){
-          continue;
+      try{
+        for(var element in dataList){
+          if(existingMessages.contains(element["id"]) == true ){
+            continue;
+          }
+          var data = {};
+          data["command"] = 11;
+          data["data"] = element;
+          // if(msgListString == null || msgListString.contains(element["id"]) == false){
+          // }
+          var message = await WebSocketManager.handMessage(jsonEncode(data),notification: false);
+          if(message != null){
+            ids = ids + "${message.msgId},";
+          }
         }
-        var data = {};
-        data["command"] = 11;
-        data["data"] = element;
-        // if(msgListString == null || msgListString.contains(element["id"]) == false){
-        // }
-        var message = await WebSocketManager.handMessage(jsonEncode(data),notification: false);
-        if(message != null){
-          ids = ids + "${message.msgId},";
-        }
+      }catch(er){
+
       }
 
       session = await DBManager.getSession(Global.profile.currentAccount!.address!,session!.chatId!);
       if(dataList.length > 0){
         session?.lastHistoryId = dataList[dataList.length-1]["id"];
+        await DBManager.saveSessionObject(session!);
       }else{
         return null;
       }

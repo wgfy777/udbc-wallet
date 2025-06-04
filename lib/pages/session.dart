@@ -1897,6 +1897,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
   }
 
   int? _lastId;
+  int? _lastTime;
   bool haveMore = true;
 
   Future<void> getMessages({bool loadMore = false}) async {
@@ -1906,16 +1907,17 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
 
     print("getMessages $_lastId");
 
-    if(_lastId == null){
+    // if(_lastId == null){
       if(messages.length > 0){
         _lastId = messages[messages.length - 1].id;
+        _lastTime = messages[messages.length - 1].createTime;
       }
-    }
+    // }
 
     if(!loadMore){
       messages.clear();
     }
-    List<Object?>? list = await DBManager.getMessages(Global.profile.currentAccount!.address!, session!.chatId!,size: 30,lastId: _lastId ?? null);
+    List<Object?>? list = await DBManager.getMessages(Global.profile.currentAccount!.address!, session!.chatId!,size: 30,lastId: _lastId ?? null,lastTime: _lastTime);
     haveMore = list != null && list.length > 0;
 
     // list = list?.reversed.toList();

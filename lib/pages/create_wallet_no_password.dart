@@ -22,6 +22,7 @@ import 'package:uuid/uuid.dart';
 import '../common/api.dart';
 import '../common/db_manager.dart';
 import '../common/style/common_style.dart';
+import '../common/style/style_holder.dart';
 import '../common/text.dart';
 import '../common/websocket_manager.dart';
 import '../common/widget.dart';
@@ -194,62 +195,46 @@ class _CreateWalletNoPasswordScreenState extends State<CreateWalletNoPasswordScr
   }
 
 
-  static void _createWallet(BuildContext context,String? number,String? password) async {
+  static void _createWallet(BuildContext context, String? number, String? password) async {
+    ValueNotifier<String> tipNotifier = ValueNotifier<String>('正在创建钱包...');
+    showDynamicLoading(context, tipNotifier);
 
-    showLoading(context);
-    int count = int.parse(number!);
-    if(count > 10){
-      count = 10;
-    }
+    int count = int.tryParse(number ?? '1') ?? 1;
+    if (count > 10) count = 10;
 
-
-    Future.delayed(Duration(milliseconds: 500),() async{
-      if(count == 1){
-        var info = {};
-        info["name"] = '$walletName';
-        info["password"] = password;
+    Future(() async {
+      if (count == 1) {
+        var info = {'name': '$walletName', 'password': password};
         var account = await compute(_createWalletItem, info);
         await DBManager.saveAccount(account);
-        try{
-          await Api().addAddress(account?.address!,account?.name,account?.getAvatar());
-          if(TextUtils.isEmpty(Global.pushToken) == false){
-            await Api().userAddToken(account?.address,Global.pushToken);
+        try {
+          await Api().addAddress(account?.address!, account?.name, account?.getAvatar());
+          if (!TextUtils.isEmpty(Global.pushToken)) {
+            await Api().userAddToken(account?.address, Global.pushToken);
           }
-        }catch(e){
+        } catch (_) {}
+      } else {
+        for (int index = 0; index < count; index++) {
+          tipNotifier.value = '正在创建第 ${index + 1} 个钱包...';
 
-        }
-
-        Navigator.of(context).pop();
-        Navigator.of(context).pop(true);
-        showSuccess(context, LanguageLocalizations.of(context).wallet_create_success);
-      }else{
-        for (var index = 0;index<count;index++) {
-          var info = {};
-          info["name"] = '$walletName${index+1}';
-          info["password"] = password;
+          var info = {'name': '$walletName${index + 1}', 'password': password};
           var account = await compute(_createWalletItem, info);
           await DBManager.saveAccount(account);
-          try{
-            await Api().addAddress(account?.address!,account?.name,account?.getAvatar());
-            if(TextUtils.isEmpty(Global.pushToken) == false){
-              await Api().userAddToken(account?.address,Global.pushToken);
+          try {
+            await Api().addAddress(account?.address!, account?.name, account?.getAvatar());
+            if (!TextUtils.isEmpty(Global.pushToken)) {
+              await Api().userAddToken(account?.address, Global.pushToken);
             }
-          }catch(e){
-
-          }
-          // await createWalletItem('$walletName${index+1}');
-          if(index == count - 1){
-            Navigator.of(context).pop();
-            Navigator.of(context).pop(true);
-            showSuccess(context, LanguageLocalizations.of(context).wallet_create_success);
-          }
+          } catch (_) {}
         }
       }
 
+      Navigator.of(context).pop();
+      Navigator.of(context).pop(true);
+      showSuccess(context, LanguageLocalizations.of(context).wallet_create_success);
     });
-
-
   }
+
 
 
 
@@ -269,6 +254,57 @@ class _CreateWalletNoPasswordScreenState extends State<CreateWalletNoPasswordScr
     }
     return null;
 
+  }
+
+  static void showDynamicLoading(BuildContext context, ValueNotifier<String> tipNotifier) {
+    showDialog(
+      barrierDismissible: false,
+      context: context,
+      builder: (context) {
+        return Center(
+          child: Container(
+            decoration: BoxDecoration(
+              color: ColorStyle.cardBackgroundColor,
+              borderRadius: BorderRadius.circular(3.0),
+              boxShadow: [
+                BoxShadow(
+                  color: Colors.black12,
+                  blurRadius: 10.0,
+                )
+              ],
+            ),
+            padding: EdgeInsets.all(16),
+            margin: EdgeInsets.all(16),
+            constraints: BoxConstraints(minHeight: 120, minWidth: 180),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: <Widget>[
+                SizedBox(
+                  height: 30,
+                  width: 30,
+                  child: CircularProgressIndicator(
+                    strokeWidth: 3,
+                    color: ColorHolder.icon,
+                  ),
+                ),
+                const SizedBox(height: 20),
+                ValueListenableBuilder<String>(
+                  valueListenable: tipNotifier,
+                  builder: (context, value, _) {
+                    return Text(
+                      value,
+                      style: Theme.of(context).textTheme.bodyMedium,
+                      textAlign: TextAlign.center,
+                    );
+                  },
+                ),
+              ],
+            ),
+          ),
+        );
+      },
+    );
   }
 
 
