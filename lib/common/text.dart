@@ -58,7 +58,7 @@ class TextUtils{
     return byteArray;
   }
 
-  String formatPrice(double? price) {
+  static String formatPrice(double? price) {
     // 处理null值
     if (price == null) {
       return '0';

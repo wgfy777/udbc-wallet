@@ -1,4 +1,3 @@
-import 'package:FlutterProject/common/style/style_holder.dart';
 import 'package:flutter/material.dart';
 
 import '../global.dart';
@@ -23,21 +22,37 @@ class ColorStyle {
     },
   );
 
+  static const Color text = Color(0xff1D2129);
+  static const Color themeColor = Color(0xff1D2129);
+  static const Color subTextColor = Color(0xff909090);
+  static const Color titleColor = Color(0xff4E5969);
+  static const Color line = Color(0xffE6E6E6);
+  static const Color hintTextColor = Color(0xffB3B3B3);
+  static const Color borderLine = Color(0xff86909C);
+  static const List<Color> buttonBackgroundColors = [Color(0xff1D2129),Color(0xff1D2129)];
+  static const List<Color> buttonBackgroundCancelColors = [Color(0xffF3F3F3),Color(0xffF3F3F3)];
+  static const Color green = Color(0xff00B42A);
+  static const Color red = Color(0xffF53F3F);
+  static const Color cardBackground = Color(0xffF9F9F9);
+  static const Color buttonWhiteOn = Color(0xFFD0D0D0);
+  static const Color buttonThemeOn = Color(0xFFC96D05);
+  static const Color blue = Color(0xff0569FF);
+  static const Color yellow = Color(0xffF1B90C);
 
   static const Color primaryValue = Color(0xFF00477B);
   static const Color primaryLightValue = Color(0xFF42464b);
   static const Color primaryDarkValue = Color(0xFF121917);
 
   static const Color white = Color(0xFFFFFFFF);
+  static const Color cardBackgroundColor = Color(0xFFFFFFFF);
   static const Color black = Color(0xFF000000);
+  static const Color icon = Color(0xFF000000);
   static const Color darkGray = Color(0xFF1F1F1F);
-  static const Color red = Color(0xFFE62412);
+  static const Color transparent = Colors.transparent;
   static const Color crimson = Color(0xFF9E0000);
   static const Color orange = Color(0xFFFFAD08);
-  static const Color yellow = Color(0xFFFAD414);
   static const Color yellow_dark = Color(0xFFD4AB06);
   static const Color gray = Color(0xFFF3F3F3);
-  static const Color green = Color(0xFF00B42A);
   static const Color cyan = Color(0xFF14C9C9);
   static const Color actionBlue = Color(0xff267aff);
   static const Color textBlue = Color(0xff004182);
@@ -45,26 +60,6 @@ class ColorStyle {
   static const Color upBlue = Color(0xff0F62FE);
   static const Color purple = Color(0xffA55FEC);
   static const Color networkChoose = Color(0xffF0F0F0);
-  static Color mainTextColor = ColorHolder.text;
-  static Color subTextColor = ColorHolder.subText;
-  static const Color cardColor = Color(0xFF2F2349);
-  static const Color subLightTextColor = Color(0xffc4c4c4);
-  static Color editTextBackgroundColor = ColorHolder.card;
-  static Color pageBackgroundColor = ColorHolder.background;
-  static Color cardBackgroundColor = ColorHolder.card;
-  static Color shadowColor =  ColorHolder.shadow;
-  static Color lineColor =  ColorHolder.line;
-  static Color editBackgroundColor = ColorHolder.card;
-  static Color hintTextColor = ColorHolder.hint;
-  static const Color transparent = Color(0x0);
-
-
-  static Color themeColor = ColorHolder.theme;
-  static Color themeLightColor = ColorHolder.themeLight;
-  static Color themeDarkColor = ColorHolder.themeDark;
-  static Color submitButtonColor = ColorHolder.buttonTheme;
-  static Color submitButtonDisableColor = ColorHolder.themeLight;
-  static const List<Color> buttonBackgroundColors = [Color(0xffF4478C),Color(0xff8337F5)];
   static const List<Color> cardBackgroundColors = [Color(0xffEF4368),Color(0xffEF4368)];
 
 
@@ -108,43 +103,10 @@ class Constant {
 
   static const buttonHeight = 50.0;
 
-
-
-  static TextStyle titleText = TextStyle(
-    color: ColorHolder.text,
-    fontSize: 20,
-    fontWeight: FontWeight.bold,
-    fontFamily: Global.fontFamily,
-  );
-
-  static TextStyle hintText = TextStyle(
-    color: ColorStyle.hintTextColor,
-    fontFamily: Global.fontFamily
-  );
-
-  static TextStyle subText = TextStyle(
-    color: ColorStyle.subTextColor,
-    fontSize: 12,
-    fontFamily: Global.fontFamily
-  );
-
-  static TextStyle subWhiteText = TextStyle(
-    color: ColorStyle.white,
-    fontSize: 12,
-    fontFamily: Global.fontFamily
-  );
-
   static TextStyle orangeText = TextStyle(
     color: ColorStyle.orange,
     fontWeight: FontWeight.bold,
   );
-
-  static TextStyle boldText = TextStyle(
-    color: ColorHolder.black,
-    fontWeight: FontWeight.normal,
-  );
-
-
 
 
 }

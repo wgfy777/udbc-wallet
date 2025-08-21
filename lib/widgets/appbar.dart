@@ -1,10 +1,10 @@
 
 import 'dart:io';
 
-import 'package:FlutterProject/common/style/common_style.dart';
-import 'package:FlutterProject/common/style/style_holder.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+
+import '../common/style/common_style.dart';
 
 class Appbar{
 
@@ -17,6 +17,8 @@ class Appbar{
   IconData? icon;
   List<Widget>? actions;
   VoidCallback? leadingPressed;
+  bool? showLeading = true;
+
   final returnValue;
 
 
@@ -31,18 +33,19 @@ class Appbar{
     this.actions,
     this.returnValue,
     this.leadingPressed,
+    this.showLeading,
   });
 
   AppBar init(BuildContext context){
     return new AppBar(
       elevation: elevation,
-      title: titleWidget != null? titleWidget : new Text(title, style: TextStyle(color: textColor ?? ColorHolder.text, fontSize: 16),),
+      title: titleWidget != null? titleWidget : new Text(title, style: TextStyle(color: textColor ?? ColorStyle.text, fontSize: 16,fontWeight: FontWeight.bold),),
       automaticallyImplyLeading: false,
       // leading: FlatButton(child: Image(image: AssetImage('images/nav_icon_comeback.png'),),onPressed: (){Navigator.of(context).pop(1);},),
-      leading: IconButton(icon: Icon(icon != null ? icon : Icons.arrow_back, color: iconColor ?? ColorHolder.text,),  onPressed: leadingPressed ?? () {
+      leading: showLeading == true ? IconButton(icon: Image.asset("images/arrow-left.png",width: 22,height: 22,color: iconColor,),  onPressed: leadingPressed ?? () {
         Navigator.of(context).pop(returnValue);
-      },),
-      backgroundColor: backgroundColor ?? ColorHolder.tab,
+      },) : null,
+      backgroundColor: backgroundColor ?? ColorStyle.white,
       actions: actions ?? [],
       centerTitle: true,
     );

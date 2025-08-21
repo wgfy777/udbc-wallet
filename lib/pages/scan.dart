@@ -1,169 +1,65 @@
-import 'dart:async';
-import 'dart:io';
-import 'dart:ui';
-import 'package:FlutterProject/common/bottom_sheet.dart';
-import 'package:FlutterProject/common/func.dart';
-import 'package:FlutterProject/common/style/style_holder.dart';
-import 'package:FlutterProject/i10n/localization_intl.dart';
-import 'package:FlutterProject/widgets/appbar.dart';
-import 'package:FlutterProject/widgets/refresh_list_view.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
-import 'package:image_picker/image_picker.dart';
-import 'package:permission_handler/permission_handler.dart';
-import 'package:scan/scan.dart';
+import 'package:mobile_scanner/mobile_scanner.dart';
 
-import '../common/style/common_style.dart';
-import '../states/profile_change_notifier.dart';
+import '../widgets/appbar.dart';
+import '../widgets/scan_code_animation.dart';
 
-
-class ScanScreen extends StatefulWidget {
+class ScanCode extends StatefulWidget {
+  final void Function(String result) onScanCompleted;
+  const ScanCode({super.key, required this.onScanCompleted});
 
   @override
-  State createState() => _ScanScreenState();
-
+  State<ScanCode> createState() => _ScanCode();
 }
 
-class _ScanScreenState extends State with RouteAware, WidgetsBindingObserver  {
+class _ScanCode extends State<ScanCode> {
+  Barcode? _barcode;
+  final MobileScannerController controller = MobileScannerController();
 
+  void _handleBarcode(BarcodeCapture barcodes) async {
+    if (mounted) {
+      final barcode = barcodes.barcodes.firstOrNull;
+      if (barcode != null) {
+        // 更新状态
+        setState(() {
+          _barcode = barcode;
+        });
 
-  bool _isOpen = false;
-  bool _isTorchOn = false;
-  String _qrcode = "";
-  ScanController controller = ScanController();
+        // 调用回调函数
+        widget.onScanCompleted(barcode.displayValue ?? '');
 
-  @override
-  void initState() {
-    super.initState();
-    WidgetsBinding.instance.addObserver(this);
-    _init();
-  }
-
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: ColorStyle.pageBackgroundColor,
-      body: Container(
-        width: double.infinity,
-        height: double.infinity,
-        child: Stack(
-          children: [
-            _isOpen ? Container(
-              child: ScanView(
-                controller: controller,
-                scanAreaScale: .7,
-                scanLineColor: ColorStyle.themeLightColor,
-                onCapture: (data) {
-                  print("onCapture:" + data);
-                  _qrcode = data;
-                  Navigator.of(context).pop(data);
-                },
-              ),
-            ) : Container(),
-
-
-            Positioned(
-              top: 60,
-              left: 20,
-              right: 20,
-              child: Row(
-                children: [
-                  GestureDetector(
-                    child: Icon(Icons.arrow_back_ios, color: Colors.white,),
-                    onTap: () {
-                      Navigator.of(context).pop();
-                    },
-                  ),
-                  Expanded(child: Container(
-                    alignment: Alignment.center,
-                    child: Text(LanguageLocalizations.of(context).scan_qrcode,style: TextStyle(color: ColorHolder.textWhite,fontSize: 18)),
-                  )),
-                  GestureDetector(
-                    child: Text(LanguageLocalizations.of(context).album,style: TextStyle(color: ColorHolder.textWhite),),
-                    onTap: () async {
-                      var image = await ImagePicker().pickImage(source: ImageSource.gallery);
-                      if(image != null){
-                        var result = await toScanImage(context, image.path,autoCheck: false);
-                        if(result != null){
-                          _qrcode = result;
-                          Navigator.of(context).pop(_qrcode);
-                        }
-                      }else{
-                        Navigator.of(context).pop();
-                      }
-                    },
-                  ),
-                ],
-              ),
-            ),
-            Positioned(
-              bottom: MediaQuery.of(context).size.height * 0.2,
-              left: 0,
-              right: 0,
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.center,
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Text(LanguageLocalizations.of(context).auto_scan_qrcode,style: TextStyle(color: ColorHolder.textWhite),)
-                  // GestureDetector(
-                  //   child: Container(
-                  //     padding: EdgeInsets.all(10),
-                  //     child: Icon(_isTorchOn ? Icons.flash_off : Icons.flash_on, size: 50, color: ColorStyle.white,),
-                  //   ),
-                  //   onTap: () {
-                  //     controller.toggleTorchMode();
-                  //     setState(() {
-                  //       _isTorchOn = !_isTorchOn;
-                  //     });
-                  //   },
-                  // ),
-                ],
-              ),
-            ),
-
-          ],
-        ),
-
-      ),
-    );
-  }
-
-
-
-  Future _init() async {
-    var status = await Permission.camera.request();
-    if (status == PermissionStatus.permanentlyDenied) {
-      showConfirmDialog(context, LanguageLocalizations.of(context).need_camera_permission,callback: (){
-        openAppSettings();
-      });
-    } else if (status == PermissionStatus.granted) {
-      setState(() {
-        _isOpen = true;
-      });
-    } else {
-      showConfirmDialog(context, LanguageLocalizations.of(context).need_camera_permission,callback: (){
-        openAppSettings();
-      });
+        // 停止扫描并返回
+        await controller.stop();
+        // ignore: use_build_context_synchronously
+        Navigator.pop(context);
+      }
     }
-  }
-
-
-
-  @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    routeObserver.subscribe(this, ModalRoute.of(context)!);
   }
 
   @override
   void dispose() {
-    controller.pause();
-    WidgetsBinding.instance.removeObserver(this);
-    routeObserver.unsubscribe(this);
+    controller.dispose();
     super.dispose();
   }
 
-
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: Appbar(
+        title: "扫码",
+        showLeading: true,
+      ).init(context),
+      backgroundColor: Colors.black,
+      body: Stack(
+        children: [
+          MobileScanner(
+            controller: controller,
+            onDetect: _handleBarcode,
+          ),
+          // 条形码扫描动画
+          QrCodeScanAnimation(),
+        ],
+      ),
+    );
+  }
 }

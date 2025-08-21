@@ -3,26 +3,20 @@ import 'dart:io';
 import 'dart:math';
 import 'dart:ui';
 
-import 'package:FlutterProject/common/bottom_sheet.dart';
-import 'package:FlutterProject/common/func.dart';
-import 'package:FlutterProject/common/global.dart';
-import 'package:FlutterProject/common/style/style_holder.dart';
-import 'package:FlutterProject/common/widget.dart';
-import 'package:FlutterProject/i10n/localization_intl.dart';
-import 'package:FlutterProject/widgets/smart_button.dart';
-import 'package:card_swiper/card_swiper.dart';
 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:FlutterProject/common/style/common_style.dart';
-import 'package:flutter/services.dart';
-import 'package:flutter_jailbreak_detection/flutter_jailbreak_detection.dart';
 import 'package:provider/provider.dart';
 import 'package:uuid/uuid.dart';
 
+import '../app.dart';
+import '../common/api.dart';
+import '../common/func.dart';
+import '../common/global.dart';
 import '../common/style/common_style.dart';
+import '../common/widget.dart';
+import '../i10n/localization_intl.dart';
 import '../states/profile_change_notifier.dart';
-import '../widgets/appbar.dart';
 import '../widgets/smart_text_field.dart';
 
 
@@ -41,6 +35,8 @@ class _LoginScreenState extends State<LoginScreen> with WidgetsBindingObserver {
   var subtextList = [];
 
   var currentLanguage;
+  String? loginName;
+  String? password;
 
   @override
   void initState() {
@@ -70,106 +66,73 @@ class _LoginScreenState extends State<LoginScreen> with WidgetsBindingObserver {
 
   @override
   Widget build(BuildContext context) {
-    if(textList.isEmpty){
-      textList.add(LanguageLocalizations.of(context).login_text1);
-      textList.add(LanguageLocalizations.of(context).login_text2);
-      textList.add(LanguageLocalizations.of(context).login_text3);
-      subtextList.add(LanguageLocalizations.of(context).login_sub_text1);
-      subtextList.add(LanguageLocalizations.of(context).login_sub_text2);
-      subtextList.add(LanguageLocalizations.of(context).login_sub_text3);
-    }
     return new Scaffold(
-        backgroundColor: ColorStyle.pageBackgroundColor,
+        backgroundColor: ColorStyle.cardBackgroundColor,
         body: GestureDetector(
           onTap: () {
             FocusScope.of(context).requestFocus(_blankNode);
           },
           behavior: HitTestBehavior.translucent,
-          child:  Stack(
-            children: [
-
-
-              Column(
-                mainAxisSize: MainAxisSize.max,
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Container(
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
+          child: SafeArea(child: SingleChildScrollView(
+              child: Container(
+                padding: EdgeInsets.only(left: 15,right: 15),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    SizedBox(height: 80,),
+                    Text("登录",style: TextStyle(color: ColorStyle.text,fontSize: 24,fontWeight: FontWeight.bold),),
+                    SizedBox(height: 40,),
+                    SmartTextField(
+                      title: "账号",
+                      hintText: "输入账号",
+                      onChanged: (value){
+                        loginName = value;
+                      },
+                    ),
+                    SizedBox(height: 40,),
+                    SmartTextField(
+                      title: "密码",
+                      hintText: "输入密码",
+                      obscureText: true,
+                      textInputType: TextInputType.visiblePassword,
+                      onChanged: (value){
+                        password = value;
+                      },
+                    ),
+                    SizedBox(height: 40,),
+                    MainButton("登录",borderRadius: BorderRadius.circular(50),height: 40,onTap: () async {
+                      if(loginName == null || loginName?.isNotEmpty == false){
+                        showInfo(context, "請輸入賬戶");
+                        return;
+                      }
+                      if(password == null || password?.isNotEmpty == false){
+                        showInfo(context, "請輸入密碼");
+                        return;
+                      }
+                      try{
+                        showLoading(context);
+                        var result = await Api(context).v1UserLogin(loginName, password);
+                        Global.profile.token = result["token"];
+                        Global.saveProfile();
+                        Navigator.of(context).pop();
+                        showSuccessTop(context, "提示", "登录成功");
+                        Navigator.pushNamedAndRemoveUntil(navigatorKey.currentState!.overlay!.context,"home", (route) => route == null);
+                      }catch(e){
+                        Navigator.of(context!).pop();
+                      }
+                    }),
+                    Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-
-                        Image.asset("images/image_guide.png"),
-                        Container(height: 20,),
-                        Text('TOKENBUFF',style: TextStyle(fontSize: 26,fontWeight: FontWeight.w800,fontFamily: "MiSansRegular"),textAlign: TextAlign.center,),
-                        Container(height: 4,),
-                        Text(LanguageLocalizations.of(context).one_web3_app,style: TextStyle(color: ColorHolder.subText,fontSize: 14),textAlign: TextAlign.center,),
-                        Container(height: 10,),
-
+                        TextButton(onPressed: (){
+                          Navigator.of(context!).pushNamed("register");
+                        }, child: Text("註冊賬戶",style: TextStyle(color: ColorStyle.themeColor),))
                       ],
                     ),
-                    height: 500,
-                  ),
-
-                  Container(height: 15,),
-
-                  Container(
-                    width: double.infinity,
-                    height: 60,
-                    margin: EdgeInsets.fromLTRB(15, 0, 15, 0),
-                    child: MainButton(LanguageLocalizations.of(context).new_create_wallet, onTap: (){
-                      Navigator.of(context).pushNamed("create_wallet");
-                    },borderRadius: BorderRadius.circular(50)),
-                  ),
-
-                  Container(height: 15,),
-
-                  Container(
-                    width: double.infinity,
-                    height: 60,
-                    margin: EdgeInsets.fromLTRB(15, 0, 15, 0),
-                    child: SubButton(LanguageLocalizations.of(context).import_wallet, onTap: (){
-                      Navigator.of(context).pushNamed("import_wallet_first");
-                    },borderRadius: BorderRadius.circular(50)),
-                  ),
-
-                  Container(height: 15,),
-
-                ],
-              ),
-
-
-              Positioned(
-                  right: 15,top: 60,
-                  child: SmartButton(
-                    child: Row(
-                      children: [
-                        Image.asset("icon_setting_language.png".getAsset()),
-                        Container(width: 4,),
-                        Text(currentLanguage ?? "",style: TextStyle(fontSize: 12),)
-                      ],
-                    ),
-                    borderRadius: BorderRadius.circular(10),
-                    side: WidgetStateProperty.all(BorderSide(color: ColorHolder.line),),
-                    padding: EdgeInsets.fromLTRB(10, 0, 10, 0),
-                    height: 36,
-                    backgroundColor: ColorHolder.buttonWhite,
-                    focusColor: ColorHolder.buttonWhiteOn,
-                    onPressed: (){
-                      showSelectLanguage(context, LanguageLocalizations.of(context).select_language, Global.languages, (value){
-                        Provider.of<LocaleModel>(context, listen: false).locale = value;
-                        Global.languages.forEach((e){
-                          if(e["key"] == Global.profile.locale){
-                            currentLanguage = e["value"];
-                          }
-                        });
-                        setState(() {});
-                      });
-                    },
-                  )
-              ),
-            ],
-          ),
+                  ],
+                ),
+              )
+          ),)
         )
     );
 
@@ -177,18 +140,19 @@ class _LoginScreenState extends State<LoginScreen> with WidgetsBindingObserver {
 
 
 
+  // root提示
   void checkSystem() async {
-    bool jailbroken = await FlutterJailbreakDetection.jailbroken;
-    if(jailbroken){
-      showConfirmDialog(context, LanguageLocalizations.of(context).security_risks_present,
-          hideCancel: true,
-          title: LanguageLocalizations.of(context).roger,
-          barrierDismissible: false,
-          callback: (){
-            SystemNavigator.pop();
-          }
-      );
-    }
+    // bool jailbroken = await FlutterJailbreakDetection.jailbroken;
+    // if(jailbroken){
+    //   showConfirmDialog(context, LanguageLocalizations.of(context).security_risks_present,
+    //       hideCancel: true,
+    //       title: LanguageLocalizations.of(context).roger,
+    //       barrierDismissible: false,
+    //       callback: (){
+    //         SystemNavigator.pop();
+    //       }
+    //   );
+    // }
   }
 
 }

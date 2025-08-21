@@ -3,20 +3,14 @@ import 'dart:typed_data';
 import 'dart:async';
 import 'dart:ui';
 
-import 'package:FlutterProject/common/db_manager.dart';
-import 'package:FlutterProject/common/global.dart';
-import 'package:FlutterProject/common/style/style_holder.dart';
-import 'package:FlutterProject/i10n/localization_intl.dart';
-import 'package:FlutterProject/widgets/smart_text_field.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:FlutterProject/common/style/common_style.dart';
 import 'package:flutter/services.dart';
 
 import '../common/func.dart';
+import '../common/global.dart';
 import '../common/style/common_style.dart';
 import '../common/text.dart';
-import '../models/account.dart';
 
 
 class SmartButton extends StatefulWidget {
@@ -95,17 +89,17 @@ class _SmartButtonState extends State<SmartButton> {
       child: OutlinedButton(
         style: ButtonStyle(
           backgroundColor: WidgetStatePropertyAll<Color>(focus ? widget.focusColor! : widget.backgroundColor!),
-          shadowColor: WidgetStatePropertyAll<Color>(widget.focusColor ?? ColorHolder.buttonWhiteOn),
-          overlayColor: WidgetStatePropertyAll<Color>(widget.focusColor ?? ColorHolder.buttonWhiteOn),
+          shadowColor: WidgetStatePropertyAll<Color>(widget.focusColor ?? ColorStyle.buttonWhiteOn),
+          overlayColor: WidgetStatePropertyAll<Color>(widget.focusColor ?? ColorStyle.buttonWhiteOn),
           foregroundColor: WidgetStateProperty.resolveWith(
                 (states) {
               if (states.contains(WidgetState.focused) &&
                   !states.contains(WidgetState.pressed)) {
-                return widget.enable == true ? (widget.textColor ?? ColorHolder.text) : (widget.textColor ?? ColorHolder.text).withAlpha(100);
+                return widget.enable == true ? (widget.textColor ?? ColorStyle.text) : (widget.textColor ?? ColorStyle.text).withAlpha(100);
               } else if (states.contains(WidgetState.pressed)) {
-                return widget.enable == true ? (widget.textColor ?? ColorHolder.text) : (widget.textColor ?? ColorHolder.text).withAlpha(100);
+                return widget.enable == true ? (widget.textColor ?? ColorStyle.text) : (widget.textColor ?? ColorStyle.text).withAlpha(100);
               }
-              return widget.enable == true ? (widget.textColor ?? ColorHolder.text) : (widget.textColor ?? ColorHolder.text).withAlpha(100);
+              return widget.enable == true ? (widget.textColor ?? ColorStyle.text) : (widget.textColor ?? ColorStyle.text).withAlpha(100);
             },
           ),
           elevation: WidgetStatePropertyAll<double>(0),
@@ -113,7 +107,7 @@ class _SmartButtonState extends State<SmartButton> {
           padding: WidgetStateProperty.all(EdgeInsets.zero),
           minimumSize: widget.minimumSize != null ? WidgetStateProperty.all(widget.minimumSize) : null,
           tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-          textStyle: WidgetStatePropertyAll<TextStyle>(TextStyle(color: (widget.textColor ?? ColorHolder.text),fontFamily: Global.fontFamily)),
+          textStyle: WidgetStatePropertyAll<TextStyle>(TextStyle(color: (widget.textColor ?? ColorStyle.text),fontFamily: Global.fontFamily)),
           shape: WidgetStateProperty.all(
             RoundedRectangleBorder(borderRadius: widget.borderRadius ?? BorderRadius.circular(widget.radius!),),
           ),
@@ -144,7 +138,7 @@ class _SmartButtonState extends State<SmartButton> {
               if(widget.icon != null) Container(child: widget.icon,margin: EdgeInsets.only(right: 10),),
               Container(
                 alignment: Alignment.center,
-                child: Text(widget.text ?? "",style: TextStyle(color: widget.enable == true ? (widget.textColor ?? ColorHolder.text) : (widget.textColor ?? ColorHolder.text).withAlpha(100),fontSize: widget.fontSize,fontWeight: widget.bold == true ? FontWeight.bold : FontWeight.normal,fontFamily: Global.fontFamily),),
+                child: Text(widget.text ?? "",style: TextStyle(color: widget.enable == true ? (widget.textColor ?? ColorStyle.text) : (widget.textColor ?? ColorStyle.text).withAlpha(100),fontSize: widget.fontSize,fontWeight: widget.bold == true ? FontWeight.bold : FontWeight.normal,fontFamily: Global.fontFamily),),
               ),
             ],
           ),

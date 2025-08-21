@@ -17,14 +17,7 @@ import 'package:intl/message_lookup_by_library.dart';
 import 'package:intl/src/intl_helpers.dart';
 
 import 'messages_en-US.dart' as messages_en_us;
-import 'messages_fr-FR.dart' as messages_fr_fr;
-import 'messages_id-ID.dart' as messages_id_id;
-import 'messages_ja-JP.dart' as messages_ja_jp;
-import 'messages_ko-KR.dart' as messages_ko_kr;
 import 'messages_messages.dart' as messages_messages;
-import 'messages_ms-MY.dart' as messages_ms_my;
-import 'messages_nl-NL.dart' as messages_nl_nl;
-import 'messages_vi-VN.dart' as messages_vi_vn;
 import 'messages_zh-HK.dart' as messages_zh_hk;
 
 typedef Future<dynamic> LibraryLoader();
@@ -45,22 +38,8 @@ MessageLookupByLibrary? _findExact(String localeName) {
   switch (localeName) {
     case 'en_US':
       return messages_en_us.messages;
-    case 'fr_FR':
-      return messages_fr_fr.messages;
-    case 'id_ID':
-      return messages_id_id.messages;
-    case 'ja_JP':
-      return messages_ja_jp.messages;
-    case 'ko_KR':
-      return messages_ko_kr.messages;
     case 'messages':
       return messages_messages.messages;
-    case 'ms_MY':
-      return messages_ms_my.messages;
-    case 'nl_NL':
-      return messages_nl_nl.messages;
-    case 'vi_VN':
-      return messages_vi_vn.messages;
     case 'zh_HK':
       return messages_zh_hk.messages;
     default:

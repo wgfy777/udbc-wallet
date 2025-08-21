@@ -1,6 +1,7 @@
 import 'dart:collection';
-import 'package:FlutterProject/common/global.dart';
 import 'package:dio/dio.dart';
+
+import 'global.dart';
 
 class CacheObject {
   CacheObject(this.response)

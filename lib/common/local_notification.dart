@@ -3,16 +3,12 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:FlutterProject/common/func.dart';
-import 'package:FlutterProject/common/text.dart';
-import 'package:FlutterProject/models/session.dart';
+import 'package:ezwalletflutter/common/text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
 import '../app.dart';
 import '../i10n/localization_intl.dart';
-import 'call_manager.dart';
-import 'db_manager.dart';
 import 'global.dart';
 
 class LocalNotification{
@@ -134,34 +130,6 @@ class LocalNotification{
     String? payload = notificationResponse.payload;
     var data = jsonDecode(payload!);
     switch(data["cmd"]){
-      case 11:
-        switch(data["chatType"]){
-          case 2:
-            print(data["extras"]["chatId"]);
-            var session = await DBManager.getSessionByCurrentUser(data["extras"]["chatId"]);
-            if(session != null){
-              Navigator.pushNamedAndRemoveUntil(
-                  navigatorKey.currentState!.overlay!.context,
-                  'session',
-                  ModalRoute.withName('/'),arguments:  {"session":session}
-              );
-            }
-            // if(Global.isCalling != true){
-            //
-            //   if(data["extras"]["sessionId"] != null){
-            //     if(data["extras"]["callType"] == 1){
-            //       CallManager.openVoiceCall(getCurrentContext(),arguments: {"session":session,"invite":false,"sessionId":data["extras"]["sessionId"]});
-            //     }else{
-            //       CallManager.openVideoCall(getCurrentContext(),arguments: {"session":session,"invite":false,"sessionId":data["extras"]["sessionId"]});
-            //     }
-            //   }
-            // }
-
-            break;
-          case 1:
-            break;
-        }
-        break;
       default:
         Navigator.pushNamedAndRemoveUntil(navigatorKey.currentState!.overlay!.context,"home", (route) => route == null);
         break;
@@ -174,33 +142,6 @@ class LocalNotification{
     }
     var data = jsonDecode(message!);
     switch(data["cmd"]){
-      case 11:
-        switch(data["chatType"]){
-          case 2:
-            var session = await DBManager.getSessionByCurrentUser(data["extras"]["chatId"]);
-            if(session != null){
-              if(data["extras"]["msgType"] == 19){
-                if(Global.isCalling != true){
-                  CallManager.openVoiceCall(context ?? getCurrentContext(),arguments: {"session":session,"invite":false,"sessionId":data["extras"]["sessionId"]});
-                }
-              }else if(data["extras"]["msgType"] == 20){
-                if(Global.isCalling != true){
-                  CallManager.openVideoCall(context ?? getCurrentContext(),arguments: {"session":session,"invite":false,"sessionId":data["extras"]["sessionId"]});
-                }
-              }else{
-                Navigator.pushNamedAndRemoveUntil(
-                    navigatorKey.currentState!.overlay!.context,
-                    'session',
-                    ModalRoute.withName('/'),arguments:  {"session":session}
-                );
-              }
-            }
-
-            break;
-          case 1:
-            break;
-        }
-        break;
       default:
         Navigator.pushNamedAndRemoveUntil(navigatorKey.currentState!.overlay!.context,"home", (route) => route == null);
         break;

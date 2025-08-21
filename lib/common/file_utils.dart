@@ -1,6 +1,5 @@
 
 import 'dart:io';
-import 'package:FlutterProject/common/func.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:image/image.dart' as Img;
 

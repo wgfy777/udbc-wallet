@@ -1,13 +1,11 @@
-import 'package:FlutterProject/common/global.dart';
-import 'package:FlutterProject/common/style/style_holder.dart';
-import 'package:FlutterProject/common/text.dart';
+
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:FlutterProject/common/style/common_style.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:flutter_keyboard_visibility/flutter_keyboard_visibility.dart';
 
+import '../common/global.dart';
 import '../common/style/common_style.dart';
+import '../common/text.dart';
 import '../i10n/localization_intl.dart';
 
 
@@ -120,14 +118,15 @@ class _SmartTextFieldState extends State<SmartTextField> {
         children: [
           if(!TextUtils.isEmpty(widget.title))Container(
             height: 24,
-            child: Text(widget.title!,style: TextStyle(color: ColorHolder.text),),
+            child: Text(widget.title!,style: TextStyle(color: ColorStyle.text),),
           ),
           if(!TextUtils.isEmpty(widget.title))Container(height: 6,),
           Container(
             padding: widget.hideLine == false ? EdgeInsets.only(left: 15,right: 15) : EdgeInsets.zero,
             decoration: widget.hideLine == false ? BoxDecoration(
-                border: Border.all(color: hasFocus == true ? ColorHolder.text : ColorHolder.line,width: Constant.lineHeight),
-                borderRadius: BorderRadius.circular(10)
+              border: Border.all(color: hasFocus == true ? ColorStyle.text : ColorStyle.line,width: Constant.lineHeight),
+              borderRadius: BorderRadius.circular(10),
+              color: Color(0xffF3F3F3)
             ) : BoxDecoration(
 
             ),
@@ -145,7 +144,7 @@ class _SmartTextFieldState extends State<SmartTextField> {
                     },
                     onTap: widget.onTap,
                     enabled: widget.enabled,
-                    style: widget.style ?? TextStyle(fontSize: widget.fontSize ?? 14,color: ColorHolder.text,fontFamily: Global.fontFamily),
+                    style: widget.style ?? TextStyle(fontSize: widget.fontSize ?? 14,color: ColorStyle.text,fontFamily: Global.fontFamily),
                     textAlign: widget.textAlign ?? TextAlign.start,
                     controller: _controller,
                     keyboardType: widget.textInputType,
@@ -182,7 +181,7 @@ class _SmartTextFieldState extends State<SmartTextField> {
                 if (widget.obscureText == true) Container(width: 10,),
 
                 if (widget.obscureText == true) GestureDetector(
-                  child: obscureText == false ? Image.asset("images/icon_eye_open.png") : Image.asset("images/icon_eye_close.png") ,
+                  child: obscureText == false ? Image.asset("images/eye-open.png",width: 20,height: 20,) : Image.asset("images/eye-close.png",width: 20,height: 20,) ,
                   onTap: (){
                     setState(() {
                       obscureText = !obscureText!;

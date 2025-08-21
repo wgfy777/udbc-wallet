@@ -1,11 +1,8 @@
-import 'package:FlutterProject/common/global.dart';
-import 'package:FlutterProject/common/style/common_style.dart';
-import 'package:FlutterProject/models/account.dart';
-import 'package:FlutterProject/models/network.dart';
+
 import 'package:flutter/material.dart';
 
+import '../common/global.dart';
 import '../models/profile.dart';
-import '../models/user.dart';
 
 class ProfileChangeNotifier extends ChangeNotifier {
   Profile get _profile => Global.profile;
@@ -18,38 +15,13 @@ class ProfileChangeNotifier extends ChangeNotifier {
 }
 
 class UserModel extends ProfileChangeNotifier {
-  AppUser? get user => _profile.user;
-
-  Account? get account => _profile.currentAccount;
-
-  Network? get network => _profile.currentNetwork;
 
   String? get phoneToken => _profile.phoneToken;
-
   // APP是否登录(如果有用户信息，则证明登录过)
-  bool get isLogin => _profile.currentAccount != null;
-
-  //用户信息发生变化，更新用户信息并通知依赖它的子孙Widgets更新
-  set user(AppUser? user) {
-    // _profile.lastLogin = _profile.user?.pname;
-    _profile.user = user;
-    if (user == null) {
-      _profile.token = null;
-    }
-    notifyListeners();
-  }
+  bool get isLogin => _profile.token != null;
 
   set phoneToken(String? token) {
     _profile.phoneToken = token;
-    notifyListeners();
-  }
-
-  set account(Account? account) {
-    _profile.currentAccount = account;
-    notifyListeners();
-  }
-  set network(Network? network) {
-    _profile.currentNetwork = network;
     notifyListeners();
   }
 }

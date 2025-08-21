@@ -1,9 +1,7 @@
 
-import 'package:FlutterProject/common/func.dart';
-import 'package:FlutterProject/common/global.dart';
-import 'package:FlutterProject/common/websocket_manager.dart';
 import 'package:flutter/widgets.dart';
 
+import 'global.dart';
 import 'local_notification.dart';
 
 class AppStateObserver extends WidgetsBindingObserver {
@@ -33,11 +31,6 @@ class AppStateObserver extends WidgetsBindingObserver {
           Global.engagelabNotificationMessage = null;
         }
       });
-
-
-      if(!WebSocketManager.isConnected()){
-        WebSocketManager.login(getCurrentContext());
-      }
       break;
       case AppLifecycleState.hidden:
         break;
